@@ -343,14 +343,28 @@ window.StreetSound=(()=>{
     if(type==='water'){for(let i=0;i<6;i++){noise(t+i*.095,.12,1600+i*180,.023);tone([76,79,74,81,76,83][i],t+i*.095,.17,.021,fx);}}
     if(type==='gift'){[67,71,74,81,79].forEach((n,i)=>tone(n,t+i*.105,.65,.066,fx));noise(t+.12,.55,2500,.032);}
   }
+  // Soft outdoor fireworks, with separate breath, ascent, bloom and faraway decay.
+  // No ascending UI beeps or pitched arpeggios over the fireworks.
   function wish(){
     if(!enabled||!ready())return ()=>{};
     const t=ctx.currentTime+.02,bus=ctx.createGain();bus.gain.value=1;bus.connect(fx);
-    music.gain.cancelScheduledValues(t);music.gain.setTargetAtTime(.24,t,.16);
-    noise(t+.68,.47,1550,.10,bus);
-    [1.36,1.57,1.66,2.35,2.48].forEach((a,i)=>{noise(t+a,.31,2300+i*120,.035,bus);tone([79,83,86,84,88][i],t+a+.17,.32,.035,bus)});
-    [1.84,2.12,2.23,2.8,2.96].forEach((a,i)=>{noise(t+a,.30,950+i*120,i===0?.14:.085,bus);noise(t+a+.045,.45,3200,.032,bus);[0,4,7].forEach((off,j)=>tone([76,79,74,81,83][i]+off,t+a+j*.032,.7,.044/(1+j*.3),bus));});
-    [79,83,86,91].forEach((n,i)=>tone(n,t+3.35+i*.13,.80,.043,bus));
+    music.gain.cancelScheduledValues(t);music.gain.setTargetAtTime(.035,t,.12);music.gain.setTargetAtTime(.64,t+4.95,.32);
+    function air(at,len,from,to,amp,attack,decayFreq){
+      if(!noiseBuffer){noiseBuffer=ctx.createBuffer(1,ctx.sampleRate*2,ctx.sampleRate);let b=noiseBuffer.getChannelData(0);for(let i=0;i<b.length;i++)b[i]=Math.random()*2-1;}
+      const n=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),g=ctx.createGain();n.buffer=noiseBuffer;filter.type='bandpass';filter.Q.value=.58;filter.frequency.setValueAtTime(from,at);filter.frequency.exponentialRampToValueAtTime(to,at+len);
+      g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(amp,at+attack);g.gain.exponentialRampToValueAtTime(.0001,at+len);n.connect(filter);filter.connect(g);g.connect(bus);n.start(at);n.stop(at+len+.025);
+    }
+    function bloom(at,amp){
+      // Short, rounded pressure transient followed by the longer non-tonal crackle.
+      const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(107,at);o.frequency.exponentialRampToValueAtTime(48,at+.17);g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(amp*.38,at+.014);g.gain.exponentialRampToValueAtTime(.0001,at+.24);o.connect(g);g.connect(bus);o.start(at);o.stop(at+.26);
+      air(at,.45,820,210,amp,.009);air(at+.15,.66,390,180,amp*.24,.028);
+      [0.12,.24,.39,.54].forEach((offset,k)=>air(at+offset,.09+.015*k,2400-k*210,1100,amp*(.18-k*.027),.009));
+    }
+    // Exhale extinguishes candles before the launch. Five launches and blooms match
+    // the canvas's own timing (launch time + flight time).
+    air(t+.68,.51,900,450,.082,.13);
+    [1.36,1.57,1.66,2.35,2.48].forEach((a,i)=>air(t+a,.38,720,1750,i===0?.038:.024,.10));
+    [[1.84,.175],[2.12,.085],[2.23,.079],[2.80,.072],[2.96,.085]].forEach(([a,amp])=>bloom(t+a,amp));
     let stopped=false;return ()=>{if(stopped)return;stopped=true;let now=ctx.currentTime;bus.gain.cancelScheduledValues(now);bus.gain.setTargetAtTime(.0001,now,.035);music.gain.cancelScheduledValues(now);music.gain.setTargetAtTime(.64,now,.22);}
   }
   update();return {enter:()=>{entered=true;if(enabled)begin()},effect,wish};
