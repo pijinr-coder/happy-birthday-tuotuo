@@ -23,13 +23,86 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
 @media(max-width:600px){.shell{padding:0 16px 28px}.topbar{padding:19px 0 12px}.hero{grid-template-columns:1fr;gap:25px;padding:33px 0 13px;min-height:0}.hero-copy{text-align:center}.hero-copy .lead{margin:15px auto 19px;font-size:14px}.hero-copy .route{justify-content:center;margin-top:20px}.hero h1{font-size:51px}.hero-art{width:min(100%,420px);margin:0 auto}.hero-art svg{max-height:310px}.hero-footer{font-size:10px}.scene-head{margin:25px 0 19px;gap:10px}.scene-head h2{font-size:34px}.scene-head p:not(.eyebrow){font-size:13px}.badge{height:56px;min-width:53px;font-size:20px}.badge small{font-size:9px}.shelf{padding:10px;gap:7px}.goods{padding:9px 4px 11px;min-height:130px}.goods strong{font-size:16px}.goods svg{width:50px;height:53px}.goods small{font-size:10px}.garden{padding:10px}.garden-plots{padding:46px 0 12px}.plot{height:151px}.plot svg{height:110px}.seed-box{padding:13px 10px 0}.seed{padding:10px 1px 7px}.seed-box-label{font-size:11px}.workshop{padding:12px}.workbench{min-height:236px}.hoop{width:190px;height:190px;border-width:10px}.hoop svg{width:152px;height:152px}.workbench:before{width:43px;height:43px;left:6px}.workbench:after{height:90px;right:8px}.work-options{gap:10px}.swatch{width:31px;height:31px}.shape{padding:2px 8px;height:31px}.work-options .small{font-size:11px}.actions .secondary{padding:11px 14px}.final-card{padding:18px 13px}.gift-items .icons{gap:13px}.note{font-size:13px;padding:17px 7px 9px}.final-head{margin-top:26px}}
 @media(max-width:360px){.shell{padding:0 11px 22px}.goods strong{font-size:14px}.goods small{font-size:9px}.shop-top{padding:20px 10px 13px}.hero h1{font-size:44px}.work-options{gap:7px}.shape{font-size:11px}.swatch{width:28px;height:28px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+.map-title{font-size:clamp(32px,5vw,48px);line-height:1.22;margin-bottom:12px}.map-intro{font-size:14px;line-height:1.75;margin-bottom:18px}.street-stops{display:grid;gap:9px;margin:17px 0}.street-stops button{display:flex;align-items:center;gap:12px;padding:12px 13px;background:#fffbf1;border:1px solid #d9cbb3;border-radius:9px;text-align:left;min-height:62px;width:100%;transition:background .18s}.street-stops button:hover{background:#e9ecdd}.street-index{color:#bd816d;font:19px Georgia,serif;border:1px solid #d2b89a;border-radius:100%;display:grid;place-items:center;flex:0 0 34px;height:34px}.street-stops strong{font-size:15px;font-weight:650;display:block;margin-bottom:2px}.street-stops small{font-size:12px;color:var(--sub);display:block}.stamp{margin-left:auto;font-size:11px;border-radius:99px;background:#efe4d2;color:#998366;padding:3px 8px;white-space:nowrap}.stamp.done{background:#e0e9d6;color:#50714c}.map-count{font-size:12px;color:var(--sub);margin:11px 0 0}.map-gift{width:100%}.map-hotspot{position:absolute;top:41%;height:41%;border:0;cursor:pointer;background:transparent;border-radius:30px 30px 3px 3px;transition:.2s;z-index:2}.map-hotspot:hover,.map-hotspot:focus-visible{outline:2px dashed #a78852;background:#fff8e12c}.map-hotspot.one{left:4%;width:34%}.map-hotspot.two{left:36%;width:31%;top:36%;height:46%}.map-hotspot.three{left:64%;width:34%}.secret-sun{position:absolute;right:17%;top:11%;border:0;background:transparent;color:#b28a4c;font-size:26px;z-index:3;animation:twinkle 2.7s infinite}.secret-note{padding:12px 14px;margin:24px 0 0;background:#fff9e8;border:1px dashed #cbb58e;border-radius:8px;text-align:center;color:#7b684e;font-size:13px}.cabinet{padding:16px 18px 0;display:grid;gap:10px}.drawer{background:#e6d1b0;border:1px solid #ba9f77;border-radius:8px;overflow:hidden;box-shadow:inset 0 -2px 0 #c5aa83,0 3px 0 #bfa78155}.drawer-handle{display:flex;align-items:center;justify-content:space-between;gap:10px;border:0;background:linear-gradient(180deg,#e9d9bd,#ddc6a1);width:100%;text-align:left;color:#795c40;padding:13px 14px;min-height:59px}.drawer-handle .dtitle{font-family:"Songti SC","SimSun",serif;font-weight:600;font-size:17px;text-align:left}.drawer-handle .dtitle small{font:11px system-ui;display:block;color:#917b5a;margin-top:3px}.drawer-knob{width:37px;height:17px;border:1px solid #b18b56;border-radius:14px;background:#e7bf76;box-shadow:inset 0 2px 0 #f6d991,0 3px #a78554;display:grid;place-items:center;color:#957444;font-size:11px}.drawer.open .drawer-knob{transform:translateY(2px);box-shadow:inset 0 2px 0 #f6d991}.drawer-inner{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;background:#d8bb91;animation:arrive .28s ease}.drawer-inner .goods{min-height:115px;background:#fff4df}.drawer-inner .goods.selected{background:#e0ead6}.drawer .secret-item{grid-column:1/-1;border:1px dashed #b9a07b;background:#fff4dd;color:#916a45;border-radius:7px;padding:6px 10px;text-align:center}.basket{background:#f4ead5;margin:0 17px 17px;padding:11px 12px;border:1px dashed #d1b790;border-radius:8px}.basket-title{display:flex;justify-content:space-between;flex-wrap:wrap;gap:3px;color:var(--ink);font-size:13px;font-weight:650}.basket-title small{font-size:10px;color:#93816b;font-weight:400}.basket-items{display:flex;gap:7px;min-height:50px;align-items:center;flex-wrap:wrap}.basket-tag{border:1px solid #cdb994;background:#fffaf0;border-radius:99px;padding:3px 8px 3px 4px;display:inline-flex;align-items:center;gap:5px;font-size:12px}.basket-tag svg{width:28px;height:28px}.basket-empty{font-size:12px;color:#978971}.mini-landscape svg,.mini-cake svg{width:100%;height:auto;max-height:150px;margin:auto;display:block}.mini-landscape,.mini-cake{min-height:150px}.mini-landscape h3,.mini-cake h3{font-size:14px}.gift-items .icons{flex-wrap:wrap}.note{font-size:14px}.map-gift:disabled{color:#fff;opacity:.47}.floating-star{display:inline;padding:0 5px;color:#ae8b51}.map-hotspot:focus-visible{outline-offset:0}
+@media(max-width:600px){.hero .map-title{font-size:36px}.hero-copy:has(#mapCopy:not([hidden])){text-align:left}.hero:has(#mapCopy:not([hidden])){gap:18px}.hero:has(#mapCopy:not([hidden]))>div:last-child{grid-row:1}.hero:has(#mapCopy:not([hidden])) .hero-art svg{max-height:240px}.street-stops{gap:7px;margin:12px 0}.street-stops button{min-height:54px;padding:8px 10px}.street-stops small{font-size:10px}.map-intro{font-size:12px;margin:6px 0}.map-count{margin-top:8px}.cabinet{padding:12px 10px 0}.drawer-handle{min-height:52px;padding:10px}.drawer-inner{gap:7px;padding:7px}.drawer-inner .goods{min-height:104px}.basket{margin:0 10px 14px}.secret-note{font-size:12px;margin-top:14px}}
+#garden .garden-scene{padding:12px;background:#fffaf1;border:1px solid #d8cbb5}
+#garden .garden-sign{display:flex;align-items:center;justify-content:space-between;padding:6px 10px 12px;color:#647b62;font-family:Georgia,"Songti SC",serif;letter-spacing:.12em;font-size:13px}
+#garden #gardenCount{font:12px system-ui;letter-spacing:.05em;color:#8a765b}
+#garden .garden-field{position:relative;border:1px solid #c3c8ac;border-radius:8px;overflow:hidden;background:#e3ead5;box-shadow:inset 0 0 0 3px #fff9ec}
+#garden #gardenBoard{width:100%;height:auto;display:block;touch-action:none;user-select:none;cursor:crosshair}
+#garden #gardenBoard .garden-move{cursor:grab}
+#garden #gardenBoard .garden-move:active{cursor:grabbing}
+#garden #gardenWater{position:absolute;right:9px;top:9px;color:#466e6b;background:#fffff0d9;border:1px solid #a8b6aa;border-radius:20px;padding:6px 12px;font-size:12px}
+#garden .garden-toolbox{padding:12px 4px 0}
+#garden .garden-palette-head{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:650;gap:4px}
+#garden .garden-palette-head small{color:#7d8271;font-size:11px;font-weight:400}
+#garden .garden-seeds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:9px 0}
+#garden .garden-seed{min-width:0;border:1px solid #dad0bd;background:#f9f2e5;border-radius:7px;padding:5px 2px;display:flex;flex-direction:column;align-items:center;gap:0;font-size:11px;white-space:nowrap}
+#garden .garden-seed svg{height:42px;width:42px;max-width:100%;display:block}
+#garden .garden-seed small{font-size:9px;color:#8a765b}
+#garden .garden-seed[aria-pressed=true]{border-color:#758c70;background:#e5ebdc;box-shadow:inset 0 0 0 1px #9fb39a}
+#garden .garden-tools{display:flex;gap:7px;margin-top:10px}
+#garden .garden-tools button{background:#fffaf1;border:1px solid #d5c6a9;border-radius:6px;min-height:35px;padding:6px 10px;font-size:12px}
+#garden .garden-hint{margin:9px 0 0;font-size:12px;color:#737d69;text-align:center;min-height:22px}
+#garden #gardenBoard .garden-butterfly{transform-box:fill-box;transform-origin:center;animation:garden-butterfly-drift 4s ease-in-out infinite;cursor:pointer}
+#garden #gardenBoard .garden-drops{pointer-events:none;animation:garden-rain .8s ease-out both}
+@keyframes garden-butterfly-drift{0%,100%{transform:translate(0,0) rotate(-8deg)}45%{transform:translate(-28px,-15px) rotate(12deg)}75%{transform:translate(8px,7px) rotate(-10deg)}}
+@keyframes garden-rain{0%{opacity:0;transform:translateY(-22px)}35%{opacity:.85}100%{opacity:0;transform:translateY(30px)}}
+@media(max-width:500px){#garden .garden-scene{padding:7px}#garden .garden-toolbox{padding:10px 2px 0}#garden .garden-tools{gap:5px}#garden .garden-tools button{font-size:11px;padding:5px 8px}#garden .garden-seeds{gap:4px}#garden .garden-seed small{font-size:9px}#garden .garden-seed svg{height:38px;width:38px}#garden .garden-palette-head small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#garden #gardenBoard .garden-butterfly,#garden #gardenBoard .garden-drops{animation:none}}
+#craft {padding-top:28px}
+#craft .cake-heading{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:22px}
+#craft .cake-heading p:last-child{margin:10px 0 0;max-width:530px}
+#craft .cake-back{flex-shrink:0;min-height:38px;padding:8px 14px;font-size:12px}
+#craft .cake-workshop{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.85fr);gap:20px;align-items:start}
+#craft .cake-board{position:relative;overflow:hidden;border:1px solid #d7cbb6;border-radius:100px 100px 15px 15px/56px 56px 15px 15px;background:linear-gradient(160deg,#fff8ec,#efd8ce 65%,#f6e7d3);padding:19px 14px 15px;box-shadow:5px 6px 0 #d7cbb64d}
+#craft .cake-board-label{display:flex;justify-content:space-between;align-items:center;color:#8b665d;font:10px Georgia,serif;letter-spacing:.11em;padding:0 14px}
+#craft .cake-board-label span:last-child{border:1px solid #c09387;border-radius:50%;width:29px;height:29px;display:grid;place-items:center;transform:rotate(9deg);font-size:12px}
+#craft .cake-canvas{width:100%;position:relative;touch-action:none;user-select:none;cursor:crosshair}
+#craft .cake-canvas svg{width:100%;height:auto;display:block;overflow:visible}
+#craft .cake-canvas .cake-decor{cursor:grab}
+#craft .cake-canvas .cake-decor:active{cursor:grabbing}
+#craft .cake-canvas .cake-decor> .cake-hit{fill:transparent}
+#craft .cake-hint{min-height:41px;line-height:1.6;font-size:12px;text-align:center;color:#755d55;margin:4px 8px 5px}
+#craft .cake-tools{display:flex;justify-content:center;gap:8px}
+#craft .cake-tools button{font-size:12px;border:1px solid #ad9386;background:#fffaf1bb;border-radius:20px;padding:8px 13px;min-height:36px;color:#795f55}
+#craft .cake-controls{border-top:1px solid #cbbba0;border-bottom:1px solid #cbbba0;padding:0 0 14px}
+#craft fieldset{border:0;border-bottom:1px dashed #d7cbb6;padding:14px 0;margin:0;min-width:0}
+#craft fieldset legend{padding:12px 0 0;font-weight:650;letter-spacing:.025em;font-size:13px}
+#craft fieldset legend span{color:#b86d71;font:13px Georgia,serif;margin-right:8px}
+#craft .cake-options{display:flex;flex-wrap:wrap;gap:7px}
+#craft .cake-options button{flex:1 1 auto;min-height:41px;border:1px solid #d4c5b1;border-radius:8px;background:#fffaf1;color:#304c43;padding:7px 6px;font-size:12px;line-height:1.3;position:relative;white-space:nowrap}
+#craft .cake-options button[aria-pressed=true]{background:#e7ecdf;border-color:#7c9b80;box-shadow:0 0 0 1px #7c9b80 inset;font-weight:650}
+#craft .cake-icing button{display:flex;align-items:center;justify-content:center;gap:6px}
+#craft .cake-icing i{display:inline-block;width:16px;height:16px;border-radius:50%;border:1px solid #b9a894;box-shadow:0 0 0 1px #fff inset}
+#craft .cake-toppings button{flex:0 1 calc(25% - 6px);display:grid;justify-items:center;min-width:53px;white-space:normal;font-size:11px;padding:2px}
+#craft .cake-toppings svg{width:31px;height:29px;overflow:visible}
+#craft .cake-controls small{display:block;color:#7c7167;line-height:1.5;margin-top:8px;font-size:11px}
+#craft .cake-wish{padding-top:13px}
+#craft .cake-wish p{font:13px Georgia,serif;color:#b86d71;margin:0 0 10px}
+#craft .cake-wish p span{font:650 13px system-ui,sans-serif;color:#304c43;margin-left:5px}
+#craft .cake-ritual{display:flex;gap:7px}
+#craft .cake-ritual button{flex:1;min-height:42px;padding:7px 5px;font-size:12px}
+#craft .cake-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:19px 0}
+#craft .cake-footer span{font-size:12px;color:#6c7567}
+#craft button:disabled{opacity:.5;cursor:default}
+#craft .cake-flame{transform-box:fill-box;transform-origin:50% 100%;animation:cakeWaver 1.2s ease-in-out infinite alternate}
+#craft .cake-spark{animation:cakeSpark .75s ease-out both;transform-box:fill-box;transform-origin:center}
+#craft .cake-smoke{animation:cakeSmoke 1.3s ease-out both}
+@keyframes cakeWaver{0%{transform:scale(.94,1.03) rotate(-6deg)}100%{transform:scale(1.08,.92) rotate(6deg)}}
+@keyframes cakeSpark{0%{opacity:0;transform:scale(.25)}30%{opacity:1}100%{opacity:0;transform:scale(1.8)}}
+@keyframes cakeSmoke{0%{opacity:.75;transform:translateY(8px)}100%{opacity:0;transform:translateY(-20px)}}
+@media(max-width:680px){#craft{padding-top:17px}#craft .cake-heading{gap:8px;align-items:center;margin-bottom:13px}#craft .cake-heading h2{font-size:31px}#craft .cake-heading .muted{font-size:12px}#craft .cake-back{padding:7px 10px;font-size:11px}#craft .cake-workshop{grid-template-columns:1fr;gap:18px}#craft .cake-board{padding:13px 8px 10px}#craft .cake-canvas{max-width:475px;margin:0 auto}#craft .cake-hint{min-height:0}#craft .cake-controls{padding-bottom:12px}#craft .cake-footer span{max-width:46%}#craft .cake-footer button{padding:12px 13px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){#craft .cake-flame,#craft .cake-spark,#craft .cake-smoke{animation:none}}
 </style></head>
 <body>
 <div class="shell" id="app"><header class="topbar"><div class="brand"><i>✦</i> TUOTUO'S LITTLE STREET</div><div class="progress" aria-label="旅程进度"><span class="dot" id="d1"></span><span class="dot" id="d2"></span><span class="dot" id="d3"></span></div><time>12 / 28</time></header>
 <main>
 <section class="screen hero" id="intro">
-<div class="hero-copy"><p class="eyebrow">A little street, just for you</p><h1><em>给 Tuotuo 的</em><span>生日小街</span></h1><p class="lead">今天有一条小街，<br>所有店铺都为你开着。<br>带上三枚金币，去收集一些喜欢的东西吧。</p><button class="primary" id="enter">拿走门票，出发&nbsp; →</button><div class="route"><span>01 杂货铺</span><span>02 小花园</span><span>03 手作铺</span></div></div>
-<div class="hero-art" aria-label="三间位于生日小街上的彩色小屋">
+<div class="hero-copy">
+<div id="entryCopy"><p class="eyebrow">A little street, just for you</p><h1><em>给 Tuotuo 的</em><span>生日小街</span></h1><p class="lead">今天有一条小街，<br>所有店铺都为你开着。<br>带上三枚金币，把喜欢的东西装进口袋。</p><button class="primary" id="enter">拿走门票，出发&nbsp; →</button><div class="route"><span>杂货铺</span><span>小花园</span><span>蛋糕铺</span></div></div>
+<div id="mapCopy" hidden><p class="eyebrow">The street belongs to you today</p><h2 class="map-title">想去哪儿就去哪儿。</h2><p class="muted map-intro">点小屋就能进店。没有固定顺序，随时回来逛一逛。三份礼物集齐后，礼盒会开启。</p><div class="street-stops" id="streetStops"><button data-go="shop"><span class="street-index">01</span><span><strong>新岁杂货铺</strong><small>翻柜子，挑几样好运</small></span><span class="stamp" id="shopStamp">未逛</span></button><button data-go="garden"><span class="street-index">02</span><span><strong>愿望花园</strong><small>种花，布置你的花园</small></span><span class="stamp" id="gardenStamp">未逛</span></button><button data-go="craft"><span class="street-index">03</span><span><strong>生日蛋糕铺</strong><small>亲手装饰，点灯许愿</small></span><span class="stamp" id="cakeStamp">未逛</span></button></div><button class="primary map-gift" id="mapGift" disabled>打开装满的生日礼盒</button><div class="map-count" id="streetStatus" aria-live="polite"></div></div>
+</div><div><div class="hero-art" aria-label="三间位于生日小街上的彩色小屋，可自由进入">
 <svg viewBox="0 0 490 425" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="插画：生日小街">
 <defs><pattern id="roof" width="14" height="9" patternUnits="userSpaceOnUse"><path d="M0 0H14M0 0v5M7 5v4" stroke="#fff8e4" opacity=".45" fill="none" stroke-width="1"/></pattern><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f3d9ca"/><stop offset="1" stop-color="#f9edcf"/></linearGradient></defs>
 <rect width="490" height="425" fill="url(#sky)"/><circle cx="365" cy="80" r="45" fill="#fff4ca" opacity=".9"/>
@@ -52,41 +125,210 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
 <path d="M218 325v-25m58 25v-25" stroke="#66896e" stroke-width="3"/><circle cx="218" cy="296" r="10" fill="#d58c8f" stroke="none"/><circle cx="276" cy="296" r="10" fill="#f2c971" stroke="none"/>
 <rect x="190" y="326" width="118" height="10" rx="2" fill="#a4775d"/>
 <path d="M325 235L398 187 473 235v108H325z" fill="#efd7bc"/><path d="M313 238l85-63 86 63-12 9-74-54-73 54z" fill="#bd9468"/><path d="M313 238l85-63 86 63-12 9-74-54-73 54z" fill="url(#roof)"/>
-<rect x="338" y="252" width="120" height="24" rx="3" fill="#f5ead6"/><text x="398" y="269" text-anchor="middle" fill="#8f6d52" stroke="none" font-size="12" font-family="serif">手作工坊</text>
+<rect x="338" y="252" width="120" height="24" rx="3" fill="#f5ead6"/><text x="398" y="269" text-anchor="middle" fill="#8f6d52" stroke="none" font-size="12" font-family="serif">生日蛋糕铺</text>
 <rect x="338" y="286" width="50" height="44" rx="3" fill="#f0cd90"/><path d="M363 286v44M338 308h50" stroke="#946f50"/><rect x="404" y="286" width="47" height="57" rx="3" fill="#a57f7b"/><rect x="412" y="293" width="31" height="22" rx="2" fill="#f4e2c3"/><circle cx="437" cy="324" r="2" fill="#f4e2c3" stroke="none"/>
 </g>
 <g fill="#729277"><path d="M12 340l-5-61 22 34zm469 3 10-52-28 28z"/><ellipse cx="13" cy="337" rx="11" ry="23"/><ellipse cx="474" cy="341" rx="14" ry="24"/></g>
 <g fill="#c77a80"><circle cx="14" cy="324" r="5"/><circle cx="20" cy="337" r="4"/><circle cx="473" cy="326" r="5"/></g>
 <g fill="#faf0d9" stroke="#9b895d" stroke-width="1"><rect x="218" y="363" width="57" height="27" rx="2" transform="rotate(-7 218 363)"/><text x="244" y="379" font-size="9" text-anchor="middle" fill="#9b7352" stroke="none" transform="rotate(-7 244 379)">12.28</text></g>
 <g fill="#b58356" opacity=".8"><circle cx="76" cy="365" r="2"/><circle cx="82" cy="370" r="1.5"/><circle cx="315" cy="390" r="2"/><circle cx="334" cy="383" r="1.5"/></g>
-</svg><div class="seal">12.28<small>OPEN</small></div></div>
+</svg><div id="mapOverlay" hidden><button class="map-hotspot one" data-go="shop" aria-label="进新岁杂货铺"></button><button class="map-hotspot two" data-go="garden" aria-label="进愿望花园"></button><button class="map-hotspot three" data-go="craft" aria-label="进生日蛋糕铺"></button><button class="secret-sun" id="sunSecret" aria-label="看看太阳旁的小星星">✦</button></div><div class="seal">12.28<small>OPEN</small></div></div><p id="mapSecretNote" class="secret-note" hidden></p></div>
 </section>
 <div class="hero-footer" id="introFooter"><span>一份不需要排队的生日礼物</span><span>无需登录 · 约 3 分钟</span></div>
-<section class="screen" id="shop" hidden>
-<div class="scene-head"><div><p class="eyebrow">Stop 01 / The little shop</p><h2>新岁杂货铺</h2><p class="muted">三枚金币，全部送给你。挑走三样想带进新一岁的东西吧。</p></div><div class="badge">01<small>SHOP</small></div></div>
-<div class="scene"><div class="shop-top"><div class="awning" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>今日寿星专供</h3><div class="serif">EVERYTHING FOR ONE GOLD COIN</div></div><div class="coins" id="coins" aria-label="剩余金币"></div><div class="shelf" id="goods"></div><p id="shopNotice" class="notice" aria-live="polite"></p></div>
-<div class="actions"><button class="secondary" data-back="intro">← 门口</button><button class="primary" id="shopNext" disabled>打包小礼物，去种花 →</button></div>
-</section>
+<section id="shop" class="screen" hidden>
+<div class="scene-head"><div><p class="eyebrow">The little shop / 01</p><h2>新岁杂货铺</h2><p class="muted">三个柜子里装了不一样的宝贝。亲手拉开看看，每样一枚生日金币，最多带走三件。</p></div><div class="badge">01<small>SHOP</small></div></div>
+<div class="scene"><div class="shop-top"><div class="awning" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>今日只给寿星营业</h3><div class="serif">OPEN THE LITTLE DRAWERS</div></div><div class="coins" id="coins" aria-label="剩余金币"></div>
+<div class="cabinet" id="cabinet" aria-label="三个杂货抽屉"></div><p id="shopNotice" class="notice" aria-live="polite"></p>
+<div class="basket"><div class="basket-title"><span>我的纸袋</span><small>点击已选礼物可以放回去</small></div><div id="basketItems" class="basket-items"></div></div></div>
+<div class="actions"><button class="secondary" data-back="map">← 回小街</button><button id="shopNext" class="primary" disabled>装好纸袋，回小街 →</button></div></section>
 <section class="screen" id="garden" hidden>
-<div class="scene-head"><div><p class="eyebrow">Stop 02 / Garden of wishes</p><h2>愿望花园</h2><p class="muted">选一颗种子，再点花盆。让新的一岁开出你喜欢的样子。</p></div><div class="badge">02<small>GARDEN</small></div></div>
-<div class="scene"><div class="garden"><svg class="landscape" viewBox="0 0 600 190" preserveAspectRatio="none" aria-hidden="true"><path d="M0 75Q150 10 300 86Q430 25 600 80V190H0Z" fill="#adc39e"/><path d="M0 130Q150 90 290 136Q440 70 600 122V190H0Z" fill="#8fae85"/><path d="M0 156Q210 145 380 161T600 145V190H0Z" fill="#c8bd9b"/></svg><div class="garden-plots" id="plots"></div></div><div class="seed-box"><p class="seed-box-label">种子柜 · 每种都可以种不止一朵</p><div class="seed-row" id="seeds"></div></div><p class="notice" id="gardenNotice" aria-live="polite"></p></div>
-<div class="actions"><button class="secondary" data-back="shop">← 杂货铺</button><button class="primary" id="gardenNext" disabled>收好花束，去手作铺 →</button></div>
+  <div class="scene-head"><div><p class="eyebrow">Stop 02 / Garden of wishes</p><h2>愿望花园</h2><p class="muted">在自己的小花圃里种一片春天。花长在哪里，都由你决定。</p></div><div class="badge">02<small>GARDEN</small></div></div>
+  <div class="scene garden-scene">
+    <div class="garden-sign"><span>✿ &nbsp; Tuotuo 的小花圃</span><span id="gardenCount">0 / 8 朵</span></div>
+    <div class="garden-field">
+      <svg id="gardenBoard" viewBox="0 0 600 340" role="group" aria-label="可自由种植的花园" tabindex="0"></svg>
+      <button id="gardenWater" type="button" aria-label="给花园浇水" title="给花园浇水">♒ 浇水</button>
+    </div>
+    <div class="garden-toolbox">
+      <div class="garden-palette-head"><span>挑一颗种子</span><small>点土壤种下 · 拖花换位置</small></div>
+      <div class="garden-seeds" id="gardenSeeds" role="group" aria-label="选择种子"></div>
+      <div class="garden-tools"><button type="button" id="gardenUndo" disabled>↶ 撤销</button><button type="button" id="gardenRemove" disabled>摘掉选中花朵</button><button type="button" id="gardenClear" disabled>清空</button></div>
+      <p id="gardenHint" class="garden-hint" aria-live="polite">点一处空土，种下你的第一朵花。</p>
+    </div>
+  </div>
+  <div class="actions"><button class="secondary" data-back="map">← 回到街上</button><button class="primary" id="gardenDone" disabled>留住这片花园 ✓</button></div>
 </section>
+
 <section class="screen" id="craft" hidden>
-<div class="scene-head"><div><p class="eyebrow">Stop 03 / Handmade</p><h2>手作工坊</h2><p class="muted">挑一团喜欢的毛线和图案。亲手钩几针，把它变成新岁的小挂件。</p></div><div class="badge">03<small>CRAFT</small></div></div>
-<div class="scene workshop"><div class="workbench" id="workbench"><span class="counter" id="stCount">0 / 8 针</span><div class="hoop" id="hoop"></div></div><div class="work-options"><div><span class="small">选你的毛线</span><div class="swatches" id="yarns"></div></div><div><span class="small">选图案</span><div class="shapes" id="shapes"></div></div></div><div class="stitch-row"><button class="primary" id="stitch">钩一针</button><button class="secondary" id="undo">拆一针</button></div><p class="notice" id="craftNotice" aria-live="polite"></p></div>
-<div class="actions"><button class="secondary" data-back="garden">← 花园</button><button class="primary" id="craftNext" disabled>把礼物全部收好 →</button></div>
+  <div class="cake-heading"><div><p class="eyebrow">03 / LA PÂTISSERIE</p><h2>为今天烤一只蛋糕</h2><p class="muted">今天你来当点心师。选一口喜欢的味道，再把小小的愿望放上去。</p></div><button type="button" class="secondary cake-back" data-back="map">← 回到小街</button></div>
+  <div class="cake-workshop">
+    <div class="cake-board">
+      <div class="cake-board-label"><span>今日特制 · TUOTUO</span><span id="cakeTicket">01</span></div>
+      <div id="cakeCanvas" class="cake-canvas" role="group" aria-label="蛋糕装饰区域"></div>
+      <p id="cakeHint" class="cake-hint" aria-live="polite">先选装饰，然后点蛋糕顶面摆放；也可以拖动已经摆好的装饰。</p>
+      <div class="cake-tools"><button id="cakeUndo" type="button">↶ 撤回</button><button id="cakeClear" type="button">重摆</button><button id="cakeCenter" type="button">摆一个</button></div>
+    </div>
+    <div class="cake-controls">
+      <fieldset><legend><span>01</span> 今天的味道</legend><div id="cakeFlavors" class="cake-options"></div></fieldset>
+      <fieldset><legend><span>02</span> 奶油的颜色</legend><div id="cakeIcings" class="cake-options cake-icing"></div></fieldset>
+      <fieldset><legend><span>03</span> 自由装点</legend><div id="cakeToppings" class="cake-options cake-toppings"></div><small>选好以后点在蛋糕上，位置由你决定。</small></fieldset>
+      <div class="cake-wish"><p>04 <span>最后的仪式</span></p><div class="cake-ritual"><button class="secondary" type="button" id="cakeLight">点亮蜡烛</button><button class="secondary" type="button" id="cakeBlow" disabled>许个愿 · 吹蜡烛</button></div><small id="cakeWishHint">先请一根小蜡烛上场。</small></div>
+    </div>
+  </div>
+  <div class="cake-footer"><span id="cakeStatus">这只蛋糕只有今天才有。</span><button type="button" id="cakeDone" class="primary" disabled>收好我的蛋糕 →</button></div>
 </section>
+
 <section class="screen" id="final" hidden>
 <div class="final-head"><p class="eyebrow">Special delivery · December 28</p><h2 id="finalHeading">礼物已经装好啦</h2><p id="finalSub" class="muted">打开你亲手收集的小小生日礼盒。</p></div>
 <div class="gift-scene" id="giftScene"><span class="sparkle" style="left:13%;top:29%">✦</span><span class="sparkle" style="right:16%;top:19%;animation-delay:.5s">✧</span><span class="sparkle" style="right:12%;bottom:22%;animation-delay:.8s">✦</span><span class="sparkle" style="left:17%;bottom:15%;animation-delay:1s">✧</span><button class="gift" id="openGift" aria-label="打开生日礼物"><svg viewBox="0 0 240 205" role="img" aria-label="带蝴蝶结的礼盒"><g stroke="#805f52" stroke-width="1.6" stroke-linejoin="round"><path d="M29 78L120 47 212 78 120 110Z" fill="#edc1af"/><path d="M29 78v90l91 29v-87z" fill="#d7978e"/><path d="M120 110l92-32v90l-92 29z" fill="#c8827e"/><path d="M22 65l98-32 98 32v25l-98 33-98-33z" fill="#efc6b1"/><path d="M22 65l98 34 98-34-98-32z" fill="#ffe6c5"/><path d="M103 104l32 10v78l-15 5-17-5z" fill="#d8b775" stroke="none"/><path d="M104 60l31 10 46-15-29-10zM84 45l96 33-22 8-96-34z" fill="#d8b775" stroke="none"/><path d="M120 68c-56-2-80-50-43-48 20 1 35 22 43 48zm0 0c55-2 78-50 41-48-19 1-32 22-41 48z" fill="#bc8e52"/><path d="M120 63c-30-12-36-26-43-29m43 29c30-12 35-26 41-29" fill="none" stroke="#e9cb88" stroke-width="5"/><path d="M120 68l-21 51 23-8 11 9 4-47" fill="#d6b171"/><ellipse cx="120" cy="65" rx="15" ry="12" fill="#d9b772"/></g></svg><span class="gift-label">轻轻打开</span></button></div>
-<div class="final-card" id="finalCard" hidden><div class="final-title"><p class="eyebrow">Birthday collection · No. 1228</p><h2>Tuotuo，生日快乐！</h2><p>THIS LITTLE WORLD IS YOURS.</p></div><div class="treasures"><div class="treasure gift-items"><div class="icons" id="finalItems"></div><h3>来自杂货铺的三份祝愿</h3></div><div class="treasure"><div class="bouquet" id="finalFlowers"></div><h3>你种下的愿望花束</h3></div><div class="treasure" id="finalCraft"></div></div><div class="note"><div class="salute">亲爱的 Tuotuo：</div><p>生日快乐！虽然我们不能经常见面，但希望你打开这条小街的时候，也能感受到这一份专门留给你的心意。</p><p>希望新的一岁，你可以尽情享受喜欢的事，拥有充足的睡眠、美味的饭和很多很多发自内心的笑。愿你遇到的事情都慢慢变得顺利，也有勇气把不喜欢的事情放下。</p><p>今天是你的日子。想要的东西、想去的地方、想成为的自己，都值得期待。愿你每天都能收获一点属于自己的开心。</p><div class="sign">From me · 12.28</div></div></div>
-<div class="after-actions" id="finalActions" hidden><button class="secondary" id="again">再逛一次小街 ↻</button><button class="primary" id="saveCard">保存我的生日收藏 ↓</button></div>
+<div class="final-card" id="finalCard" hidden><div class="final-title"><p class="eyebrow">Birthday collection · No. 1228</p><h2>Tuotuo，生日快乐！</h2><p>THIS LITTLE WORLD IS YOURS.</p></div><div class="treasures"><div class="treasure gift-items"><div class="icons" id="finalItems"></div><h3>来自杂货铺的三份祝愿</h3></div><div class="treasure"><div class="mini-landscape" id="finalFlowers"></div><h3>你亲手种下的小花园</h3></div><div class="treasure mini-cake" id="finalCraft"></div></div><div class="note"><div class="salute">亲爱的 Tuotuo：</div><p>生日快乐！虽然我们不能经常见面，但希望你打开这条小街的时候，也能感受到这一份专门留给你的心意。</p><p>希望新的一岁，你可以尽情享受喜欢的事，拥有充足的睡眠、美味的饭和很多很多发自内心的笑。愿你遇到的事情都慢慢变得顺利，也有勇气把不喜欢的事情放下。</p><p>今天是你的日子。想要的东西、想去的地方、想成为的自己，都值得期待。愿你每天都能收获一点属于自己的开心。</p><div class="sign">From me · 12.28</div></div></div>
+<div class="after-actions" id="finalActions" hidden><button class="secondary" id="again">再逛一次小街 ↻</button><button class="secondary" id="returnStreet">回去修改收藏</button><button class="primary" id="saveCard">保存我的生日收藏 ↓</button></div>
 <p class="station-note" id="saveMessage" aria-live="polite"></p><div id="previewBox" hidden style="max-width:360px;margin:16px auto 0;text-align:center"><img id="previewImage" alt="Tuotuo 的专属生日收藏图" style="display:block;width:100%;border:1px solid #c9b38d;border-radius:8px;margin-bottom:12px"><a id="downloadImage" download="Tuotuo-生日收藏.png" style="color:#304c43;font-size:14px;padding:10px;display:inline-block">下载 PNG 图片 ↓</a></div>
 </section>
 </main><footer><span>MADE FOR TUOTUO · 12.28</span><span>所有选择仅留在此设备</span></footer></div>
 <script>
+(function(){
+'use strict';
+const types=[
+ {name:'雏菊',wish:'自由',c:'#f7e5b2',line:'#b8a06c',kind:0},
+ {name:'郁金香',wish:'热爱',c:'#d58e9c',line:'#af6675',kind:1},
+ {name:'蓝铃花',wish:'安宁',c:'#a6b9d8',line:'#728aab',kind:2},
+ {name:'向日葵',wish:'晴朗',c:'#e7b955',line:'#b18a4b',kind:3},
+ {name:'薰衣草',wish:'好运',c:'#b9a3cc',line:'#8d759f',kind:4}
+];
+const max=8, W=600,H=340;
+let flowers=[], history=[], seed=0, selected=null, nextId=1, notify=()=>{}, initialized=false, drag=null, watering=false, waterTimer=null, butterfly=false;
+const el=id=>document.getElementById(id), clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+const snapshot=()=>flowers.map(f=>({...f}));
+function before(){history.push(snapshot());if(history.length>30)history.shift()}
+function changed(){try{localStorage.setItem("tuotuoGardenV3",JSON.stringify({flowers,seed,nextId}))}catch(e){}render();notify()}
+function petals(t,n,r=13){return Array.from({length:n},(_,i)=>`<ellipse cx="0" cy="-${r}" rx="${n>7?6.5:8}" ry="12" fill="${t.c}" stroke="${t.line}" stroke-width="1.05" transform="rotate(${360*i/n})"/>`).join('')}
+function flowerShape(type){
+ const t=types[type]||types[0], stem='<path d="M0 0Q-4-27 0-54" stroke="#65846b" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M-1-15Q-22-39-28-23Q-18-13-1-15M0-25Q23-43 27-31Q15-22 0-25" stroke="#6e9170" fill="#95ad80" stroke-width="1.1"/>';
+ let bloom='';
+ if(t.kind===0||t.kind===3)bloom=`<g transform="translate(0 -60)">${petals(t,t.kind===3?10:8,t.kind===3?16:12)}<circle r="${t.kind===3?11:7}" fill="${t.kind===3?'#91683d':'#d6a554'}" stroke="${t.line}" stroke-width="1.2"/>${t.kind===3?'<g fill="#eac787"><circle cx="-4" cy="-3" r="1.5"/><circle cx="3" cy="3" r="1.2"/><circle cx="4" cy="-4" r="1.3"/></g>':''}</g>`;
+ if(t.kind===1)bloom=`<g transform="translate(0 -47)"><path d="M0 4Q-24-4-21-23L-9-15Q-4-31 0-26Q5-29 10-16L23-23Q24-4 0 4Z" fill="${t.c}" stroke="${t.line}" stroke-width="1.4"/><path d="M0 4Q-7-9-9-15M0 4Q7-9 10-16" fill="none" stroke="${t.line}" stroke-width="1"/></g>`;
+ if(t.kind===2)bloom=`<g stroke="${t.line}" stroke-width="1.2" fill="${t.c}"><path d="M0-52Q-16-77-28-64L-21-47Q-14-51-9-46Q-8-56 0-52Z"/><path d="M0-53Q11-79 23-66L24-48Q18-51 12-47Q10-55 0-53Z"/><path d="M0-42Q-7-66 5-66Q19-66 16-54L10-42Q5-47 0-42Z"/></g>`;
+ if(t.kind===4)bloom=`<g transform="translate(0 -53)" fill="${t.c}" stroke="${t.line}" stroke-width="1"><ellipse cy="-22" rx="6" ry="9"/><ellipse cx="-8" cy="-12" rx="6" ry="10" transform="rotate(-35 -8 -12)"/><ellipse cx="8" cy="-12" rx="6" ry="10" transform="rotate(35 8 -12)"/><ellipse cx="-10" cy="0" rx="6" ry="9" transform="rotate(-40 -10 0)"/><ellipse cx="10" cy="0" rx="6" ry="9" transform="rotate(40 10 0)"/></g>`;
+ return stem+bloom;
+}
+function flower(f,interactive){
+ return `<g transform="translate(${f.x} ${f.y})" ${interactive?'class="garden-move" data-flower="'+f.id+'" role="button" aria-label="'+types[f.type].name+'" tabindex="0"':''}><ellipse cy="1" rx="17" ry="5" fill="#a88b66" opacity=".24"/>${interactive&&selected===f.id?'<ellipse cy="-1" rx="23" ry="9" fill="none" stroke="#537b68" stroke-width="2" stroke-dasharray="4 3"/>':''}<g transform="scale(${.85+(f.y-150)/600})">${flowerShape(f.type)}</g>${interactive?'<rect x="-35" y="-95" width="70" height="110" rx="25" fill="transparent"/>':''}</g>`;
+}
+function landscape(){return '<rect width="600" height="340" fill="#e5ecd5"/><circle cx="502" cy="58" r="35" fill="#f8e8b8"/><path d="M0 109Q116 18 246 96Q397 16 600 97V191H0Z" fill="#aec59e"/><path d="M0 137Q190 69 329 133Q500 66 600 129V203H0Z" fill="#9dbb8b"/><path d="M0 170Q72 134 155 146Q278 158 380 148T600 158V340H0Z" fill="#c8d6ab"/><path d="M28 199Q0 169 96 150Q237 138 382 155Q552 146 577 191V302Q586 323 517 328H72Q17 326 23 302Z" fill="#d7ba96" stroke="#b09873" stroke-width="2"/><path d="M36 235Q169 218 302 236T563 224M35 279Q186 263 326 282T560 273" fill="none" stroke="#b69974" opacity=".25" stroke-width="1.4" stroke-dasharray="3 8"/><path d="M0 326Q100 312 158 330T360 330T600 324V340H0Z" fill="#c0d29b"/><g stroke="#8ba377" stroke-width="1.6" stroke-linecap="round"><path d="M16 175l-6-11m6 11 8-12M582 190l-6-11m6 11 8-12M18 311l-8-11m8 11 11-13M588 310l-8-12m8 12 7-15M127 333l-3-10m3 10 7-11M486 335l-6-12m6 12 8-10"/></g><g fill="#f4e9cf"><circle cx="75" cy="175" r="2"/><circle cx="287" cy="192" r="2"/><circle cx="490" cy="256" r="2"/><circle cx="379" cy="310" r="2"/><circle cx="91" cy="287" r="2"/><circle cx="544" cy="192" r="2"/></g>'}
+function wings(){return '<g transform="translate(413 107)"><g class="garden-butterfly" data-butterfly="true"><path d="M0 3Q-30-22-22 0Q-12 19 0 3Q30-22 22 0Q12 19 0 3Z" fill="#efd6a8" stroke="#b89470" stroke-width="1.6"/><path d="M0 1v10m0-10-5-6m5 6 5-6" stroke="#7b7459" fill="none" stroke-linecap="round" stroke-width="1.25"/><circle cx="-9" cy="0" r="2" fill="#c79383"/><circle cx="9" cy="0" r="2" fill="#c79383"/></g></g>'}
+function drops(){return '<g class="garden-drops" stroke="#78a7bf" stroke-width="2.8" stroke-linecap="round">'+Array.from({length:34},(_,i)=>{const x=40+(i*67)%520,y=95+(i*83)%190;return '<path d="M'+x+' '+y+'l-4 10"/>'}).join('')+'</g>'}
+function scene(interactive){return landscape()+[...flowers].sort((a,b)=>a.y-b.y).map(f=>flower(f,interactive)).join('')+(flowers.length>=2?wings():'')+(interactive&&watering?drops():'')}
+function getSVG(){return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="你种下的愿望花园">'+scene(false)+'</svg>'}
+function getLabel(){return flowers.length?flowers.length+'朵花 · '+[...new Set(flowers.map(f=>types[f.type].wish))].join('、'):'还未种下花朵'}
+function isDone(){return flowers.length>0}
+function render(){
+ const board=el('gardenBoard');if(!board)return;
+ board.innerHTML=scene(true);el('gardenCount').textContent=flowers.length+' / '+max+' 朵';el('gardenDone').disabled=!isDone();el('gardenUndo').disabled=!history.length;el('gardenRemove').disabled=selected==null;el('gardenClear').disabled=!flowers.length;
+ if(el('gardenSeeds'))el('gardenSeeds').innerHTML=types.map((t,i)=>`<button class="garden-seed" type="button" data-seed="${i}" aria-pressed="${seed===i}" aria-label="${t.name}，${t.wish}"><svg viewBox="-29 -92 58 97" aria-hidden="true">${flowerShape(i)}</svg><strong>${t.name}</strong><small>${t.wish}</small></button>`).join('');
+ el('gardenHint').textContent=selected!=null?'拖动这朵花调整位置，或把它摘掉。':flowers.length===max?'花圃已经满了。拖动花朵还能改变布局。':flowers.length?'还可以种下更多花，也可以试试给花园浇水。':'点一处空土，种下你的第一朵花。';
+}
+function point(e){const board=el('gardenBoard'),r=board.getBoundingClientRect();return{x:(e.clientX-r.left)*W/r.width,y:(e.clientY-r.top)*H/r.height}}
+function bounded(p){return{x:Math.round(clamp(p.x,35,565)),y:Math.round(clamp(p.y,157,312))}}
+function plant(p){
+ if(flowers.length===max){el('gardenHint').textContent='花圃已满，先摘掉一朵吧。';return}
+ before();flowers.push({...bounded(p),type:seed,id:nextId++});selected=null;changed()
+}
+function init(callback){
+ if(typeof callback==='function')notify=callback; if(initialized){render();return} const board=el('gardenBoard');if(!board)return;initialized=true;try{const s=JSON.parse(localStorage.getItem("tuotuoGardenV3"));if(s&&Array.isArray(s.flowers)&&s.flowers.length<=max&&s.flowers.every(f=>Number.isInteger(f.id)&&Number.isFinite(f.x)&&Number.isFinite(f.y)&&types[f.type])){flowers=s.flowers.map(f=>({...bounded(f),id:f.id,type:f.type}));seed=types[s.seed]?s.seed:0;nextId=Math.max(1,...flowers.map(f=>f.id+1));}}catch(e){}
+ el('gardenSeeds').addEventListener('click',e=>{const b=e.target.closest('[data-seed]');if(b){seed=Number(b.dataset.seed);selected=null;render()}});
+ board.addEventListener('pointerdown',e=>{if(e.button!==0)return;const p=point(e),b=e.target.closest('[data-butterfly]');if(b){butterfly=!butterfly;el('gardenHint').textContent='一只小蝴蝶来赴约啦。';return}const hit=e.target.closest('[data-flower]');if(hit){selected=Number(hit.dataset.flower);const f=flowers.find(f=>f.id===selected);drag={id:f.id,old:snapshot(),dx:f.x-p.x,dy:f.y-p.y,x:p.x,y:p.y,move:false};board.setPointerCapture(e.pointerId);render()}else if(p.y>=147&&p.y<=325){drag={plant:true,x:p.x,y:p.y};board.setPointerCapture(e.pointerId)}})
+ board.addEventListener('pointermove',e=>{if(!drag||drag.plant)return;const p=point(e);if(Math.hypot(p.x-drag.x,p.y-drag.y)>3)drag.move=true;if(drag.move){Object.assign(flowers.find(f=>f.id===drag.id),bounded({x:p.x+drag.dx,y:p.y+drag.dy}));board.innerHTML=scene(true)}})
+ board.addEventListener('pointerup',e=>{if(!drag)return;const d=drag;drag=null;if(board.hasPointerCapture(e.pointerId))board.releasePointerCapture(e.pointerId);if(d.plant){const p=point(e);if(Math.hypot(p.x-d.x,p.y-d.y)<15)plant(p)}else if(d.move){history.push(d.old);changed()}else render()})
+ board.addEventListener('pointercancel',()=>{if(drag&&!drag.plant&&drag.move)flowers=drag.old;drag=null;render()})
+ board.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();const f=e.target.closest('[data-flower]');if(f){selected=+f.dataset.flower;render()}else plant({x:80+(flowers.length*91)%440,y:190+(flowers.length*37)%105})}})
+ el('gardenUndo').addEventListener('click',()=>{if(history.length){flowers=history.pop();selected=null;changed()}})
+ el('gardenRemove').addEventListener('click',()=>{if(selected!=null){before();flowers=flowers.filter(f=>f.id!==selected);selected=null;changed()}})
+ el('gardenClear').addEventListener('click',()=>{if(flowers.length){before();flowers=[];selected=null;changed()}})
+ el('gardenWater').addEventListener('click',()=>{watering=true;render();el('gardenHint').textContent=flowers.length?'喝饱水了，花朵们今天也很开心。':'土壤湿润了，种颗种子吧。';clearTimeout(waterTimer);waterTimer=setTimeout(()=>{watering=false;render()},850)})
+ render()
+}
+function reset(){flowers=[];history=[];seed=0;selected=null;nextId=1;drag=null;clearTimeout(waterTimer);watering=false;changed()}
+window.GardenShop={init,render,getSVG,getLabel,isDone,reset}
+})();
+
+(function(){
+  'use strict';
+  var $=function(id){return document.getElementById(id);};
+  var flavors=[{name:'草莓夹心',color:'#e7a7a3'},{name:'香草戚风',color:'#e8c78d'},{name:'可可奶油',color:'#9a6553'}];
+  var icings=[{name:'奶油白',color:'#fff1d9',side:'#f1d3aa'},{name:'蜜桃粉',color:'#f6c1bf',side:'#e3a19f'},{name:'开心果',color:'#d8e4bd',side:'#a9c294'}];
+  var toppings=[{id:'berry',name:'草莓'},{id:'leaf',name:'薄荷'},{id:'star',name:'糖星星'},{id:'cream',name:'奶油花'},{id:'cherry',name:'樱桃'},{id:'candle',name:'小蜡烛'}];
+  var defaults=function(){return {flavor:0,icing:0,selected:'berry',items:[],lit:false,done:false};};
+  var state=defaults(),history=[],onChange=function(){},drag=null,smoke=false,initialized=false;
+  function valid(s){return s&&Number.isInteger(s.flavor)&&flavors[s.flavor]&&Number.isInteger(s.icing)&&icings[s.icing]&&toppings.some(function(t){return t.id===s.selected;})&&Array.isArray(s.items)&&s.items.length<=32&&s.items.every(function(i){return i&&Number.isFinite(i.x)&&Number.isFinite(i.y)&&toppings.some(function(t){return t.id===i.type;});});}
+  function restore(){try{var s=JSON.parse(localStorage.getItem('tuotuoCakeV3'));if(valid(s))state=s;}catch(e){}}
+  function save(){try{localStorage.setItem('tuotuoCakeV3',JSON.stringify(state));}catch(e){}onChange();}
+  function checkpoint(){history.push(JSON.stringify(state));if(history.length>40)history.shift();}
+  function mutate(fn){checkpoint();fn();render();save();}
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+  function piece(type,lit,blown){
+    if(type==='berry')return '<ellipse cx="1" cy="3" rx="10" ry="4" fill="#805c5630"/><path d="M-12 -15 Q-8 -24 0 -20 Q10 -25 13 -15 Q14 -5 1 4 Q-11 -4 -12 -15Z" fill="#d87576" stroke="#9a544d" stroke-width="1.2"/><path d="M-8 -16 L-10 -22 L-3 -21 L0 -27 L4 -21 L11 -23 L7 -16 Q0 -20 -8 -16" fill="#6d946c" stroke="#527654" stroke-width="1"/><g stroke="#fff1c9" stroke-width="1.1" stroke-linecap="round"><path d="M-6 -12l1 2M3 -13l1 2M8 -9l-1 2M-3 -5l1 2M2 -1l1 1"/></g>';
+    if(type==='leaf')return '<ellipse cy="3" rx="13" ry="3.5" fill="#805c5630"/><g stroke="#64815b" stroke-width="1" stroke-linejoin="round"><path d="M-1 2 Q-20 -1 -17 -20 Q-1 -21 0 -1" fill="#a5bb87"/><path d="M-2 1 Q-3 -15 14 -20 Q18 -5 -2 1" fill="#77a17d"/><path d="M-1 1 L-12 -15M0 1 L11 -15" fill="none"/></g>';
+    if(type==='star')return '<ellipse cy="3" rx="12" ry="3" fill="#805c5630"/><path d="M0 -26 L5 -15 L16 -14 L8 -6 L10 5 L0 0 L-11 5 L-8 -6 L-16 -14 L-5 -15Z" fill="#e9cc79" stroke="#a68749" stroke-width="1.2"/><path d="M-4 -15L0 -22L4 -15" fill="none" stroke="#fff3bb" stroke-width="2" stroke-linecap="round"/>';
+    if(type==='cream')return '<ellipse cy="3" rx="13" ry="4" fill="#a078622b"/><path d="M-12 1Q-16 -6 -10 -10Q-15 -14 -8 -18Q-8 -23 0 -26Q1 -21 7 -20Q13 -17 9 -12Q17 -6 11 1Q0 7 -12 1Z" fill="#fff8e8" stroke="#c7aa8c" stroke-width="1.2"/><path d="M-10 -10Q1 -15 9 -12M-8 -18Q0 -21 7 -20" fill="none" stroke="#dfcab0" stroke-width="1.3"/>';
+    if(type==='cherry')return '<ellipse cy="3" rx="11" ry="3" fill="#805c5630"/><path d="M-4 -8Q-5 -23 5 -30Q11 -28 9 -23" fill="none" stroke="#678261" stroke-width="1.5"/><path d="M5 -29Q19 -38 19 -24Q11 -23 5 -29" fill="#86a27b" stroke="#617d5c" stroke-width="1"/><circle cx="-4" cy="-5" r="9" fill="#b85564" stroke="#8d4550" stroke-width="1.2"/><path d="M-9 -8Q-8 -11 -4 -11" fill="none" stroke="#f3b0a7" stroke-width="2" stroke-linecap="round"/>';
+    return '<ellipse cy="3" rx="7" ry="2.8" fill="#805c5630"/><rect x="-4.8" y="-44" width="9.6" height="45" rx="2.5" fill="#e2b3a7" stroke="#ac7d73" stroke-width="1"/><path d="M-4.5 -36l9.5 8M-4.5 -22l9.5 8M-4.5 -8l9.5 8" stroke="#fff1da" stroke-width="3"/><path d="M0 -44v-5" stroke="#756253" stroke-width="1.6" stroke-linecap="round"/>'+(lit?'<g class="cake-flame"><path d="M0 -50Q-11 -53 1 -68Q1 -61 6 -56Q8 -49 0 -50Z" fill="#f4b966" stroke="#d8944e" stroke-width="1"/><path d="M0 -51Q-4 -56 1 -60Q4 -53 0 -51" fill="#fff4c2"/></g>':'')+(blown?'<path class="cake-smoke" d="M1 -52q-10 -7 0 -12t2 -14" fill="none" stroke="#9c988e" stroke-width="2" stroke-linecap="round"/>':'');
+  }
+  function art(interactive){
+    var f=flavors[state.flavor],c=icings[state.icing],p=interactive?'cs-ui':'cs-keepsake';
+    var out='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" role="img" aria-label="'+esc(getLabel())+'" style="display:block;width:100%;height:auto"><defs><linearGradient id="'+p+'side" x1="0" x2="0" y1="0" y2="1"><stop stop-color="'+c.color+'"/><stop offset="1" stop-color="'+c.side+'"/></linearGradient><linearGradient id="'+p+'plate"><stop stop-color="#c9d5b5"/><stop offset=".5" stop-color="#f5f4df"/><stop offset="1" stop-color="#c0caad"/></linearGradient></defs>';
+    out+='<g opacity=".65" fill="none" stroke="#ad8d79" stroke-width="1"><path d="M52 81h50M77 56v50M382 68h42M403 47v42"/><circle cx="77" cy="81" r="9"/><circle cx="403" cy="68" r="7"/></g><ellipse cx="240" cy="302" rx="178" ry="13" fill="#a67d7430"/><path d="M218 264h44l9 23q8 8 37 12v6H172v-6q28 -4 37 -12z" fill="url(#'+p+'plate)" stroke="#78907f" stroke-width="1.3"/><ellipse cx="240" cy="262" rx="177" ry="34" fill="#9cab8f" stroke="#78907f" stroke-width="1.4"/><ellipse cx="240" cy="253" rx="178" ry="31" fill="url(#'+p+'plate)" stroke="#78907f" stroke-width="1.3"/><ellipse cx="240" cy="253" rx="158" ry="23" fill="none" stroke="#8ba08a" stroke-width="1" stroke-dasharray="2 4"/>';
+    out+='<path d="M103 132v110a137 49 0 0 0 274 0V132Z" fill="url(#'+p+'side)" stroke="#9f8170" stroke-width="1.5"/><path d="M103 212q137 62 274 0v13q-137 62 -274 0z" fill="'+f.color+'" opacity=".90"/><path d="M104 218q137 62 272 0" fill="none" stroke="#f9e8cd" stroke-width="2"/><path d="M103 132q137 70 274 0v21q-16 11 -24 23t-15 -3t-13 20t-16 -5t-12 16t-18 -8t-15 15t-18 -11t-16 15t-17 -16t-16 9t-17 -17t-15 6t-17 -20t-16 1t-14 -18z" fill="'+c.color+'" stroke="#b99485" stroke-width="1.1"/><ellipse cx="240" cy="132" rx="137" ry="55" fill="'+c.color+'" stroke="#a68a78" stroke-width="1.5"/><ellipse cx="240" cy="132" rx="121" ry="44" fill="none" stroke="#bda995" stroke-width="1" stroke-dasharray="3 4" opacity=".67"/>';
+    for(var i=0;i<22;i++){var x=109+i*12.5,dx=(x-240)/137,y=242+30*Math.sqrt(Math.max(0,1-dx*dx));out+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="3.4" fill="'+c.color+'" stroke="#b49b88" stroke-width=".7"/>';}
+    if(interactive)out+='<ellipse data-cake-surface="1" cx="240" cy="132" rx="131" ry="49" fill="transparent"/>';
+    state.items.map(function(o,i){return {o:o,i:i};}).sort(function(a,b){return a.o.y-b.o.y;}).forEach(function(v){out+='<g class="cake-decor" '+(interactive?'data-cake-item="'+v.i+'"':'')+' transform="translate('+v.o.x.toFixed(1)+' '+v.o.y.toFixed(1)+')">'+(interactive?'<rect class="cake-hit" x="-17" y="'+(v.o.type==='candle'?-65:-30)+'" width="34" height="'+(v.o.type==='candle'?70:40)+'"/>':'')+piece(v.o.type,state.lit,interactive&&smoke)+'</g>';});
+    if(interactive&&smoke)out+='<g class="cake-spark" fill="none" stroke="#b49052" stroke-width="2"><path d="M80 119l9 -7m-1 15l12 0m295 -15l-9 -7m7 18l-11 0M200 48l-4 -12M278 48l4 -12"/></g>';
+    return out+'</svg>';
+  }
+  function getLabel(){return flavors[state.flavor].name+' · '+icings[state.icing].name+'蛋糕';}
+  function hasCandle(){return state.items.some(function(i){return i.type==='candle';});}
+  function setPressed(el,on){Array.prototype.forEach.call(el.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.value===String(on)));});}
+  function render(){
+    if(!$('cakeCanvas'))return;
+    $('cakeCanvas').innerHTML=art(true);
+    setPressed($('cakeFlavors'),state.flavor);setPressed($('cakeIcings'),state.icing);setPressed($('cakeToppings'),state.selected);
+    $('cakeUndo').disabled=!history.length;$('cakeClear').disabled=!state.items.length;$('cakeCenter').disabled=state.items.length>=32;
+    $('cakeTicket').textContent=String(state.items.length).padStart(2,'0');
+    $('cakeLight').disabled=!hasCandle()||state.lit||state.done;$('cakeBlow').disabled=!state.lit||state.done;$('cakeDone').disabled=!state.done;
+    $('cakeHint').textContent=state.done?'愿望已经藏好啦。装饰还可以调整。':state.lit?'把眼睛闭一闭，想好一个只属于自己的愿望。':'选好的装饰：'+toppings.find(function(t){return t.id===state.selected;}).name+'。点顶面摆放，拖动可调整位置。';
+    $('cakeWishHint').textContent=state.done?'愿望保密，生日快乐！':state.lit?'准备好了，再把蜡烛吹灭。':hasCandle()?'蜡烛就位，准备点亮它。':'先在蛋糕上放至少一根小蜡烛。';
+    $('cakeStatus').textContent=state.done?'蛋糕已经带着愿望做好了。':'这只蛋糕只有今天才有。';
+  }
+  function point(evt){var svg=$('cakeCanvas').querySelector('svg'),p=svg.createSVGPoint();p.x=evt.clientX;p.y=evt.clientY;try{return p.matrixTransform(svg.getScreenCTM().inverse());}catch(e){var r=svg.getBoundingClientRect();return{x:(evt.clientX-r.left)*480/r.width,y:(evt.clientY-r.top)*330/r.height};}}
+  function constrain(pt){var dx=(pt.x-240)/118,dy=(pt.y-132)/41,d=Math.sqrt(dx*dx+dy*dy);if(d>1){dx/=d;dy/=d;}return{x:240+dx*118,y:132+dy*41};}
+  function onTop(p){return Math.pow((p.x-240)/137,2)+Math.pow((p.y-132)/55,2)<=1.05;}
+  function add(p){if(state.items.length>=32)return;p=constrain(p);mutate(function(){state.items.push({type:state.selected,x:p.x,y:p.y});if(state.selected==='candle'){state.done=false;state.lit=false;}});}
+  function begin(e){if(e.button!==undefined&&e.button!==0)return;var el=e.target.closest('[data-cake-item]'),p=point(e);if(el){e.preventDefault();drag={i:Number(el.dataset.cakeItem),prev:JSON.stringify(state),p:p,moved:false};try{$('cakeCanvas').setPointerCapture(e.pointerId);}catch(err){}return;}if(onTop(p)){e.preventDefault();add(p);}}
+  function move(e){if(!drag)return;e.preventDefault();var p=point(e);if(Math.abs(p.x-drag.p.x)+Math.abs(p.y-drag.p.y)<2&&!drag.moved)return;var item=state.items[drag.i],base=JSON.parse(drag.prev).items[drag.i];var next=constrain({x:base.x+p.x-drag.p.x,y:base.y+p.y-drag.p.y});item.x=next.x;item.y=next.y;drag.moved=true;var el=$('cakeCanvas').querySelector('[data-cake-item="'+drag.i+'"]');if(el)el.setAttribute('transform','translate('+item.x+' '+item.y+')');}
+  function end(){if(!drag)return;if(drag.moved){history.push(drag.prev);if(history.length>40)history.shift();render();save();}drag=null;}
+  function mkOptions(id,values,html){$(id).innerHTML=values.map(function(v,i){return '<button type="button" data-value="'+(v.id===undefined?i:v.id)+'" aria-pressed="false">'+html(v)+'</button>';}).join('');}
+  function init(cb){
+    if(typeof cb==='function')onChange=cb;
+    if(initialized){render();return;}
+    if(!$('cakeCanvas'))return;
+    initialized=true;restore();
+    mkOptions('cakeFlavors',flavors,function(v){return esc(v.name);});
+    mkOptions('cakeIcings',icings,function(v){return '<i style="background:'+v.color+'"></i>'+esc(v.name);});
+    mkOptions('cakeToppings',toppings,function(v){return '<svg viewBox="-20 -32 40 40" aria-hidden="true">'+(v.id==='candle'?'<g transform="translate(0 0) scale(.55)">'+piece(v.id,false,false)+'</g>':piece(v.id,false,false))+'</svg>'+esc(v.name);});
+    ['cakeFlavors','cakeIcings','cakeToppings'].forEach(function(id){$(id).onclick=function(e){var b=e.target.closest('button');if(!b)return;if(id==='cakeToppings'){state.selected=b.dataset.value;render();save();}else mutate(function(){state[id==='cakeFlavors'?'flavor':'icing']=Number(b.dataset.value);});};});
+    $('cakeUndo').onclick=function(){if(!history.length)return;state=JSON.parse(history.pop());render();save();};
+    $('cakeClear').onclick=function(){mutate(function(){state.items=[];state.lit=false;state.done=false;});};
+    $('cakeCenter').onclick=function(){var n=state.items.length,a=n*2.4,r=Math.min(87,14*Math.sqrt(n));add({x:240+r*Math.cos(a),y:132+r*.38*Math.sin(a)});};
+    $('cakeLight').onclick=function(){if(hasCandle()&&!state.lit&&!state.done)mutate(function(){state.lit=true;});};
+    $('cakeBlow').onclick=function(){if(state.lit){smoke=true;mutate(function(){state.lit=false;state.done=true;});setTimeout(function(){smoke=false;render();},1400);}};
+    var canvas=$('cakeCanvas');canvas.addEventListener('pointerdown',begin);canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);
+    render();
+  }
+  window.CakeShop={init:init,render:render,getSVG:function(){return art(false);},getLabel:getLabel,isDone:function(){return state.done;},reset:function(){state=defaults();history=[];smoke=false;render();save();}};
+})();
+
 "use strict";
+(()=>{
 const $=x=>document.getElementById(x);
 const goods=[
 {id:"sleep",name:"好眠",desc:"一整晚安稳的梦",color:"#6c86a5",shape:"moon"},
@@ -95,17 +337,6 @@ const goods=[
 {id:"calm",name:"松弛",desc:"可以慢一点也没关系",color:"#91a99a",shape:"leaf"},
 {id:"sweet",name:"甜蜜",desc:"给日常加一点糖",color:"#d49b91",shape:"cake"},
 {id:"free",name:"自由",desc:"去想去的地方",color:"#9a92bf",shape:"kite"}];
-const seeds=[
-{id:"rose",name:"粉色花",wish:"热爱",color:"#cd8b90",style:0},
-{id:"sun",name:"金色花",wish:"晴朗",color:"#e5b659",style:1},
-{id:"iris",name:"紫色花",wish:"自由",color:"#a89bc9",style:2},
-{id:"white",name:"奶油花",wish:"安宁",color:"#faf0d9",style:3}];
-const yarns=[{name:"莓果粉",color:"#c7838d"},{name:"鼠尾草绿",color:"#80a08d"},{name:"蜜糖杏",color:"#dba766"},{name:"雾霭紫",color:"#9d91bb"}];
-const shapes=[{id:"heart",name:"小心心"},{id:"flower",name:"小花朵"},{id:"star",name:"小星星"}];
-let state={goods:[],flowers:[null,null,null],seed:"rose",yarn:0,shape:"heart",stitches:0,screen:"intro",opened:false};
-const key="tuotuo-little-street-20261228-v1";
-try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&Array.isArray(saved.goods)&&saved.goods.length<=3&&saved.goods.every(x=>goods.some(g=>g.id===x))&&Array.isArray(saved.flowers)&&saved.flowers.length===3&&saved.flowers.every(x=>x===null||seeds.some(g=>g.id===x))&&Number.isInteger(saved.stitches)&&saved.stitches>=0&&saved.stitches<=8&&Number.isInteger(saved.yarn)&&yarns[saved.yarn]&&shapes.some(x=>x.id===saved.shape)){state={...state,...saved,screen:"intro",opened:false}}}catch(e){}
-function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch(e){}}
 const paths={
  moon:'<path d="M40 10C24 21 26 48 53 53 39 67 15 55 15 34 15 19 25 10 40 10Z" fill="C"/><path d="m54 12 2 7 7 2-7 2-2 7-2-7-7-2 7-2Z" fill="#d6b265"/>',
  star:'<path d="m36 6 8 19 20 2-15 13 4 20-17-10-18 10 4-20L7 27l21-2z" fill="C"/><path d="M18 63l3-3m34-45 5-5" stroke="#d8a34e"/>',
@@ -115,28 +346,32 @@ const paths={
  kite:'<path d="m36 8 23 27-23 24-23-24z" fill="C"/><path d="M36 8v51M13 35h46" stroke="#f9e5cc" stroke-width="2"/><path d="M36 59q12 7 2 15" stroke="#a79064" fill="none"/>'
 };
 function icon(g){return '<svg viewBox="0 0 72 74" aria-hidden="true"><g stroke="#8a7156" stroke-width="1.1" stroke-linejoin="round">'+paths[g.shape].replaceAll('fill="C"','fill="'+g.color+'"')+'</g></svg>'}
-function flower(f){if(!f)return '<svg viewBox="0 0 90 130" aria-hidden="true"><path d="M16 116q29-13 58 0" fill="none" stroke="#9a8064" stroke-width="3" stroke-dasharray="2 5"/><circle cx="45" cy="94" r="17" fill="#faf2d5b0" stroke="#9e9b81" stroke-dasharray="3 4"/><path d="M35 94h20M45 84v20" stroke="#8b927d" stroke-width="2"/></svg>';let petals="",c=f.color;
-if(f.style===1){for(let i=0;i<12;i++)petals+='<ellipse cx="45" cy="31" rx="9" ry="17" fill="'+c+'" transform="rotate('+i*30+' 45 48)"/>'; }
-else if(f.style===2){for(let i=0;i<5;i++)petals+='<ellipse cx="45" cy="31" rx="13" ry="22" fill="'+c+'" transform="rotate('+i*72+' 45 48)"/>'; }
-else{for(let i=0;i<(f.style===0?7:5);i++)petals+='<ellipse cx="45" cy="32" rx="'+(f.style===0?13:15)+'" ry="19" fill="'+c+'" transform="rotate('+i*360/(f.style===0?7:5)+' 45 48)"/>'}
-return '<svg viewBox="0 0 90 130" aria-hidden="true"><path d="M45 125V48" stroke="#658d70" stroke-width="4" fill="none"/><path d="M45 88Q16 63 12 92Q30 109 45 96M45 109Q72 84 81 97Q70 120 45 117" fill="#7fa384"/><g stroke="#937c68" stroke-width=".6" stroke-linejoin="round">'+petals+'</g><circle cx="45" cy="48" r="11" fill="'+(f.style===1?"#9d704b":"#e7b95d")+'" stroke="#a67d4f" stroke-width="1"/><circle cx="42" cy="45" r="3" fill="#f3d17c" opacity=".7"/></svg>'}
-function stitchSVG(n=state.stitches,style=state.shape,color=yarns[state.yarn].color){let coords=[];const center=86;if(style==="heart"){coords=[[86,143],[54,118],[30,84],[41,50],[73,56],[86,73],[99,56],[130,50],[142,84],[118,118],[86,143]];}else if(style==="star"){for(let i=0;i<10;i++){let a=-Math.PI/2+i*Math.PI/5,rr=i%2?28:59;coords.push([86+Math.cos(a)*rr,86+Math.sin(a)*rr]);}coords.push(coords[0]);}else{for(let i=0;i<=28;i++){let a=i*Math.PI*2/28,rr=42+13*Math.cos(a*5);coords.push([86+Math.cos(a)*rr,86+Math.sin(a)*rr]);}}const d="M"+coords.map(p=>p.join(",")).join(" L");let markup='<svg viewBox="0 0 172 172" role="img" aria-label="钩织进度"><circle cx="86" cy="86" r="66" fill="none" stroke="#d6c8a944" stroke-dasharray="2 5"/><path d="'+d+'" fill="'+(n===8?color+"36":"none")+'" stroke="#b8a991" stroke-dasharray="3 5" stroke-width="2"/>';
-let count=Math.floor((coords.length-1)*n/8);for(let i=0;i<count;i++){let p=coords[i],q=coords[i+1],mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,dx=q[0]-p[0],dy=q[1]-p[1],len=Math.hypot(dx,dy);let angle=Math.atan2(dy,dx)*180/Math.PI;let loops=Math.max(1,Math.round(len/7));for(let j=0;j<loops;j++){let frac=(j+.5)/loops,x=p[0]+dx*frac,y=p[1]+dy*frac;markup+='<ellipse cx="'+x+'" cy="'+y+'" rx="'+Math.min(6,len/loops*.66)+'" ry="4" transform="rotate('+angle+' '+x+' '+y+')" fill="none" stroke="'+color+'" stroke-width="3.2"/>';}}
-if(n===8)markup+='<circle cx="86" cy="21" r="8" fill="none" stroke="'+color+'" stroke-width="3"/><path d="M82 86l3 4 8-9" stroke="'+color+'" stroke-width="2" fill="none"/>';
-return markup+"</svg>"}
-function show(which){["intro","shop","garden","craft","final"].forEach(x=>$(x).hidden=x!==which);$("introFooter").hidden=which!=="intro";state.screen=which;const step=["intro","shop","garden","craft","final"].indexOf(which);
-[1,2,3].forEach(i=>{$("d"+i).className="dot"+(i<step?" on":"")+(i===step?" now":"")});if(which==="shop")renderShop();if(which==="garden")renderGarden();if(which==="craft")renderCraft();if(which==="final")renderFinal();save();window.scrollTo({top:0,behavior:"instant"});}
-function renderShop(){const choices=state.goods;$("coins").innerHTML=[0,1,2].map(i=>'<span class="coin '+(i<choices.length?"spent":"")+'">'+(i<choices.length?"·":"✦")+'</span>').join("");$("goods").innerHTML=goods.map(g=>'<button class="goods '+(choices.includes(g.id)?"selected":"")+'" data-good="'+g.id+'" aria-pressed="'+choices.includes(g.id)+'">'+icon(g)+'<strong>'+g.name+'</strong><small>'+g.desc+'</small></button>').join("");$("shopNotice").textContent=choices.length===3?"三样宝贝已经放进纸袋，点已选商品仍可以换。":"还剩 "+(3-choices.length)+" 枚金币 · 随心挑选";$("shopNext").disabled=choices.length!==3}
-function renderGarden(){$("seeds").innerHTML=seeds.map(s=>'<button class="seed '+(state.seed===s.id?"selected":"")+'" data-seed="'+s.id+'" aria-pressed="'+(state.seed===s.id)+'" style="--seed:'+s.color+'">'+s.name+' · '+s.wish+'</button>').join("");$("plots").innerHTML=state.flowers.map((id,i)=>{let f=seeds.find(s=>s.id===id);return '<button class="plot '+(f?"":"empty")+'" data-plot="'+i+'" aria-label="花盆 '+(i+1)+(f?"，"+f.wish:"，空")+'">'+flower(f)+'<span class="pot">'+(f?f.wish:"种一颗")+'</span></button>'}).join("");const ct=state.flowers.filter(Boolean).length;$("gardenNotice").textContent=ct===3?"三朵花都开啦！换种子再点一下花盆，即可换花。":"还差 "+(3-ct)+" 朵 · 先选种子，再点空花盆";$("gardenNext").disabled=ct!==3;}
-function renderCraft(){$("workbench").style.setProperty("--yarn",yarns[state.yarn].color);$("hoop").innerHTML=stitchSVG();$("stCount").textContent=state.stitches+" / 8 针";$("yarns").innerHTML=yarns.map((y,i)=>'<button class="swatch '+(i===state.yarn?"selected":"")+'" aria-pressed="'+(i===state.yarn)+'" title="'+y.name+'" aria-label="'+y.name+'" data-yarn="'+i+'" style="--sw:'+y.color+'"></button>').join("");$("shapes").innerHTML=shapes.map(s=>'<button class="shape '+(s.id===state.shape?"selected":"")+'" data-shape="'+s.id+'" aria-pressed="'+(s.id===state.shape)+'">'+s.name+'</button>').join("");$("stitch").disabled=state.stitches===8;$("stitch").textContent=state.stitches===8?"完成啦！":"钩一针";$("undo").disabled=state.stitches===0;$("craftNext").disabled=state.stitches!==8;$("craftNotice").textContent=state.stitches===8?"小挂件已经做好，可以换颜色或拆一针重来。":"每一下都留下一小段毛线，慢慢钩满八针。";}
-function renderFinal(){$("finalHeading").textContent=state.opened?"生日收藏已送达":"礼物已经装好啦";$("finalSub").textContent=state.opened?"每一样，都是你今天亲手选中的。":"打开你亲手收集的小小生日礼盒。";$("previewBox").hidden=true;$("saveMessage").textContent="";$("giftScene").hidden=state.opened;$("finalCard").hidden=!state.opened;$("finalActions").hidden=!state.opened;$("finalItems").innerHTML=state.goods.map(id=>goods.find(g=>g.id===id)).map(g=>'<div>'+icon(g)+'<span>'+g.name+'</span></div>').join("");$("finalFlowers").innerHTML=state.flowers.map(id=>flower(seeds.find(s=>s.id===id))).join("");$("finalCraft").innerHTML=stitchSVG(8)+'<h3>'+yarns[state.yarn].name+'的'+shapes.find(s=>s.id===state.shape).name+'</h3><small>亲手钩好的小小纪念品</small>';}
-function burst(){const cols=["#c7838d","#91a98e","#ddbd72","#aa9dc8","#e1ac85"];for(let i=0;i<54;i++){let s=document.createElement("i");s.className="confetti";s.style.left=(Math.random()*100)+"vw";s.style.background=cols[i%5];s.style.setProperty("--drift",(Math.random()*150-75)+"px");s.style.animationDelay=(Math.random()*.4)+"s";document.body.appendChild(s);setTimeout(()=>s.remove(),2600)}}
-$("enter").onclick=()=>show("shop");$("shopNext").onclick=()=>{if(state.goods.length===3)show("garden")};$("gardenNext").onclick=()=>{if(state.flowers.every(Boolean))show("craft")};$("craftNext").onclick=()=>{if(state.stitches===8){state.opened=false;show("final")}};
-document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.back)show(b.dataset.back);if(b.dataset.good){const id=b.dataset.good,idx=state.goods.indexOf(id);if(idx!==-1)state.goods.splice(idx,1);else if(state.goods.length<3)state.goods.push(id);else{$("shopNotice").textContent="金币已经花完啦，取消一件再挑新的。";return}renderShop();save()}if(b.dataset.seed){state.seed=b.dataset.seed;renderGarden();save()}if(b.dataset.plot){state.flowers[Number(b.dataset.plot)]=state.seed;renderGarden();save()}if(b.dataset.yarn!==undefined){state.yarn=Number(b.dataset.yarn);renderCraft();save()}if(b.dataset.shape){state.shape=b.dataset.shape;renderCraft();save()}});
-$("stitch").onclick=()=>{if(state.stitches<8){state.stitches++;renderCraft();save()}};$("undo").onclick=()=>{if(state.stitches>0){state.stitches--;renderCraft();save()}};$("openGift").onclick=()=>{state.opened=true;renderFinal();burst();save();window.scrollTo({top:0,behavior:"smooth"})};$("again").onclick=()=>{state={goods:[],flowers:[null,null,null],seed:"rose",yarn:0,shape:"heart",stitches:0,screen:"intro",opened:false};save();show("intro")};
-async function drawArt(ctx,svg,x,y,w,h){const u=URL.createObjectURL(new Blob([svg.replace("<svg ","<svg xmlns=\"http://www.w3.org/2000/svg\" ")],{type:"image/svg+xml"}));try{const img=new Image();await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;img.src=u});ctx.drawImage(img,x,y,w,h)}finally{URL.revokeObjectURL(u)}}
-$("saveCard").onclick=async()=>{const b=$("saveCard");b.disabled=true;$("saveMessage").textContent="正在装帧你的收藏…";try{const c=document.createElement("canvas");c.width=900;c.height=1180;const ctx=c.getContext("2d");ctx.fillStyle="#f8f0de";ctx.fillRect(0,0,900,1180);ctx.strokeStyle="#bba179";ctx.lineWidth=3;ctx.strokeRect(28,28,844,1124);ctx.setLineDash([6,8]);ctx.strokeStyle="#d4bd93";ctx.strokeRect(40,40,820,1100);ctx.setLineDash([]);ctx.textAlign="center";ctx.fillStyle="#a7646c";ctx.font="24px Georgia, serif";ctx.fillText("TUOTUO · BIRTHDAY COLLECTION",450,109);ctx.fillStyle="#304c43";ctx.font="bold 63px serif";ctx.fillText("生日快乐！",450,194);ctx.font="24px Georgia, serif";ctx.fillText("12 / 28",450,241);ctx.strokeStyle="#d4bd93";ctx.beginPath();ctx.moveTo(95,270);ctx.lineTo(805,270);ctx.stroke();for(let i=0;i<3;i++){const g=goods.find(g=>g.id===state.goods[i]);await drawArt(ctx,icon(g),150+i*235,305,125,128);ctx.font="31px sans-serif";ctx.fillStyle="#304c43";ctx.fillText(g.name,212+i*235,468);}
-for(let i=0;i<3;i++)await drawArt(ctx,flower(seeds.find(s=>s.id===state.flowers[i])),126+i*92,530,105,160);await drawArt(ctx,stitchSVG(8),555,525,170,170);ctx.font="25px sans-serif";ctx.fillText("愿望花束",258,735);ctx.fillText("手作小挂件",640,735);ctx.fillStyle="#a7646c";ctx.font="bold 33px serif";ctx.fillText("愿你拥有喜欢的每一天",450,833);ctx.fillStyle="#304c43";ctx.font="28px sans-serif";["新的一岁，好好吃饭、好好睡觉，","勇敢去想去的地方，","快乐地做真正喜欢的事。"].forEach((s,i)=>ctx.fillText(s,450,895+i*48));ctx.font="22px Georgia, serif";ctx.fillStyle="#a17b57";ctx.fillText("MADE JUST FOR YOU",450,1097);const png=c.toDataURL("image/png");$("previewImage").src=png;$("downloadImage").href=png;$("previewBox").hidden=false;$("saveMessage").textContent="你的专属收藏图片已生成，手机长按图片保存，电脑可点击下载。";$("previewBox").scrollIntoView({behavior:"smooth",block:"center"})}catch(e){$("saveMessage").textContent="这个浏览器不能直接保存，请截图留念吧。"}finally{b.disabled=false}};
+
+const cabinets=[{name:"窗边木柜",sub:"里面放着两件安静的小东西",ids:["sleep","calm"]},{name:"彩纸箱",sub:"打开看看是谁的好运",ids:["luck","courage"]},{name:"糖果小抽屉",sub:"有一点甜，还有一点想去远方",ids:["sweet","free"],egg:true}];
+const KEY="tuotuo-street-v3-parent";
+let state={things:[],open:[false,false,false],started:false,secretSun:false,secretDrawer:false,opened:false,screen:"intro"};
+try{let s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.things)&&s.things.every(i=>goods.some(g=>g.id===i))&&s.things.length<=3&&Array.isArray(s.open)&&s.open.length===3){state={...state,...s,opened:false,screen:"intro"}}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
+function shopDone(){return state.things.length>0}
+function done(){return [shopDone(),!!window.GardenShop?.isDone(),!!window.CakeShop?.isDone()]}
+function sync(){let a=done();["shopStamp","gardenStamp","cakeStamp"].forEach((id,i)=>{$(id).textContent=a[i]?"已收集 ✓":"未收集";$(id).classList.toggle("done",a[i]);$("d"+(i+1)).className="dot"+(a[i]?" on":"")});$("mapGift").disabled=!a.every(Boolean);$("streetStatus").textContent="礼盒里已有 "+a.filter(Boolean).length+" / 3 份小礼物"+(state.secretSun||state.secretDrawer?" · 已发现 "+(Number(state.secretSun)+Number(state.secretDrawer))+" 个小秘密":"");if(state.secretSun){$("mapSecretNote").hidden=false;$("mapSecretNote").textContent="太阳旁藏着一张小纸条：有些日子只属于你，今天就是其中之一。"}else $("mapSecretNote").hidden=true}
+function renderStreet(){let m=state.started;$("entryCopy").hidden=m;$("mapCopy").hidden=!m;$("mapOverlay").hidden=!m;$("introFooter").hidden=m;sync()}
+function show(which){if(which==="map"){state.started=true;which="intro"}let screen=which;["intro","shop","garden","craft","final"].forEach(x=>$(x).hidden=x!==screen);$("introFooter").hidden=screen!=="intro"||state.started;state.screen=screen;if(screen==="intro")renderStreet();if(screen==="shop")renderShop();if(screen==="garden")window.GardenShop.render();if(screen==="craft")window.CakeShop.render();if(screen==="final")renderFinal();sync();save();window.scrollTo({top:0,behavior:"auto"})}
+function renderShop(){let n=state.things.length;$("coins").innerHTML=[0,1,2].map(i=>'<span class="coin '+(i<n?'spent':'')+'">'+(i<n?'·':'✦')+'</span>').join("");$("cabinet").innerHTML=cabinets.map((d,i)=>'<div class="drawer '+(state.open[i]?'open':'')+'"><button class="drawer-handle" data-drawer="'+i+'" aria-expanded="'+state.open[i]+'"><span class="dtitle">'+d.name+'<small>'+d.sub+'</small></span><span class="drawer-knob">'+(state.open[i]?'−':'+')+'</span></button>'+(state.open[i]?'<div class="drawer-inner">'+d.ids.map(id=>{let g=goods.find(q=>q.id===id);return '<button class="goods '+(state.things.includes(id)?'selected':'')+'" data-good="'+id+'" aria-pressed="'+state.things.includes(id)+'">'+icon(g)+'<strong>'+g.name+'</strong><small>'+g.desc+'</small></button>'}).join("")+(d.egg?'<button class="secret-item" id="drawerSecret">'+(state.secretDrawer?'✦ 小纸条已收藏':'柜子最里面有张折起来的纸条…')+'</button>':'')+'</div>':'')+'</div>').join("");$("basketItems").innerHTML=n?state.things.map(id=>{let g=goods.find(x=>x.id===id);return '<button class="basket-tag" data-good="'+id+'" aria-label="放回'+g.name+'">'+icon(g)+g.name+' ×</button>'}).join(""):'<span class="basket-empty">纸袋还是空空的。</span>';$("shopNotice").textContent=n===3?"金币花完了，想换东西就点击纸袋里的宝贝。":"还剩 "+(3-n)+" 枚金币；拉开不同的柜子试试。";$("shopNext").disabled=n===0}
+function getItemSVG(g){return icon(g)}
+function renderFinal(){$("giftScene").hidden=state.opened;$("finalCard").hidden=!state.opened;$("finalActions").hidden=!state.opened;$("previewBox").hidden=true;$("saveMessage").textContent="";$("finalHeading").textContent=state.opened?"生日收藏已送达":"礼物已经装好啦";$("finalSub").textContent=state.opened?"这条小街里，每一份喜爱都是你亲手留下的。":"打开你亲手收集的小小生日礼盒。";$("finalItems").innerHTML=state.things.map(id=>goods.find(g=>g.id===id)).map(g=>'<div>'+getItemSVG(g)+'<span>'+g.name+'</span></div>').join("");$("finalFlowers").innerHTML=window.GardenShop.getSVG();$("finalCraft").innerHTML=window.CakeShop.getSVG()+'<h3>'+esc(window.CakeShop.getLabel())+'</h3><small>你亲手装饰的蛋糕</small>'}
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function burst(){let colors=["#c7838d","#91a98e","#ddbd72","#aa9dc8","#e1ac85"];for(let i=0;i<54;i++){let s=document.createElement("i");s.className="confetti";s.style.left=(Math.random()*100)+"vw";s.style.background=colors[i%5];s.style.setProperty("--drift",(Math.random()*150-75)+"px");s.style.animationDelay=(Math.random()*.4)+"s";document.body.appendChild(s);setTimeout(()=>s.remove(),2600)}}
+document.addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;if(b.dataset.go){show(b.dataset.go);return}if(b.dataset.back){show(b.dataset.back);return}if(b.dataset.drawer!==undefined){let i=Number(b.dataset.drawer);state.open[i]=!state.open[i];renderShop();save();return}if(b.dataset.good){let id=b.dataset.good,ix=state.things.indexOf(id);if(ix>=0)state.things.splice(ix,1);else if(state.things.length<3)state.things.push(id);else{$("shopNotice").textContent="金币不够了，先把一件宝贝放回去吧。";return}renderShop();sync();save();return}if(b.id==="drawerSecret"){state.secretDrawer=true;renderShop();$("shopNotice").textContent="小纸条：你不用总是很厉害，开心的时候做自己就好。";sync();save()}});
+$("enter").onclick=()=>show("map");$("sunSecret").onclick=()=>{state.secretSun=true;sync();save()};$("shopNext").onclick=()=>{if(shopDone())show("map")};$("mapGift").onclick=()=>{if(done().every(Boolean)){state.opened=false;show("final")}};$("gardenDone").onclick=()=>{if(window.GardenShop.isDone())show("map")};$("cakeDone").onclick=()=>{if(window.CakeShop.isDone())show("map")};
+$("openGift").onclick=()=>{state.opened=true;renderFinal();burst();save();window.scrollTo({top:0,behavior:"smooth"})};$("returnStreet").onclick=()=>show("map");$("again").onclick=()=>{state={things:[],open:[false,false,false],started:false,secretSun:false,secretDrawer:false,opened:false,screen:"intro"};window.GardenShop.reset();window.CakeShop.reset();save();show("intro")};
+async function drawArt(ctx,markup,x,y,w,h){let svg=String(markup);if(!svg.includes('xmlns="http://www.w3.org/2000/svg"'))svg=svg.replace("<svg","<svg xmlns=\"http://www.w3.org/2000/svg\"");let u=URL.createObjectURL(new Blob([svg],{type:"image/svg+xml"}));try{const img=new Image();await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;img.src=u});let scale=Math.min(w/img.width,h/img.height);let iw=img.width*scale,ih=img.height*scale;ctx.drawImage(img,x+(w-iw)/2,y+(h-ih)/2,iw,ih)}finally{URL.revokeObjectURL(u)}}
+$("saveCard").onclick=async()=>{let b=$("saveCard");b.disabled=true;$("saveMessage").textContent="正在装帧你的收藏…";try{let c=document.createElement("canvas");c.width=900;c.height=1180;let ctx=c.getContext("2d");ctx.fillStyle="#f8f0de";ctx.fillRect(0,0,900,1180);ctx.strokeStyle="#bba179";ctx.lineWidth=3;ctx.strokeRect(28,28,844,1124);ctx.setLineDash([6,8]);ctx.strokeStyle="#d4bd93";ctx.strokeRect(40,40,820,1100);ctx.setLineDash([]);ctx.textAlign="center";ctx.fillStyle="#a7646c";ctx.font="24px Georgia, serif";ctx.fillText("TUOTUO · BIRTHDAY COLLECTION",450,109);ctx.fillStyle="#304c43";ctx.font="bold 63px serif";ctx.fillText("生日快乐！",450,194);ctx.font="24px Georgia, serif";ctx.fillText("12 / 28",450,241);ctx.strokeStyle="#d4bd93";ctx.beginPath();ctx.moveTo(95,270);ctx.lineTo(805,270);ctx.stroke();
+for(let i=0;i<state.things.length;i++){let g=goods.find(g=>g.id===state.things[i]);let cx=450+(i-(state.things.length-1)/2)*235;await drawArt(ctx,icon(g),cx-65,305,130,128);ctx.font="31px sans-serif";ctx.fillStyle="#304c43";ctx.fillText(g.name,cx,468)}
+await drawArt(ctx,window.GardenShop.getSVG(),86,500,355,225);await drawArt(ctx,window.CakeShop.getSVG(),475,500,330,225);ctx.font="25px sans-serif";ctx.fillText("你的愿望花园",264,755);ctx.fillText("你的生日蛋糕",640,755);ctx.fillStyle="#a7646c";ctx.font="bold 33px serif";ctx.fillText("愿你拥有喜欢的每一天",450,833);ctx.fillStyle="#304c43";ctx.font="28px sans-serif";["新的一岁，好好吃饭、好好睡觉，","勇敢去想去的地方，","快乐地做真正喜欢的事。"].forEach((s,i)=>ctx.fillText(s,450,895+i*48));ctx.font="22px Georgia, serif";ctx.fillStyle="#a17b57";ctx.fillText("MADE JUST FOR YOU",450,1097);let png=c.toDataURL("image/png");$("previewImage").src=png;$("downloadImage").href=png;$("previewBox").hidden=false;$("saveMessage").textContent="你的专属收藏图已准备好，手机长按图片保存，电脑可点击下载。";$("previewBox").scrollIntoView({behavior:"smooth",block:"center"})}catch(e){console.error(e);$("saveMessage").textContent="此浏览器不能生成图片，可以截图留念。"}finally{b.disabled=false}};
+window.GardenShop.init(sync);window.CakeShop.init(sync);
 show("intro");
+})();
+
 </script>
 </body></html>
