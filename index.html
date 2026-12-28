@@ -150,40 +150,53 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
 /* Small-height view: only the nonessential heading copy and margins contract. */
 @media(max-width:420px) and (max-height:700px){.topbar{padding-top:9px;padding-bottom:8px}.hero{padding-top:15px;gap:14px}.hero .hero-art{width:min(100%,290px)}.hero:has(#mapCopy:not([hidden])) .hero-art{width:min(100%,240px)}.hero-copy .route{margin-top:10px}.hero .lead{margin:8px auto 12px}.scene-head{margin-top:13px;margin-bottom:10px}#craft .cake-heading .muted{display:none}#craft .cake-heading{margin-bottom:7px}#craft .cake-board{padding:5px 7px}#craft .cake-canvas svg{width:min(100%,300px);margin:auto}#craft .cake-tools button{min-height:35px}#craft .cake-footer{padding-top:6px}#craft .cake-toppings button{min-height:43px}#craft .cake-toppings svg{width:25px;height:25px}}
 
+
+#craft .cake-scroll-hint{display:none}
+@media(max-width:680px){#craft .cake-toppings{grid-template-columns:none;grid-template-rows:repeat(2,minmax(44px,auto));grid-auto-columns:calc((100% - 24px)/7);grid-auto-flow:column;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;padding-bottom:2px}#craft .cake-toppings button{scroll-snap-align:start;min-width:0;white-space:normal;overflow-wrap:anywhere}#craft .cake-toppings button[data-value="march37"]{order:-4}#craft .cake-toppings button[data-value="camera37"]{order:-3}#craft .cake-toppings button[data-value="danHeng"]{order:-2}#craft .cake-toppings button[data-value="lingCookie"]{order:-1}#craft .cake-scroll-hint{display:inline;color:#99776b;margin-left:3px}}
 /* Final collection: identical art frames and caption baselines on both cards. */
 .treasure.collection-art{display:grid;grid-template-rows:auto 18px auto;align-content:start;gap:4px;padding:12px;min-height:0}.collection-image{width:100%;aspect-ratio:600/340;display:grid;place-items:center;min-width:0;overflow:hidden}.collection-image svg{width:100%!important;height:100%!important;max-height:none;display:block;margin:0;object-fit:contain}.collection-image.cake-art svg{transform:translateY(-3%)}.collection-subtitle{display:flex;justify-content:center;align-items:flex-end;text-align:center;font-size:10px;color:#67785f;line-height:1.25;min-width:0;overflow-wrap:anywhere}.treasure.collection-art h3{margin:0;font-size:14px;line-height:1.45;font-weight:600;text-align:center;overflow-wrap:anywhere}.treasure.gift-items h3{font-weight:600;line-height:1.45}@media(max-width:680px){.treasure.collection-art{grid-template-rows:auto 26px auto;padding:9px;gap:3px}.treasure.collection-art h3{font-size:14px;line-height:1.45}}
 
-/* One silent cinematic wish: candlelight, a brief night, then a little galaxy. */
-.wish-celebration{position:fixed;inset:0;z-index:1000;overflow:hidden;isolation:isolate;pointer-events:auto;animation:wishSceneExit 6.65s linear both;background:#101b31;color:#fff5dd}
-.wish-night{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 72%,#49384e 0%,#24304a 34%,#121b32 70%,#0b1527 100%);animation:wishNightIn .54s ease-out both;z-index:0}
-.wish-night:after{content:"";position:absolute;inset:12px;border:1px solid #e8cca126;border-radius:4px;pointer-events:none}
-.wish-cosmos{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
-.wish-candle-stage{position:absolute;left:50%;top:48%;width:min(82vw,490px);transform:translate(-50%,-50%);z-index:2;animation:wishCakeExit 2.15s ease-in-out both;pointer-events:none;filter:drop-shadow(0 16px 22px #0007)}
-.wish-candle-stage:before{content:"";position:absolute;inset:-26% -12% 0;z-index:-1;background:radial-gradient(ellipse,#f4c98945,#efb76c12 36%,transparent 70%);animation:wishHalo 1.5s ease-in-out both}
-.wish-candle-stage svg{width:100%;height:auto;display:block;filter:brightness(.84) saturate(.79)}
-.wish-candle-stage .cake-flame{transform-box:fill-box;transform-origin:50% 100%;animation:wishCandleFade 1.07s ease-in both;filter:drop-shadow(0 0 4px #ffd27c) drop-shadow(0 0 12px #efbf66)}
-.wish-candle-stage .cake-candle-smoke{animation:wishSmokeRise 1.25s .85s ease-out both;opacity:0}
-.wish-celebration-copy{position:absolute;top:49%;left:50%;width:min(92%,700px);transform:translate(-50%,-50%);z-index:3;text-align:center;padding:20px 8px;pointer-events:none;animation:wishMessage 6.65s ease both}
-.wish-celebration-copy:before{content:"";position:absolute;inset:-30% -8%;z-index:-1;background:radial-gradient(ellipse,#151f36ba 0%,#15213a6b 32%,transparent 66%)}
-.wish-celebration-copy span{font:600 12px Georgia,serif;letter-spacing:.24em;color:#f5d99b}
-.wish-celebration-copy strong{display:block;color:#fff5da;font-family:"Songti SC","SimSun",Georgia,serif;font-weight:600;font-size:clamp(33px,8vw,70px);line-height:1.35;margin:15px 0 10px;text-shadow:0 2px 25px #f7d6a443,0 0 4px #e8cda344;white-space:nowrap;letter-spacing:.015em}
-.wish-celebration-copy p{margin:0;color:#f2e3c8;font-size:clamp(12px,3.4vw,16px);letter-spacing:.075em;line-height:1.6}
-.wish-signet{display:flex;align-items:center;justify-content:center;gap:9px;color:#d8b878;margin-bottom:17px;font:22px Georgia,serif}
-.wish-signet:before,.wish-signet:after{content:"";height:1px;width:36px;background:linear-gradient(90deg,transparent,#d6ac6f)}
-.wish-signet:after{transform:rotate(180deg)}
-.wish-skip{position:absolute;right:21px;bottom:max(22px,env(safe-area-inset-bottom));background:#16243b96;border:1px solid #e8cda45c;color:#f7e8cc;border-radius:20px;padding:6px 12px;min-height:34px;z-index:4;font-size:11px;letter-spacing:.06em;box-shadow:none}
-@keyframes wishNightIn{from{opacity:0}to{opacity:1}}
-@keyframes wishSceneExit{0%{opacity:0}7%,91%{opacity:1}100%{opacity:0}}
-@keyframes wishCakeExit{0%{opacity:0;transform:translate(-50%,-48%) scale(.92)}20%,48%{opacity:1;transform:translate(-50%,-50%) scale(1)}72%{opacity:.35;transform:translate(-50%,-50%) scale(.985)}100%{opacity:0;transform:translate(-50%,-54%) scale(.96)}}
-@keyframes wishHalo{0%,50%{opacity:1}75%{opacity:.25}100%{opacity:0}}
-@keyframes wishCandleFade{0%,30%{opacity:1;transform:rotate(-4deg) scale(.94,1.06)}48%{opacity:1;transform:rotate(7deg) scale(1.08,.98)}70%{opacity:1;transform:rotate(-9deg) scale(.9,1.04)}90%{opacity:0;transform:rotate(24deg) scale(.65,.8)}100%{opacity:0}}
-@keyframes wishSmokeRise{0%{opacity:0;transform:translateY(3px)}18%{opacity:.64}75%{opacity:.18}100%{opacity:0;transform:translateY(-22px)}}
-@keyframes wishMessage{0%,24%{opacity:0;transform:translate(-50%,-43%) scale(.95)}38%,84%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-51%) scale(1)}}
-@media(max-width:460px){.wish-night:after{inset:8px}.wish-celebration-copy{width:96%}.wish-celebration-copy span{font-size:10px;letter-spacing:.19em}.wish-signet{margin-bottom:12px}.wish-skip{right:15px}}
-@media(prefers-reduced-motion:reduce){.wish-celebration{animation:none}.wish-candle-stage{display:none}.wish-night,.wish-celebration-copy{animation:none}.wish-celebration-copy{opacity:1;transform:translate(-50%,-50%)}}
+/* WISH-ANIMATION v15 START — a miniature illuminated theatre, not a starry wallpaper. */
+.wish-celebration{position:fixed;inset:0;z-index:1000;overflow:hidden;isolation:isolate;pointer-events:auto;background:#171d2b;color:#fff5e2;animation:wishTheatreExit 5.9s linear both}
+.wish-night{position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse at 50% 65%,#6b4744 0%,#3b2d3b 29%,#222639 59%,#111b2b 100%)}
+.wish-night:after{position:absolute;inset:0;content:"";background:radial-gradient(ellipse at 50% 66%,#f2a87938 0%,#dc8b6d17 32%,transparent 60%);opacity:0;animation:wishWarmReturn 5.9s ease both}
+.wish-stage-light{position:absolute;z-index:1;left:50%;top:70%;width:min(112vw,760px);height:min(43vh,360px);transform:translate(-50%,-50%);background:radial-gradient(ellipse,#f9cb8a48 0%,#eab17c21 33%,transparent 71%);animation:wishStageLight 5.9s ease both;pointer-events:none}
+.wish-cosmos{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.wish-candle-stage{position:absolute;left:50%;top:65%;width:min(91vw,610px);transform:translate(-50%,-50%);z-index:2;pointer-events:none;animation:wishCakeMood 5.9s ease both}
+.wish-candle-stage:after{content:"";position:absolute;z-index:-1;left:7%;right:7%;bottom:-1%;height:12%;background:radial-gradient(ellipse,#0c101d99 0%,transparent 75%);filter:blur(5px)}
+.wish-candle-stage svg{width:100%;height:auto;display:block;overflow:visible;filter:drop-shadow(0 12px 14px #090d1780)}
+.wish-candle-stage .cake-flame{transform-box:fill-box;transform-origin:50% 100%;animation:wishFlameBlown .90s .25s ease-in forwards;filter:drop-shadow(0 0 4px #ffd481) drop-shadow(0 0 12px #f6b65c)}
+.wish-candle-stage .cake-candle-smoke{animation:wishSmokeCurl 1.15s 1.05s ease-out both;opacity:0}
+.wish-candle-stage .cake-candle-reflection{animation:wishReflectionOut .6s .64s ease forwards}
+.wish-celebration-copy{position:absolute;top:29%;left:50%;width:min(95%,690px);transform:translate(-50%,-50%);z-index:4;text-align:center;padding:15px 4px;pointer-events:none;animation:wishGreeting 5.9s ease both}
+.wish-celebration-copy:before{content:"";position:absolute;inset:-45% -8%;z-index:-1;background:radial-gradient(ellipse,#2d24399a 0%,#2d243938 42%,transparent 69%)}
+.wish-celebration-copy span{font:600 12px Georgia,serif;color:#f7d792;letter-spacing:.28em}
+.wish-celebration-copy strong{display:block;font-family:"Songti SC","SimSun",Georgia,serif;font-weight:600;color:#fff1d4;font-size:clamp(31px,8.7vw,72px);line-height:1.35;letter-spacing:.035em;margin:12px 0 8px;white-space:nowrap;text-shadow:0 1px 1px #884e43,0 0 26px #ffbfa867}
+.wish-celebration-copy p{font-size:clamp(12px,3.4vw,16px);margin:0;color:#f2dec1;letter-spacing:.08em;line-height:1.6}
+.wish-signature-rule{width:78px;height:1px;background:linear-gradient(90deg,transparent,#f3c77e,transparent);margin:17px auto 0}
+.wish-skip{position:absolute;right:19px;bottom:max(22px,env(safe-area-inset-bottom));background:#24304477;border:1px solid #e8cda44d;color:#f6e9cc;border-radius:20px;padding:7px 13px;min-height:35px;z-index:5;font-size:11px;letter-spacing:.06em;box-shadow:none}
+@keyframes wishTheatreExit{0%,91%{opacity:1}100%{opacity:0}}
+@keyframes wishWarmReturn{0%,26%{opacity:0}45%,83%{opacity:1}100%{opacity:.42}}
+@keyframes wishStageLight{0%{opacity:.92}16%{opacity:.74}22%,25%{opacity:.05}45%,82%{opacity:1}100%{opacity:.6}}
+@keyframes wishCakeMood{0%,12%{filter:brightness(.70) saturate(.84);transform:translate(-50%,-50%) scale(1)}20%,25%{filter:brightness(.35) saturate(.65);transform:translate(-50%,-50%) scale(1)}42%{filter:brightness(1.10) saturate(.97);transform:translate(-50%,-50%) scale(1.018)}55%,90%{filter:brightness(.96) saturate(.95);transform:translate(-50%,-50%) scale(1)}100%{filter:brightness(.92);transform:translate(-50%,-50%) scale(1)}}
+@keyframes wishFlameBlown{0%{opacity:1;transform:rotate(-7deg) scale(.94,1.08)}33%{opacity:1;transform:rotate(9deg) scale(1.05,.95)}70%{opacity:1;transform:rotate(32deg) scale(.75,1.15)}83%{opacity:.65;transform:rotate(68deg) scale(.40,1.35)}100%{opacity:0;transform:rotate(75deg) scale(.15,.65)}}
+@keyframes wishSmokeCurl{0%{opacity:0;transform:translate(0,0)}18%{opacity:.75}100%{opacity:0;transform:translate(15px,-25px)}}
+@keyframes wishReflectionOut{0%{opacity:1}100%{opacity:0}}
+@keyframes wishGreeting{0%,34%{opacity:0;transform:translate(-50%,-42%) scale(.94)}48%,88%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-52%) scale(1)}}
+@media(max-width:460px){.wish-candle-stage{width:96vw;top:65%}.wish-celebration-copy{top:29%;width:97%}.wish-celebration-copy span{font-size:10px;letter-spacing:.2em}.wish-signature-rule{margin-top:12px}.wish-skip{right:15px}}
+@media(max-height:460px) and (orientation:landscape){.wish-candle-stage{width:min(64vw,420px);top:71%}.wish-celebration-copy{top:23%}.wish-celebration-copy strong{font-size:34px}.wish-signature-rule{margin-top:6px}}
+@media(prefers-reduced-motion:reduce){.wish-celebration,.wish-night:after,.wish-stage-light,.wish-candle-stage,.wish-celebration-copy,.wish-candle-stage .cake-flame,.wish-candle-stage .cake-candle-smoke,.wish-candle-stage .cake-candle-reflection{animation:none}.wish-candle-stage .cake-flame,.wish-candle-stage .cake-candle-smoke,.wish-candle-stage .cake-candle-reflection{opacity:0}.wish-celebration-copy{opacity:1}.wish-stage-light{opacity:1}.wish-night:after{opacity:1}}
+/* WISH-ANIMATION v15 CSS END */
+
+/* One compact sound toggle; no extra toolbar. */
+.topbar .street-meta{display:flex;align-items:center;gap:9px;white-space:nowrap}
+.topbar .street-sound{border:1px solid #bcb79e;border-radius:50%;width:30px;height:30px;line-height:1;padding:0;background:#fffaf0;color:#557065;font:19px Georgia,serif;display:inline-grid;place-items:center;cursor:pointer;flex:none}
+.topbar .street-sound[aria-pressed=false]{color:#a89f8f;background:#f2ece0;text-decoration:line-through}
+@media(max-width:680px){.topbar .street-meta{gap:5px}.topbar .street-sound{width:26px;height:26px;font-size:16px}.topbar .brand{gap:4px;letter-spacing:.035em}.topbar .brand span{font-size:10px}.topbar .progress{gap:4px}}
+
 </style></head>
 <body>
-<div class="shell" id="app"><header class="topbar"><button type="button" class="brand home-brand" id="coverHome" aria-label="回到生日扉页"><i>✦</i><span>TUOTUO'S LITTLE STREET</span></button><div class="progress" aria-label="旅程进度"><span class="dot" id="d1"></span><span class="dot" id="d2"></span><span class="dot" id="d3"></span></div><time>12 / 28</time></header>
+<div class="shell" id="app"><header class="topbar"><button type="button" class="brand home-brand" id="coverHome" aria-label="回到生日扉页"><i>✦</i><span>TUOTUO'S LITTLE STREET</span></button><div class="progress" aria-label="旅程进度"><span class="dot" id="d1"></span><span class="dot" id="d2"></span><span class="dot" id="d3"></span></div><div class="street-meta"><time>12 / 28</time><button type="button" class="street-sound" id="streetSound" aria-label="关闭音乐和音效" aria-pressed="true" title="关闭声音">♫</button></div></header>
 <main>
 <section class="screen hero" id="intro">
 <div class="hero-copy">
@@ -259,7 +272,7 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
     <div class="cake-controls"><div class="mobile-cake-tabs" role="tablist" aria-label="蛋糕装饰选项"><button type="button" role="tab" data-cake-tab="flavor" aria-selected="false">口味</button><button type="button" role="tab" data-cake-tab="icing" aria-selected="false">奶油色</button><button type="button" role="tab" data-cake-tab="side" aria-selected="false">侧面</button><button type="button" role="tab" data-cake-tab="toppings" aria-selected="true">装饰</button></div>
       <fieldset data-cake-panel="flavor"><legend><span>01</span> 今天的夹心</legend><div id="cakeFlavors" class="cake-options"></div></fieldset>
       <fieldset data-cake-panel="icing"><legend><span>02</span> 奶油的颜色</legend><div id="cakeIcings" class="cake-options cake-icing"></div></fieldset>
-      <fieldset data-cake-panel="side"><legend><span>03</span> 侧面裱花</legend><div id="cakeSides" class="cake-options cake-sides"></div></fieldset><fieldset class="mobile-active" data-cake-panel="toppings"><legend><span>04</span> 自由装点 · 14 种</legend><div id="cakeToppings" class="cake-options cake-toppings"></div><small>轻点可添加，即使点到已有装饰也能继续摆放。最多 48 件。</small></fieldset>
+      <fieldset data-cake-panel="side"><legend><span>03</span> 侧面裱花</legend><div id="cakeSides" class="cake-options cake-sides"></div></fieldset><fieldset class="mobile-active" data-cake-panel="toppings"><legend><span>04</span> 自由装点 · 19 种</legend><div id="cakeToppings" class="cake-options cake-toppings"></div><small>轻点可添加，即使点到已有装饰也能继续摆放。最多 48 件。<span class="cake-scroll-hint">左右滑动查看更多。</span></small></fieldset>
       
     </div>
   </div>
@@ -269,12 +282,95 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
 <section class="screen" id="final" hidden>
 <div class="final-head"><p class="eyebrow">Special delivery · December 28</p><h2 id="finalHeading">礼物已经装好啦</h2><p id="finalSub" class="muted">打开你亲手收集的小小生日礼盒。</p></div>
 <div class="gift-scene" id="giftScene"><span class="sparkle" style="left:13%;top:29%">✦</span><span class="sparkle" style="right:16%;top:19%;animation-delay:.5s">✧</span><span class="sparkle" style="right:12%;bottom:22%;animation-delay:.8s">✦</span><span class="sparkle" style="left:17%;bottom:15%;animation-delay:1s">✧</span><button class="gift" id="openGift" aria-label="打开生日礼物"><svg viewBox="0 0 240 205" role="img" aria-label="带蝴蝶结的礼盒"><g stroke="#805f52" stroke-width="1.6" stroke-linejoin="round"><path d="M29 78L120 47 212 78 120 110Z" fill="#edc1af"/><path d="M29 78v90l91 29v-87z" fill="#d7978e"/><path d="M120 110l92-32v90l-92 29z" fill="#c8827e"/><path d="M22 65l98-32 98 32v25l-98 33-98-33z" fill="#efc6b1"/><path d="M22 65l98 34 98-34-98-32z" fill="#ffe6c5"/><path d="M103 104l32 10v78l-15 5-17-5z" fill="#d8b775" stroke="none"/><path d="M104 60l31 10 46-15-29-10zM84 45l96 33-22 8-96-34z" fill="#d8b775" stroke="none"/><path d="M120 68c-56-2-80-50-43-48 20 1 35 22 43 48zm0 0c55-2 78-50 41-48-19 1-32 22-41 48z" fill="#bc8e52"/><path d="M120 63c-30-12-36-26-43-29m43 29c30-12 35-26 41-29" fill="none" stroke="#e9cb88" stroke-width="5"/><path d="M120 68l-21 51 23-8 11 9 4-47" fill="#d6b171"/><ellipse cx="120" cy="65" rx="15" ry="12" fill="#d9b772"/></g></svg><span class="gift-label">轻轻打开</span></button></div>
-<div class="final-card" id="finalCard" hidden><div class="final-title"><p class="eyebrow">Birthday collection · No. 1228</p><h2>坨坨，生日快乐！</h2><p>THIS LITTLE WORLD IS YOURS.</p></div><div class="treasures"><div class="treasure gift-items"><div class="icons" id="finalItems"></div><h3 id="itemWishHeading">来自杂货铺的祝愿</h3></div><div class="treasure collection-art"><div class="collection-image" id="finalFlowers"></div><div class="collection-subtitle" aria-hidden="true"></div><h3 id="finalGardenHeading">你的小花园</h3></div><div class="treasure collection-art" id="finalCraft"></div></div><div class="note"><div class="salute">亲爱的坨坨：</div><p>生日快乐！虽然我们不能经常见面，但希望你打开这条小街的时候，也能感受到这一份专门留给你的心意。</p><p id="personalWish"></p><p>新的一岁还有很多日子没拆封，希望你在每个平凡的日子里，都能找到一点值得期待的东西。生日快乐，坨坨。</p><div class="sign">From me · 12.28</div></div></div>
+<div class="final-card" id="finalCard" hidden><div class="final-title"><p class="eyebrow">Birthday collection · No. 1228</p><h2>坨坨，生日快乐！</h2><p>THIS LITTLE WORLD IS YOURS.</p></div><div class="treasures"><div class="treasure gift-items"><div class="icons" id="finalItems"></div><h3 id="itemWishHeading">来自杂货铺的祝愿</h3></div><div class="treasure collection-art"><div class="collection-image" id="finalFlowers"></div><div class="collection-subtitle" aria-hidden="true"></div><h3 id="finalGardenHeading">你的小花园</h3></div><div class="treasure collection-art" id="finalCraft"></div></div><div class="note"><div class="salute">亲爱的坨坨：</div><p>生日快乐！我们不能经常见面，所以送你一条小街，和你云逛街咯。</p><p id="personalWish"></p><p>今天是你的日子。想要的东西、想去的地方、想成为的自己，都值得期待。愿你每天都能收获属于自己的幸福，愿你遇到的事情都有好的结果，愿你平平安安。</p><div class="sign">From me · 12.28</div></div></div>
 <div class="after-actions" id="finalActions" hidden><button class="secondary" id="again">再逛一次小街 ↻</button><button class="secondary" id="returnStreet">回去修改收藏</button><button class="primary" id="saveCard">保存我的生日收藏 ↓</button></div>
 <p class="station-note" id="saveMessage" aria-live="polite"></p><div id="previewBox" hidden style="max-width:360px;margin:16px auto 0;text-align:center"><img id="previewImage" alt="Tuotuo 的专属生日收藏图" style="display:block;width:100%;border:1px solid #c9b38d;border-radius:8px;margin-bottom:12px"><a id="downloadImage" download="Tuotuo-生日收藏.png" style="color:#304c43;font-size:14px;padding:10px;display:inline-block">下载 PNG 图片 ↓</a></div>
 </section>
 </main><footer><span>MADE FOR TUOTUO · 12.28</span><span>所有选择仅留在此设备</span></footer></div>
 <script>
+
+/* Original miniature waltz: "A little street at dusk".
+   WebAudio is entirely local and starts only after a visitor gesture. */
+window.StreetSound=(()=>{
+  const toggle=document.getElementById('streetSound'),Audio=window.AudioContext||window.webkitAudioContext;
+  let enabled=true,entered=false,ctx=null,master=null,music=null,fx=null,noiseBuffer=null,loopTimer=null,next=0,bar=0;
+  const key='tuotuo-street-v3-sound';try{enabled=localStorage.getItem(key)!=='off'}catch(e){}
+  const beat=.64,notes=[
+    [[67,0,.75],[71,1,.5],[74,1.5,.5],[76,2,.85]],
+    [[74,0,1],[71,1,.7],[69,2,.8]],
+    [[67,0,.8],[64,1,.5],[69,1.5,.65],[72,2.25,.55]],
+    [[71,0,.85],[69,1,.85],[66,2,.65]],
+    [[64,0,.65],[67,.75,.65],[71,1.5,.6],[74,2.25,.65]],
+    [[72,0,1.2],[71,1.5,.5],[67,2,.75]],
+    [[69,0,.7],[71,.75,.6],[76,1.5,.65],[74,2.25,.6]],
+    [[71,0,1.4],[69,1.5,.55],[67,2.2,.65]],
+    [[74,0,.65],[78,.75,.65],[79,1.5,.8],[76,2.3,.6]],
+    [[74,0,1],[71,1,.55],[67,1.65,1.2]],
+    [[72,0,.65],[76,.75,.65],[79,1.5,.8],[81,2.25,.6]],
+    [[78,0,.8],[76,.9,.65],[74,1.65,1.2]],
+    [[76,0,.7],[74,.75,.65],[71,1.5,.9],[67,2.45,.4]],
+    [[72,0,.8],[71,1,.7],[69,2,.8]],
+    [[66,0,.7],[69,.75,.6],[71,1.5,.6],[74,2.25,.6]],
+    [[67,0,2.65]]
+  ],chords=[[43,55,59,62],[47,55,59,64],[48,55,60,64],[50,54,57,62],[40,55,59,64],[48,55,60,64],[45,57,60,64],[43,55,59,62],[47,54,59,62],[40,55,59,64],[48,55,60,64],[50,57,62,66],[40,55,59,64],[48,55,60,64],[50,54,57,62],[43,55,59,62]];
+  function update(){toggle.setAttribute('aria-pressed',String(enabled));toggle.setAttribute('aria-label',enabled?'关闭音乐和音效':'开启音乐和音效');toggle.title=enabled?'关闭声音':'开启声音';}
+  function ready(){
+    if(!Audio||!enabled)return false;
+    if(!ctx){try{ctx=new Audio();master=ctx.createGain();music=ctx.createGain();fx=ctx.createGain();master.gain.value=.78;music.gain.value=.64;fx.gain.value=.72;music.connect(master);fx.connect(master);master.connect(ctx.destination)}catch(e){return false}}
+    if(ctx.state!=='running')ctx.resume().catch(()=>{});return true;
+  }
+  function tone(n,t,d,amp,target=music,kind='bell'){
+    if(!ctx||!target)return;const hz=440*Math.pow(2,(n-69)/12),end=t+Math.max(.13,d),partials=kind==='soft'?[[1,1],[2,.13]]:[[1,1],[2.01,.16],[3.02,.06]];
+    partials.forEach(([ratio,mul],i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=hz*ratio;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(Math.max(.0002,amp*mul),t+.013);g.gain.exponentialRampToValueAtTime(.0001,end+.1+(i===0?.13:0));o.connect(g);g.connect(target);o.start(t);o.stop(end+.27)});
+  }
+  function playBar(t,index){
+    let chord=chords[index];tone(chord[0],t,beat*1.85,.057,music,'soft');
+    [0.55,1.11,1.63,2.22,2.63].forEach((b,k)=>tone(chord[1+(k%3)],t+b*beat,beat*.78,.024+(k%2)*.003,music,'soft'));
+    notes[index].forEach(([n,b,d],k)=>tone(n,t+b*beat,d*beat+.18,.096-(k%3)*.008));
+  }
+  function pump(){if(!ctx||!enabled||!entered||document.hidden)return;let now=ctx.currentTime;if(next<now-.05)next=now+.05;while(next<now+.38){playBar(next,bar);bar=(bar+1)%notes.length;next+=3*beat}}
+  function begin(){if(!ready())return;entered=true;master.gain.cancelScheduledValues(ctx.currentTime);master.gain.setTargetAtTime(.78,ctx.currentTime,.075);if(!loopTimer){next=ctx.currentTime+.08;pump();loopTimer=setInterval(pump,90)}}
+  function stop(){if(loopTimer){clearInterval(loopTimer);loopTimer=null;}if(ctx&&master){let t=ctx.currentTime;master.gain.cancelScheduledValues(t);master.gain.setTargetAtTime(.0001,t,.04)}}
+  toggle.addEventListener('click',()=>{enabled=!enabled;try{localStorage.setItem(key,enabled?'on':'off')}catch(e){}update();if(enabled)begin();else stop()});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();if(ctx)ctx.suspend().catch(()=>{})}else if(enabled&&entered)begin()});
+  function noise(t,d,frequency,amp,target=fx){
+    if(!ctx||!target)return;if(!noiseBuffer){noiseBuffer=ctx.createBuffer(1,ctx.sampleRate*2,ctx.sampleRate);let data=noiseBuffer.getChannelData(0);for(let i=0;i<data.length;i++)data[i]=Math.random()*2-1;}
+    const o=ctx.createBufferSource(),f=ctx.createBiquadFilter(),g=ctx.createGain();o.buffer=noiseBuffer;f.type='bandpass';f.frequency.value=frequency;f.Q.value=.65;g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(amp,t+Math.min(d*.23,.11));g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(f);f.connect(g);g.connect(target);o.start(t);o.stop(t+d+.02);
+  }
+  function effect(type){
+    if(!enabled||!ready())return;let t=ctx.currentTime+.025;
+    if(type==='light'){noise(t,.13,2000,.042);tone(83,t+.035,.36,.055,fx);}
+    if(type==='water'){for(let i=0;i<6;i++){noise(t+i*.095,.12,1600+i*180,.023);tone([76,79,74,81,76,83][i],t+i*.095,.17,.021,fx);}}
+    if(type==='gift'){[67,71,74,81,79].forEach((n,i)=>tone(n,t+i*.105,.65,.066,fx));noise(t+.12,.55,2500,.032);}
+  }
+  // Soft outdoor fireworks, with separate breath, ascent, bloom and faraway decay.
+  // No ascending UI beeps or pitched arpeggios over the fireworks.
+  function wish(){
+    if(!enabled||!ready())return ()=>{};
+    const t=ctx.currentTime+.02,bus=ctx.createGain();bus.gain.value=1;bus.connect(fx);
+    music.gain.cancelScheduledValues(t);music.gain.setTargetAtTime(.035,t,.12);music.gain.setTargetAtTime(.64,t+4.95,.32);
+    function air(at,len,from,to,amp,attack,decayFreq){
+      if(!noiseBuffer){noiseBuffer=ctx.createBuffer(1,ctx.sampleRate*2,ctx.sampleRate);let b=noiseBuffer.getChannelData(0);for(let i=0;i<b.length;i++)b[i]=Math.random()*2-1;}
+      const n=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),g=ctx.createGain();n.buffer=noiseBuffer;filter.type='bandpass';filter.Q.value=.58;filter.frequency.setValueAtTime(from,at);filter.frequency.exponentialRampToValueAtTime(to,at+len);
+      g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(amp,at+attack);g.gain.exponentialRampToValueAtTime(.0001,at+len);n.connect(filter);filter.connect(g);g.connect(bus);n.start(at);n.stop(at+len+.025);
+    }
+    function bloom(at,amp){
+      // Short, rounded pressure transient followed by the longer non-tonal crackle.
+      const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(107,at);o.frequency.exponentialRampToValueAtTime(48,at+.17);g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(amp*.38,at+.014);g.gain.exponentialRampToValueAtTime(.0001,at+.24);o.connect(g);g.connect(bus);o.start(at);o.stop(at+.26);
+      air(at,.45,820,210,amp,.009);air(at+.15,.66,390,180,amp*.24,.028);
+      [0.12,.24,.39,.54].forEach((offset,k)=>air(at+offset,.09+.015*k,2400-k*210,1100,amp*(.18-k*.027),.009));
+    }
+    // Exhale extinguishes candles before the launch. Five launches and blooms match
+    // the canvas's own timing (launch time + flight time).
+    air(t+.68,.51,900,450,.082,.13);
+    [1.36,1.57,1.66,2.35,2.48].forEach((a,i)=>air(t+a,.38,720,1750,i===0?.038:.024,.10));
+    [[1.84,.175],[2.12,.085],[2.23,.079],[2.80,.072],[2.96,.085]].forEach(([a,amp])=>bloom(t+a,amp));
+    let stopped=false;return ()=>{if(stopped)return;stopped=true;let now=ctx.currentTime;bus.gain.cancelScheduledValues(now);bus.gain.setTargetAtTime(.0001,now,.035);music.gain.cancelScheduledValues(now);music.gain.setTargetAtTime(.64,now,.22);}
+  }
+  update();return {enter:()=>{entered=true;if(enabled)begin()},effect,wish};
+})();
+
+
 (function(){
 'use strict';
 const types=[
@@ -290,14 +386,22 @@ const el=id=>document.getElementById(id), clamp=(n,a,b)=>Math.max(a,Math.min(b,n
 const snapshot=()=>flowers.map(f=>({...f}));
 function before(){history.push(snapshot());if(history.length>30)history.shift()}
 function changed(){try{localStorage.setItem("tuotuoGardenV3",JSON.stringify({flowers,seed,nextId}))}catch(e){}render();notify()}
-function petals(t,n,r=13){return Array.from({length:n},(_,i)=>`<ellipse cx="0" cy="-${r}" rx="${n>7?6.5:8}" ry="12" fill="${t.c}" stroke="${t.line}" stroke-width="1.05" transform="rotate(${360*i/n})"/>`).join('')}
+function flowerDefs(){
+ const mixes=(hex,other,t)=>'#'+[1,3,5].map(i=>Math.round(parseInt(hex.slice(i,i+2),16)*(1-t)+parseInt(other.slice(i,i+2),16)*t).toString(16).padStart(2,'0')).join('');
+ const petals=types.map(t=>`<linearGradient id="gdnPetal${t.kind}" x1="12%" y1="4%" x2="76%" y2="96%"><stop stop-color="${mixes(t.c,'#fff9dd',.60)}"/><stop offset=".33" stop-color="${mixes(t.c,'#fff4d6',.24)}"/><stop offset=".65" stop-color="${t.c}"/><stop offset="1" stop-color="${mixes(t.line,'#865f55',.18)}"/></linearGradient>`).join('');
+ return `<defs>${petals}<linearGradient id="gdnLeaf2" x1="12%" y1="0%" x2="80%" y2="100%"><stop stop-color="#ced8a1"/><stop offset=".34" stop-color="#8eae74"/><stop offset=".55" stop-color="#779a66"/><stop offset="1" stop-color="#567a58"/></linearGradient><linearGradient id="gdnLeafR" x1="86%" y1="0%" x2="11%" y2="100%"><stop stop-color="#c3d1a0"/><stop offset=".43" stop-color="#92b07a"/><stop offset="1" stop-color="#638457"/></linearGradient><radialGradient id="gdnGoldCore" cx="32%" cy="26%" r="80%"><stop stop-color="#f8d98a"/><stop offset=".52" stop-color="#d6a953"/><stop offset="1" stop-color="#a67c3d"/></radialGradient><radialGradient id="gdnBrownCore" cx="32%" cy="25%" r="80%"><stop stop-color="#b88b50"/><stop offset=".5" stop-color="#966b3e"/><stop offset="1" stop-color="#694b36"/></radialGradient></defs>`;
+}
+function petals(t,n,r=13){return Array.from({length:n},(_,i)=>{
+ const angle=360*i/n+(i%3-1)*3,tip=r+12,end=r+2,outline=`M0-3C-7-10-10-${tip-2}-2-${tip}C5-${tip+3} 11-${end} 0-3Z`;
+ return `<g transform="rotate(${angle})"><path d="${outline}" fill="url(#gdnPetal${t.kind})" stroke="${t.line}" stroke-opacity=".59" stroke-width=".65"/><path d="M0-4Q-8-${r+5}-2-${tip}Q-6-${r+7}-4-${r-2}Q-1-${r/2} 0-4Z" fill="#fff7da" opacity="${i%3===0?.34:.18}"/><path d="M0-4Q6-${r} 5-${r+6}Q10-${r-1} 0-4Z" fill="${t.line}" opacity=".18"/></g>`
+ }).join('')}
 function flowerShape(type){
- const t=types[type]||types[0], stem='<path d="M0 0Q-4-27 0-54" stroke="#65846b" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M-1-15Q-22-39-28-23Q-18-13-1-15M0-25Q23-43 27-31Q15-22 0-25" stroke="#6e9170" fill="#95ad80" stroke-width="1.1"/>';
+ const t=types[type]||types[0], pigment='url(#gdnPetal'+t.kind+')', stem='<path d="M0 0Q-4-24 0-54" stroke="#577552" stroke-width="2.7" stroke-linecap="round" fill="none"/><path d="M-.7-2Q-4-25-.6-51" stroke="#a9be8e" stroke-width=".72" stroke-linecap="round" fill="none"/><path d="M-1-15Q-16-17-28-31Q-28-12-1-15" stroke="#6b8d63" fill="url(#gdnLeaf2)" stroke-width=".65"/><path d="M0-25Q14-32 27-40Q29-23 0-25" stroke="#6b8d63" fill="url(#gdnLeafR)" stroke-width=".65"/><path d="M-1-15Q-12-20-28-31Q-19-16-1-15M0-25Q16-33 27-40Q14-24 0-25" fill="#597c58" opacity=".20"/><path d="M-1-15Q-15-19-25-27M0-25Q15-31 25-36" stroke="#e2e4b3" stroke-width=".74" stroke-opacity=".74" fill="none"/><path d="M-15-21l1-7M-10-19l-7 2M10-29l1-6M15-32l7 3" stroke="#d2dda0" stroke-width=".55" stroke-opacity=".52" fill="none"/>';
  let bloom='';
- if(t.kind===0||t.kind===3)bloom=`<g transform="translate(0 -60)">${petals(t,t.kind===3?10:8,t.kind===3?16:12)}<circle r="${t.kind===3?11:7}" fill="${t.kind===3?'#91683d':'#d6a554'}" stroke="${t.line}" stroke-width="1.2"/>${t.kind===3?'<g fill="#eac787"><circle cx="-4" cy="-3" r="1.5"/><circle cx="3" cy="3" r="1.2"/><circle cx="4" cy="-4" r="1.3"/></g>':''}</g>`;
- if(t.kind===1)bloom=`<g transform="translate(0 -47)"><path d="M0 4Q-24-4-21-23L-9-15Q-4-31 0-26Q5-29 10-16L23-23Q24-4 0 4Z" fill="${t.c}" stroke="${t.line}" stroke-width="1.4"/><path d="M0 4Q-7-9-9-15M0 4Q7-9 10-16" fill="none" stroke="${t.line}" stroke-width="1"/></g>`;
- if(t.kind===2)bloom=`<g stroke="${t.line}" stroke-width="1.2" fill="${t.c}"><path d="M0-52Q-16-77-28-64L-21-47Q-14-51-9-46Q-8-56 0-52Z"/><path d="M0-53Q11-79 23-66L24-48Q18-51 12-47Q10-55 0-53Z"/><path d="M0-42Q-7-66 5-66Q19-66 16-54L10-42Q5-47 0-42Z"/></g>`;
- if(t.kind===4)bloom=`<g transform="translate(0 -53)" fill="${t.c}" stroke="${t.line}" stroke-width="1"><ellipse cy="-22" rx="6" ry="9"/><ellipse cx="-8" cy="-12" rx="6" ry="10" transform="rotate(-35 -8 -12)"/><ellipse cx="8" cy="-12" rx="6" ry="10" transform="rotate(35 8 -12)"/><ellipse cx="-10" cy="0" rx="6" ry="9" transform="rotate(-40 -10 0)"/><ellipse cx="10" cy="0" rx="6" ry="9" transform="rotate(40 10 0)"/></g>`;
+ if(t.kind===0||t.kind===3)bloom=`<g transform="translate(0 -60)">${petals(t,t.kind===3?10:8,t.kind===3?16:12)}<circle cx=".8" cy="1.3" r="${t.kind===3?11.6:7.6}" fill="${t.line}" opacity=".35"/><circle r="${t.kind===3?11:7}" fill="url(#${t.kind===3?'gdnBrownCore':'gdnGoldCore'})" stroke="${t.line}" stroke-opacity=".62" stroke-width=".8"/>${Array.from({length:t.kind===3?17:9},(_,j)=>{const a=j*2.4,r=t.kind===3?8*Math.sqrt((j+1)/17):4.5*Math.sqrt((j+1)/9),x=(Math.cos(a)*r).toFixed(1),y=(Math.sin(a)*r).toFixed(1);return '<circle cx="'+x+'" cy="'+y+'" r="1.15" fill="'+(t.kind===3?'#6e4d34':'#a37c40')+'" opacity=".58"/><circle cx="'+(Number(x)-.3)+'" cy="'+(Number(y)-.3)+'" r=".69" fill="#f9e3aa" opacity=".72"/>'}).join('')}</g>`;
+ if(t.kind===1)bloom=`<g transform="translate(0 -47)"><path d="M0 4Q-24-4-21-23L-9-15Q-4-31 0-26Q5-29 10-16L23-23Q24-4 0 4Z" fill="${pigment}" stroke="${t.line}" stroke-opacity=".72" stroke-width="1"/><path d="M0 4Q-18-1-21-23Q-6-20 0 4Z" fill="${t.line}" opacity=".23"/><path d="M0 4Q9-15 23-23Q24-4 0 4Z" fill="${pigment}" stroke="${t.line}" stroke-opacity=".43" stroke-width=".8"/><path d="M0 4Q-5-12-9-15Q1-7 4-4Q6-13 11-17Q9-1 0 4Z" fill="#f5b2ba" opacity=".28"/><path d="M-16-19Q-9-12-6-5Q-12-9-16-19Z" fill="#fff0dd" opacity=".38"/></g>`;
+ if(t.kind===2)bloom=`<g stroke="${t.line}" stroke-width=".85" stroke-opacity=".7" fill="${pigment}"><path d="M0-52Q-16-77-28-64L-21-47Q-14-51-9-46Q-8-56 0-52Z"/><path d="M0-53Q11-79 23-66L24-48Q18-51 12-47Q10-55 0-53Z"/><path d="M-21-47Q-14-56-9-46Q-12-40-21-47M24-48Q17-55 12-47Q19-42 24-48" fill="#667eaa"/><path d="M0-42Q-7-66 5-66Q19-66 16-54L10-42Q5-47 0-42Z"/><path d="M0-42Q6-50 10-42Q6-37 0-42" fill="#697fa9"/><path d="M-25-64Q-17-66-12-54Q-15-59-25-64M16-68Q12-66 10-54Q17-61 16-68M4-64Q-1-57 3-46Q3-55 4-64" fill="#eef0e9" stroke="none" opacity=".48"/></g>`;
+ if(t.kind===4)bloom=`<g transform="translate(0 -53)" fill="${pigment}" stroke="${t.line}" stroke-opacity=".7" stroke-width=".6"><path d="M0 5V-29" stroke="#6c815b" stroke-width="1.5"/>${Array.from({length:5},(_,i)=>[-1,1].map(side=>`<ellipse cx="${side*(4+i*.85)}" cy="${-25+i*6}" rx="${2.4+i*.4}" ry="5.5" transform="rotate(${side*36} ${side*(4+i*.85)} ${-25+i*6})"/>`).join('')).join('')}<path d="M0-28Q-6-34 0-38Q6-34 0-28Z" fill="#d7c6e1"/></g>`;
  return stem+bloom;
 }
 function sproutShape(type){
@@ -308,9 +412,27 @@ function detailShape(type){
 }
 function flower(f,interactive){
  const stage=f.stage||0, scale=.78+(f.y-150)/680, grown=stage===2, body=stage===0?sproutShape(f.type):flowerShape(f.type)+(grown?detailShape(f.type):'');
- return `<g transform="translate(${f.x} ${f.y})" ${interactive?'class="garden-move" data-flower="'+f.id+'" role="button" aria-label="'+types[f.type].name+(stage===0?'幼苗':grown?'盛开':'开花')+'" tabindex="0"':''}><ellipse cy="1" rx="${stage===0?11:16}" ry="4.5" fill="#a88b66" opacity=".27"/>${interactive&&selected===f.id?'<ellipse cy="-1" rx="18" ry="9" fill="none" stroke="#537b68" stroke-width="2" stroke-dasharray="4 3"/>':''}<g transform="scale(${scale*(grown?1.1:1)})"><g ${interactive&&growing.has(f.id)?'class="garden-grow"':''}>${body}</g></g>${interactive?'<rect x="-12" y="-13" width="24" height="22" rx="9" fill="transparent"/>':''}</g>`;
+ return `<g transform="translate(${f.x} ${f.y})" ${interactive?'class="garden-move" data-flower="'+f.id+'" role="button" aria-label="'+types[f.type].name+(stage===0?'幼苗':grown?'盛开':'开花')+'" tabindex="0"':''}><ellipse cy="1" rx="${stage===0?11:16}" ry="4.5" fill="#927c63" opacity=".31"/>${interactive&&selected===f.id?'<ellipse cy="-1" rx="18" ry="9" fill="none" stroke="#537b68" stroke-width="2" stroke-dasharray="4 3"/>':''}<g transform="scale(${scale*(grown?1.1:1)})"><g ${interactive&&growing.has(f.id)?'class="garden-grow"':''}>${body}</g></g>${interactive?'<rect x="-12" y="-13" width="24" height="22" rx="9" fill="transparent"/>':''}</g>`;
 }
-function landscape(){return '<rect width="600" height="340" fill="#e5ecd5"/><circle cx="502" cy="58" r="35" fill="#f8e8b8"/><path d="M0 109Q116 18 246 96Q397 16 600 97V191H0Z" fill="#aec59e"/><path d="M0 137Q190 69 329 133Q500 66 600 129V203H0Z" fill="#9dbb8b"/><path d="M0 170Q72 134 155 146Q278 158 380 148T600 158V340H0Z" fill="#c8d6ab"/><path d="M28 199Q0 169 96 150Q237 138 382 155Q552 146 577 191V302Q586 323 517 328H72Q17 326 23 302Z" fill="#d7ba96" stroke="#b09873" stroke-width="2"/><path d="M36 235Q169 218 302 236T563 224M35 279Q186 263 326 282T560 273" fill="none" stroke="#b69974" opacity=".25" stroke-width="1.4" stroke-dasharray="3 8"/><path d="M0 326Q100 312 158 330T360 330T600 324V340H0Z" fill="#c0d29b"/><g stroke="#8ba377" stroke-width="1.6" stroke-linecap="round"><path d="M16 175l-6-11m6 11 8-12M582 190l-6-11m6 11 8-12M18 311l-8-11m8 11 11-13M588 310l-8-12m8 12 7-15M127 333l-3-10m3 10 7-11M486 335l-6-12m6 12 8-10"/></g><g fill="#f4e9cf"><circle cx="75" cy="175" r="2"/><circle cx="287" cy="192" r="2"/><circle cx="490" cy="256" r="2"/><circle cx="379" cy="310" r="2"/><circle cx="91" cy="287" r="2"/><circle cx="544" cy="192" r="2"/></g>'}
+function landscape(){
+ const leaf=(x,y,ang,sz,fill)=>`<g transform="translate(${x} ${y}) rotate(${ang}) scale(${sz})"><path d="M0 0Q-9-8 0-21Q11-9 0 0Z" fill="${fill}"/><path d="M0-1V-16" stroke="#f3e8b3" stroke-width=".6" opacity=".39"/></g>`;
+ const sprigs=[[21,123,-8,.91],[46,124,-19,.78],[72,113,11,.84],[532,121,-6,.82],[562,126,8,1],[578,148,17,.68],[7,302,-14,.8],[15,325,-6,.63],[583,303,13,.85],[593,326,12,.64]];
+ const branches=sprigs.map(([x,y,ang,size],j)=>`<g transform="translate(${x} ${y}) rotate(${ang}) scale(${size})"><path d="M0 0Q-5-34 4-62M-1-20Q-12-28-14-37M1-33Q16-42 17-50" fill="none" stroke="#77906a" stroke-width="1.4" stroke-linecap="round"/>${leaf(-14,-36,-53,.72,'#91a879')}${leaf(17,-50,51,.73,'#a7b884')}${leaf(-2,-17,-40,.85,'#829b72')}${leaf(1,-28,34,.74,'#b0bc8b')}${leaf(1,-43,-24,.82,'#9bae78')}${leaf(4,-58,12,.75,'#b5c391')}${j%3===0?'<circle cx="4" cy="-66" r="2.1" fill="#f1d49c"/>':''}</g>`).join('');
+ const tree=(x,y,sc)=>`<g transform="translate(${x} ${y}) scale(${sc})" opacity=".76"><path d="M0 0Q-3-35 2-67M-1-22Q-17-37-27-53M-1-34Q18-43 29-69M-12-34L-35-43M14-49L37-54" stroke="#a58a65" stroke-width="1.5" fill="none" stroke-linecap="round"/>${Array.from({length:15},(_,i)=>{const a=i*2.4,r=11+((i*13)%29),lx=Math.cos(a)*r,ly=-49+Math.sin(a)*r*.67;return leaf(lx.toFixed(1),ly.toFixed(1),i*137%360,.7+(i%3)*.15,['#a9b57f','#bbc895','#8da774','#d0d29a'][i%4])}).join('')}</g>`;
+ const flecks=Array.from({length:34},(_,i)=>{const x=43+(i*73)%515,y=164+(i*47)%144;return `<path d="M${x} ${y}l${2+i%5} ${(i%3)-1}" stroke="${i%2?'#9d7953':'#f5e4c0'}" opacity=".27" stroke-linecap="round" stroke-width=".85"/>`}).join('');
+ return flowerDefs()+`<defs><linearGradient id="gdnSky" x1="0%" y1="0%" x2="20%" y2="100%"><stop stop-color="#fcf1d9"/><stop offset=".7" stop-color="#e7ebcf"/><stop offset="1" stop-color="#c3d3aa"/></linearGradient><radialGradient id="gdnGlow"><stop stop-color="#fff8d7" stop-opacity=".97"/><stop offset=".34" stop-color="#fbe8b0" stop-opacity=".66"/><stop offset="1" stop-color="#f3dfb5" stop-opacity="0"/></radialGradient><linearGradient id="gdnFar" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#b6cda4"/><stop offset="1" stop-color="#9cb28e"/></linearGradient><linearGradient id="gdnGrass" x1="0%" y1="0%" x2="20%" y2="100%"><stop stop-color="#c7d6a8"/><stop offset="1" stop-color="#aebf8a"/></linearGradient><linearGradient id="gdnSoil" x1="0%" y1="0%" x2="10%" y2="100%"><stop stop-color="#ecd4b1"/><stop offset=".45" stop-color="#d9bb96"/><stop offset="1" stop-color="#c8a87d"/></linearGradient><linearGradient id="gdnShine" x1="0%" y1="0%" x2="70%" y2="100%"><stop stop-color="#fff7d7" stop-opacity=".28"/><stop offset="1" stop-color="#fff7d7" stop-opacity="0"/></linearGradient></defs>
+ <rect width="600" height="340" fill="url(#gdnSky)"/><circle cx="490" cy="42" r="119" fill="url(#gdnGlow)"/><circle cx="490" cy="42" r="25" fill="#fff3c8" opacity=".9"/>
+ <path d="M0 103Q80 65 166 96Q247 43 337 91Q426 51 600 93V169H0Z" fill="#d1d6b3"/><path d="M0 118Q89 58 220 107Q309 62 405 96Q493 63 600 116V177H0Z" fill="url(#gdnFar)"/>
+ <path d="M0 145Q141 105 263 142Q435 103 600 134V190H0Z" fill="#9fb78a"/><path d="M0 158Q142 122 293 151Q456 124 600 146V340H0Z" fill="url(#gdnGrass)"/>
+ <g opacity=".53">${tree(140,143,.77)}${tree(190,144,.61)}${tree(421,145,.78)}${tree(463,144,.56)}</g>
+ <path d="M28 198Q1 169 97 151Q222 139 383 155Q552 144 578 193V301Q586 325 517 330H72Q12 326 23 302Z" fill="#8b9b70" opacity=".42" transform="translate(0 3)"/>
+ <path d="M28 199Q0 169 96 150Q237 138 382 155Q552 146 577 191V302Q586 323 517 328H72Q17 326 23 302Z" fill="url(#gdnSoil)" stroke="#a88c6d" stroke-width="1.55"/>
+ <path d="M35 199Q10 173 98 158Q236 146 382 163Q548 155 568 196V301Q578 316 517 320H74Q26 320 31 302Z" fill="none" stroke="#f9e4bc" stroke-width="1.3" opacity=".7"/>${flecks}
+ <path d="M35 237Q160 219 306 238T563 226M35 282Q187 268 326 281T560 274" fill="none" stroke="#ae8d62" opacity=".14" stroke-width="1" stroke-dasharray="3 10"/>
+ <path d="M405 0L499 0L347 328H248Z" fill="url(#gdnShine)" opacity=".8"/><path d="M498 0L537 0L448 328H402Z" fill="url(#gdnShine)" opacity=".5"/>
+ <path d="M0 326Q100 312 158 330T360 330T600 324V340H0Z" fill="#b2c495"/><path d="M0 339Q60 326 117 333T278 338T460 332T600 337V340H0Z" fill="#879e71" opacity=".6"/>
+ ${branches}<g fill="#fff5d4" opacity=".72"><circle cx="71" cy="111" r="1.7"/><circle cx="104" cy="67" r="1.1"/><circle cx="169" cy="83" r="1.9"/><circle cx="278" cy="39" r="1.4"/><circle cx="386" cy="108" r="1.8"/><circle cx="538" cy="74" r="2.1"/><circle cx="505" cy="117" r="1.1"/><circle cx="63" cy="308" r="1.1"/></g>`;
+}
 function wings(){return '<g transform="translate(413 107)"><g class="garden-butterfly" data-butterfly="true"><path d="M0 3Q-30-22-22 0Q-12 19 0 3Q30-22 22 0Q12 19 0 3Z" fill="#efd6a8" stroke="#b89470" stroke-width="1.6"/><path d="M0 1v10m0-10-5-6m5 6 5-6" stroke="#7b7459" fill="none" stroke-linecap="round" stroke-width="1.25"/><circle cx="-9" cy="0" r="2" fill="#c79383"/><circle cx="9" cy="0" r="2" fill="#c79383"/></g></g>'}
 function drops(){return '<g class="garden-drops" stroke="#78a7bf" stroke-width="2.8" stroke-linecap="round">'+Array.from({length:34},(_,i)=>{const x=40+(i*67)%520,y=95+(i*83)%190;return '<path d="M'+x+' '+y+'l-4 10"/>'}).join('')+'</g>'}
 function scene(interactive){return landscape()+[...flowers].sort((a,b)=>a.y-b.y).map(f=>flower(f,interactive)).join('')+(flowers.some(f=>f.stage===2)||flowers.filter(f=>f.stage>=1).length>=3?wings():'')+(interactive&&watering?drops():'')}
@@ -320,7 +442,7 @@ function isDone(){return flowers.length>0}
 function render(){
  const board=el('gardenBoard');if(!board)return;
  board.innerHTML=scene(true);el('gardenCount').textContent=flowers.length+' / '+max+' 株';el('gardenDone').disabled=!isDone();el('gardenUndo').disabled=!history.length;el('gardenRemove').disabled=selected==null;el('gardenClear').disabled=!flowers.length;
- if(el('gardenSeeds'))el('gardenSeeds').innerHTML=types.map((t,i)=>`<button class="garden-seed" type="button" data-seed="${i}" aria-pressed="${seed===i}" aria-label="${t.name}，${t.wish}"><svg viewBox="-29 -92 58 97" aria-hidden="true">${flowerShape(i)}</svg><strong>${t.name}</strong><small>${t.wish}</small></button>`).join('');
+ if(el('gardenSeeds'))el('gardenSeeds').innerHTML=types.map((t,i)=>`<button class="garden-seed" type="button" data-seed="${i}" aria-pressed="${seed===i}" aria-label="${t.name}，${t.wish}"><svg viewBox="-29 -92 58 97" aria-hidden="true">${flowerDefs()}${flowerShape(i)}</svg><strong>${t.name}</strong><small>${t.wish}</small></button>`).join('');
  const seedlings=flowers.filter(f=>f.stage===0).length, blooms=flowers.filter(f=>f.stage===1).length;
  el('gardenHint').textContent=waterMessage||(selected!=null?'拖动这株花调整位置，或把它摘掉。':seedlings?'还有 '+seedlings+' 株幼苗，浇水就能看见花苞绽开。':blooms?'再浇一次水，花会开得更盛，还有小蝴蝶来访。':flowers.length===max?'花圃已经满了。拖动花朵还能改变布局。':flowers.length?'花园盛开啦，还可以种下更多花。':'点一处空土，种下你的第一株幼苗。');
 }
@@ -343,6 +465,7 @@ function init(callback){
  el('gardenClear').addEventListener('click',()=>{if(flowers.length){before();waterMessage='';flowers=[];selected=null;changed()}})
  el('gardenWater').addEventListener('click',()=>{
    if(watering)return;
+   window.StreetSound.effect('water');
    const seeds=flowers.filter(f=>f.stage===0).length, young=flowers.filter(f=>f.stage===1).length;
    watering=true;growing.clear();waterMessage=flowers.length?'滴答滴答，花儿在喝水……':'土壤湿润了，试试种颗种子。';render();
    clearTimeout(waterTimer);waterTimer=setTimeout(()=>{
@@ -363,9 +486,9 @@ window.GardenShop={init,render,getSVG,getLabel,getWishHeading,isDone,reset}
   'use strict';
   var $=function(id){return document.getElementById(id);};
   var flavors=[{name:'草莓夹心',sponge:'#f0d8ae',filling:'#e5a0aa',edge:'#c88794'},{name:'香草奶油',sponge:'#f2deb6',filling:'#fff5ce',edge:'#d1b77f'},{name:'可可奶油',sponge:'#cda589',filling:'#9b6952',edge:'#87604b'}];
-  var icings=[{name:'奶油白',color:'#fff6e6',side:'#f9ebd6',line:'#cdbba0'},{name:'蜜桃粉',color:'#f9dedd',side:'#f2c9c6',line:'#d6a8a2'},{name:'抹茶绿',color:'#c9dca8',side:'#b4ca8f',line:'#94aa73'},{name:'海盐牛奶蓝',color:'#e5f5fc',side:'#d8edf6',line:'#afcdd9'}];
-  var sideStyles=[{name:'平滑奶油',id:'plain'},{name:'珍珠边',id:'pearl'},{name:'贝壳裱花',id:'ribbon'},{name:'玫瑰花瓣',id:'rose'},{name:'蕾丝花边',id:'lace'},{name:'露出夹心',id:'filling'}];
-  var toppings=[{id:'berry',name:'草莓'},{id:'leaf',name:'薄荷'},{id:'star',name:'糖星星'},{id:'cream',name:'奶油坨'},{id:'cherry',name:'樱桃'},{id:'candle',name:'小蜡烛'},{id:'blueberry',name:'蓝莓'},{id:'raspberry',name:'覆盆子'},{id:'peach',name:'桃子'},{id:'lemon',name:'柠檬片'},{id:'heart',name:'糖果心'},{id:'flower',name:'小雏菊'},{id:'macaron',name:'马卡龙'},{id:'pearl',name:'糖珍珠'}];
+  var icings=[{name:'奶油白',color:'#fff6e6',side:'#f9ebd6',line:'#cdbba0'},{name:'蜜桃粉',color:'#f9dedd',side:'#f2c9c6',line:'#d6a8a2'},{name:'抹茶绿',color:'#c9dca8',side:'#b4ca8f',line:'#94aa73'},{name:'海盐牛奶蓝',color:'#dce8f0',side:'#cbdce7',line:'#a0b6c5'}];
+  var sideStyles=[{name:'平滑奶油',id:'plain'},{name:'珍珠边',id:'pearl'},{name:'贝壳裱花',id:'ribbon'},{name:'玫瑰花瓣',id:'rose'},{name:'蕾丝花边',id:'lace'}];
+  var toppings=[{id:'camera37',name:'相机'},{id:'march37',name:'七'},{id:'danHeng',name:'恒'},{id:'lingCookie',name:'DIDI'},{id:'berry',name:'草莓'},{id:'apple',name:'红苹果'},{id:'leaf',name:'薄荷'},{id:'star',name:'糖星星'},{id:'cream',name:'奶油坨'},{id:'cherry',name:'樱桃'},{id:'candle',name:'小蜡烛'},{id:'blueberry',name:'蓝莓'},{id:'raspberry',name:'覆盆子'},{id:'peach',name:'桃子'},{id:'lemon',name:'柠檬片'},{id:'heart',name:'糖果心'},{id:'flower',name:'小雏菊'},{id:'macaron',name:'马卡龙'},{id:'pearl',name:'糖珍珠'}];
   var defaults=function(){return {flavor:0,icing:0,side:'pearl',selected:'berry',items:[],lit:false,done:false};};
   var state=defaults(),history=[],onChange=function(){},drag=null,smoke=false,initialized=false;
   function valid(s){return s&&Number.isInteger(s.flavor)&&flavors[s.flavor]&&Number.isInteger(s.icing)&&icings[s.icing]&&toppings.some(function(t){return t.id===s.selected;})&&Array.isArray(s.items)&&s.items.length<=48&&s.items.every(function(i){return i&&Number.isFinite(i.x)&&Number.isFinite(i.y)&&toppings.some(function(t){return t.id===i.type;});});}
@@ -375,29 +498,42 @@ window.GardenShop={init,render,getSVG,getLabel,getWishHeading,isDone,reset}
   function mutate(fn){checkpoint();fn();render();save();}
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
   function piece(type,lit,blown){
-    if(type==='berry')return '<ellipse cx="1" cy="3" rx="10" ry="4" fill="#805c5630"/><path d="M-12 -15 Q-8 -24 0 -20 Q10 -25 13 -15 Q14 -5 1 4 Q-11 -4 -12 -15Z" fill="#d87576" stroke="#9a544d" stroke-width="1.2"/><path d="M-8 -16 L-10 -22 L-3 -21 L0 -27 L4 -21 L11 -23 L7 -16 Q0 -20 -8 -16" fill="#6d946c" stroke="#527654" stroke-width="1"/><g stroke="#fff1c9" stroke-width="1.1" stroke-linecap="round"><path d="M-6 -12l1 2M3 -13l1 2M8 -9l-1 2M-3 -5l1 2M2 -1l1 1"/></g>';
-    if(type==='leaf')return '<ellipse cy="3" rx="13" ry="3.5" fill="#805c5630"/><g stroke="#64815b" stroke-width="1" stroke-linejoin="round"><path d="M-1 2 Q-20 -1 -17 -20 Q-1 -21 0 -1" fill="#a5bb87"/><path d="M-2 1 Q-3 -15 14 -20 Q18 -5 -2 1" fill="#77a17d"/><path d="M-1 1 L-12 -15M0 1 L11 -15" fill="none"/></g>';
-    if(type==='star')return '<ellipse cy="3" rx="12" ry="3" fill="#805c5630"/><path d="M0 -26 L5 -15 L16 -14 L8 -6 L10 5 L0 0 L-11 5 L-8 -6 L-16 -14 L-5 -15Z" fill="#e9cc79" stroke="#a68749" stroke-width="1.2"/><path d="M-4 -15L0 -22L4 -15" fill="none" stroke="#fff3bb" stroke-width="2" stroke-linecap="round"/>';
-    if(type==='cream')return '<ellipse cy="3" rx="13" ry="4" fill="#a078622b"/><path d="M-12 1Q-16 -6 -10 -10Q-15 -14 -8 -18Q-8 -23 0 -26Q1 -21 7 -20Q13 -17 9 -12Q17 -6 11 1Q0 7 -12 1Z" fill="#fff8e8" stroke="#c7aa8c" stroke-width="1.2"/><path d="M-10 -10Q1 -15 9 -12M-8 -18Q0 -21 7 -20" fill="none" stroke="#dfcab0" stroke-width="1.3"/>';
-    if(type==='blueberry')return '<ellipse cy="3" rx="12" ry="3" fill="#805c561d"/><circle cx="-6" cy="-5" r="8" fill="#a2b4d6" stroke="#748cbb"/><circle cx="6" cy="-4" r="8" fill="#8096c2" stroke="#637eab"/><path d="M-9 -10l3 -2 3 2 -3 1zM3 -9l3 -2 3 2 -3 1z" fill="#d9e4f3"/><circle cx="-8" cy="-7" r="1.5" fill="#eef5ff"/>';
-    if(type==='raspberry')return '<ellipse cy="3" rx="11" ry="3" fill="#805c561d"/><g fill="#e69ba8" stroke="#bb7481" stroke-width=".8"><circle cx="-6" cy="-13" r="5"/><circle cx="0" cy="-16" r="5"/><circle cx="6" cy="-13" r="5"/><circle cx="-7" cy="-7" r="5"/><circle cx="0" cy="-9" r="5"/><circle cx="7" cy="-7" r="5"/><circle cx="0" cy="-2" r="5"/></g><path d="M-7 -15q-2 -7 5 -5m1 1q4 -6 9 -4" fill="none" stroke="#89aa78" stroke-width="2"/>';
-    if(type==='peach')return '<ellipse cy="3" rx="12" ry="3" fill="#805c561d"/><path d="M-12 -12Q-13 -24 -2 -19Q10 -25 13 -12Q14 -4 1 4Q-12 0 -12 -12Z" fill="#f3c0a9" stroke="#c58e79"/><path d="M1 -18q-4 11 0 19" fill="none" stroke="#da9e91"/><path d="M-1 -20q5 -8 14 -5q-4 6 -14 5" fill="#a1b58b" stroke="#779777"/><path d="M-8 -13q-1 -5 4 -5" fill="none" stroke="#fff2d9" stroke-width="2" stroke-linecap="round"/>';
-    if(type==='lemon')return '<ellipse cy="3" rx="13" ry="3" fill="#805c561d"/><path d="M-12 -3Q-19 -15 -5 -24Q10 -29 16 -17Q19 -4 4 1Z" fill="#f6d886" stroke="#c5a057"/><path d="M-8 -5Q-15 -14 -3 -21Q9 -25 13 -16Q17 -7 4 -2Z" fill="#fff0b3" stroke="#fff8dc" stroke-width="1.5"/><path d="M0 -12L-8 -5M0 -12L-3 -21M0 -12L13 -16M0 -12L4 -2M0 -12L-10 -16" stroke="#dbb969" stroke-width=".9"/>';
-    if(type==='heart')return '<ellipse cy="3" rx="12" ry="3" fill="#805c561d"/><path d="M0 -14Q-9 -27 -15 -15Q-17 -7 0 5Q17 -7 15 -15Q9 -27 0 -14Z" fill="#efb8c5" stroke="#bf8296" stroke-width="1.1"/><path d="M-11 -13q1 -6 6 -5" stroke="#fff0f0" stroke-width="2" stroke-linecap="round" fill="none"/>';
-    if(type==='flower')return '<ellipse cy="3" rx="12" ry="2.5" fill="#805c561d"/><g transform="translate(0 -12) rotate(-10)" fill="#fffcf0" stroke="#d1baa7" stroke-width=".7"><ellipse cy="-7.5" rx="4.1" ry="8"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(72)"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(144)"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(216)"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(288)"/><circle r="4.3" fill="#ecc777" stroke="#c7a25b"/></g>';
-    if(type==='macaron')return '<ellipse cy="3" rx="14" ry="3" fill="#805c561d"/><g transform="rotate(-12)"><path d="M-14 -6Q-13 -12 14 -6Q15 0 9 2H-9Q-15 0 -14 -6" fill="#cbb8df" stroke="#9e91b9"/><path d="M-13 -9H13V-5Q0 0 -13 -5Z" fill="#fff3e1" stroke="#bba3b9"/><path d="M-14 -10Q-14 -22 0 -23Q14 -22 14 -10Q9 -5 -14 -10" fill="#e2d5ef" stroke="#b3a0ca"/><path d="M-10 -15q4 -5 10 -5" fill="none" stroke="#fff7fe" stroke-width="2" stroke-linecap="round"/><path d="M-10 -8l2 1m3 -1l2 1m3 -1l2 1m3 -1l2 1" stroke="#b6a1cc" stroke-width="1" stroke-linecap="round"/></g>';
-    if(type==='pearl')return '<ellipse cy="3" rx="10" ry="2.5" fill="#805c561d"/><g fill="#fffaf3" stroke="#cfbead" stroke-width=".7"><circle cx="-5" cy="-3" r="5"/><circle cx="4" cy="-1" r="4"/><circle cx="2" cy="-8" r="4"/></g><g fill="#fff"><circle cx="-6.5" cy="-4.5" r="1.4"/><circle cx="2.5" cy="-9.5" r="1.1"/></g>';
-    if(type==='cherry')return '<ellipse cy="3" rx="11" ry="3" fill="#805c5630"/><path d="M-4 -8Q-5 -23 5 -30Q11 -28 9 -23" fill="none" stroke="#678261" stroke-width="1.5"/><path d="M5 -29Q19 -38 19 -24Q11 -23 5 -29" fill="#86a27b" stroke="#617d5c" stroke-width="1"/><circle cx="-4" cy="-5" r="9" fill="#b85564" stroke="#8d4550" stroke-width="1.2"/><path d="M-9 -8Q-8 -11 -4 -11" fill="none" stroke="#f3b0a7" stroke-width="2" stroke-linecap="round"/>';
-    return '<ellipse cy="3" rx="7" ry="2.8" fill="#805c5630"/><rect x="-4.8" y="-44" width="9.6" height="45" rx="2.5" fill="#e2b3a7" stroke="#ac7d73" stroke-width="1"/><path d="M-4.5 -36l9.5 8M-4.5 -22l9.5 8M-4.5 -8l9.5 8" stroke="#fff1da" stroke-width="3"/><path d="M0 -44v-5" stroke="#756253" stroke-width="1.6" stroke-linecap="round"/>'+(lit?'<g class="cake-flame"><path d="M0 -50Q-11 -53 1 -68Q1 -61 6 -56Q8 -49 0 -50Z" fill="#f4b966" stroke="#d8944e" stroke-width="1"/><path d="M0 -51Q-4 -56 1 -60Q4 -53 0 -51" fill="#fff4c2"/></g>':'')+(blown?'<path class="cake-smoke" d="M1 -52q-10 -7 0 -12t2 -14" fill="none" stroke="#9c988e" stroke-width="2" stroke-linecap="round"/>':'');
+    if(type==='berry')return '<ellipse cx="1" cy="3" rx="10" ry="4" fill="#805c56" fill-opacity="0.188"/><path d="M-12 -15 Q-8 -24 0 -20 Q10 -25 13 -15 Q14 -5 1 4 Q-11 -4 -12 -15Z" fill="#d87576" stroke="#9a544d" stroke-width=".85"/><path d="M6 -18Q13 -14 11 -8Q8 -1 1 3Q8 -6 6 -18Z" fill="#a94652" opacity=".3"/><path d="M-9 -15Q-8 -19 -4 -19" fill="none" stroke="#f7b2ae" stroke-width="1.6" stroke-linecap="round"/><path d="M-8 -16 L-10 -22 L-3 -21 L0 -27 L4 -21 L11 -23 L7 -16 Q0 -20 -8 -16" fill="#6d946c" stroke="#527654" stroke-width="1"/><g stroke="#fff1c9" stroke-width="1.1" stroke-linecap="round"><path d="M-6 -12l1 2M3 -13l1 2M8 -9l-1 2M-3 -5l1 2M2 -1l1 1"/></g>';
+    if(type==='leaf')return '<ellipse cy="3" rx="13" ry="3.5" fill="#805c56" fill-opacity="0.188"/><g stroke="#64815b" stroke-width="1" stroke-linejoin="round"><path d="M-1 2 Q-20 -1 -17 -20 Q-1 -21 0 -1" fill="#a5bb87"/><path d="M-2 1 Q-3 -15 14 -20 Q18 -5 -2 1" fill="#77a17d"/><path d="M-1 1 L-12 -15M0 1 L11 -15" fill="none"/></g>';
+    if(type==='star')return '<ellipse cy="3" rx="12" ry="3" fill="#805c56" fill-opacity="0.188"/><path d="M0 -26 L5 -15 L16 -14 L8 -6 L10 5 L0 0 L-11 5 L-8 -6 L-16 -14 L-5 -15Z" fill="#e9cc79" stroke="#a68749" stroke-width="1.2"/><path d="M-4 -15L0 -22L4 -15" fill="none" stroke="#fff3bb" stroke-width="2" stroke-linecap="round"/>';
+    if(type==='cream')return '<ellipse cy="3" rx="13" ry="4" fill="#a07862" fill-opacity="0.169"/><path d="M-12 1Q-16 -6 -10 -10Q-15 -14 -8 -18Q-8 -23 0 -26Q1 -21 7 -20Q13 -17 9 -12Q17 -6 11 1Q0 7 -12 1Z" fill="#fff8e8" stroke="#c7aa8c" stroke-width=".8"/><path d="M3 -24Q9 -20 8 -15Q13 -9 10 -3Q12 2 7 4Q11 -5 5 -12Q9 -17 3 -24Z" fill="#d9bfa4" opacity=".42"/><path d="M-8 -11Q-9 -15 -5 -17" fill="none" stroke="#fffdf5" stroke-width="1.8" stroke-linecap="round"/><path d="M-10 -10Q1 -15 9 -12M-8 -18Q0 -21 7 -20" fill="none" stroke="#dfcab0" stroke-width="1.3"/>';
+    if(type==='blueberry')return '<ellipse cy="3" rx="12" ry="3" fill="#805c56" fill-opacity="0.114"/><circle cx="-6" cy="-5" r="8" fill="#a2b4d6" stroke="#748cbb"/><circle cx="6" cy="-4" r="8" fill="#8096c2" stroke="#637eab" stroke-width=".8"/><path d="M9 -10Q16 -6 12 0Q9 4 3 2Q9 0 9 -10Z" fill="#5f72a0" opacity=".32"/><path d="M-9 -10l3 -2 3 2 -3 1zM3 -9l3 -2 3 2 -3 1z" fill="#d9e4f3"/><circle cx="-8" cy="-7" r="1.5" fill="#eef5ff"/>';
+    if(type==='raspberry')return '<ellipse cy="3" rx="11" ry="3" fill="#805c56" fill-opacity="0.114"/><g fill="#e69ba8" stroke="#bb7481" stroke-width=".8"><circle cx="-6" cy="-13" r="5"/><circle cx="0" cy="-16" r="5"/><circle cx="6" cy="-13" r="5"/><circle cx="-7" cy="-7" r="5"/><circle cx="0" cy="-9" r="5"/><circle cx="7" cy="-7" r="5"/><circle cx="0" cy="-2" r="5"/></g><path d="M-7 -15q-2 -7 5 -5m1 1q4 -6 9 -4" fill="none" stroke="#89aa78" stroke-width="2"/>';
+    if(type==='peach')return '<ellipse cy="3" rx="12" ry="3" fill="#805c56" fill-opacity="0.114"/><path d="M-12 -12Q-13 -24 -2 -19Q10 -25 13 -12Q14 -4 1 4Q-12 0 -12 -12Z" fill="#f3c0a9" stroke="#c58e79"/><path d="M1 -18q-4 11 0 19" fill="none" stroke="#da9e91"/><path d="M-1 -20q5 -8 14 -5q-4 6 -14 5" fill="#a1b58b" stroke="#779777"/><path d="M-8 -13q-1 -5 4 -5" fill="none" stroke="#fff2d9" stroke-width="2" stroke-linecap="round"/>';
+    if(type==='lemon')return '<ellipse cy="3" rx="13" ry="3" fill="#805c56" fill-opacity="0.114"/><path d="M-12 -3Q-19 -15 -5 -24Q10 -29 16 -17Q19 -4 4 1Z" fill="#f6d886" stroke="#c5a057"/><path d="M-8 -5Q-15 -14 -3 -21Q9 -25 13 -16Q17 -7 4 -2Z" fill="#fff0b3" stroke="#fff8dc" stroke-width="1.5"/><path d="M0 -12L-8 -5M0 -12L-3 -21M0 -12L13 -16M0 -12L4 -2M0 -12L-10 -16" stroke="#dbb969" stroke-width=".9"/>';
+    if(type==='heart')return '<ellipse cy="3" rx="12" ry="3" fill="#805c56" fill-opacity="0.114"/><path d="M0 -14Q-9 -27 -15 -15Q-17 -7 0 5Q17 -7 15 -15Q9 -27 0 -14Z" fill="#efb8c5" stroke="#bf8296" stroke-width="1.1"/><path d="M-11 -13q1 -6 6 -5" stroke="#fff0f0" stroke-width="2" stroke-linecap="round" fill="none"/>';
+    if(type==='flower')return '<ellipse cy="3" rx="12" ry="2.5" fill="#805c56" fill-opacity="0.114"/><g transform="translate(0 -12) rotate(-10)" fill="#fffcf0" stroke="#d1baa7" stroke-width=".7"><ellipse cy="-7.5" rx="4.1" ry="8"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(72)"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(144)"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(216)"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(288)"/><circle r="4.3" fill="#ecc777" stroke="#c7a25b"/></g>';
+    if(type==='macaron')return '<ellipse cy="3" rx="14" ry="3" fill="#805c56" fill-opacity="0.114"/><g transform="rotate(-12)"><path d="M-14 -6Q-13 -12 14 -6Q15 0 9 2H-9Q-15 0 -14 -6" fill="#cbb8df" stroke="#9e91b9"/><path d="M-13 -9H13V-5Q0 0 -13 -5Z" fill="#fff3e1" stroke="#bba3b9"/><path d="M-14 -10Q-14 -22 0 -23Q14 -22 14 -10Q9 -5 -14 -10" fill="#e2d5ef" stroke="#b3a0ca"/><path d="M-10 -15q4 -5 10 -5" fill="none" stroke="#fff7fe" stroke-width="2" stroke-linecap="round"/><path d="M-10 -8l2 1m3 -1l2 1m3 -1l2 1m3 -1l2 1" stroke="#b6a1cc" stroke-width="1" stroke-linecap="round"/></g>';
+    if(type==='pearl')return '<ellipse cy="3" rx="10" ry="2.5" fill="#805c56" fill-opacity="0.114"/><g fill="#fffaf3" stroke="#cfbead" stroke-width=".7"><circle cx="-5" cy="-3" r="5"/><circle cx="4" cy="-1" r="4"/><circle cx="2" cy="-8" r="4"/></g><g fill="#fff"><circle cx="-6.5" cy="-4.5" r="1.4"/><circle cx="2.5" cy="-9.5" r="1.1"/></g>';
+    if(type==='apple')return '<ellipse cx="0" cy="3" rx="12" ry="3" fill="#805c56" fill-opacity="0.145"/><path d="M-13 -13Q-13 -21 -5 -21Q-1 -20 0 -18Q4 -23 10 -20Q16 -17 13 -8Q11 2 6 4Q2 5 0 2Q-4 5 -8 1Q-13 -6 -13 -13Z" fill="#c94d55" stroke="#8d3b46" stroke-width=".9"/><path d="M6 -20Q15 -19 12 -8Q10 0 5 3Q10 -7 6 -20Z" fill="#8d3442" opacity=".4"/><path d="M-10 -12Q-10 -17 -6 -18" fill="none" stroke="#f8b0a4" stroke-width="2" stroke-linecap="round"/><path d="M0 -18Q-1 -22 2 -27" stroke="#846148" stroke-width="1.5" stroke-linecap="round" fill="none"/><path d="M1 -23Q7 -30 14 -26Q9 -22 1 -23Z" fill="#8da96f" stroke="#5e8553" stroke-width=".8"/><path d="M3 -24l8 -2" stroke="#c7d59a" stroke-width=".65"/>';
+    if(type==='camera37')return '<ellipse cx="0" cy="3.5" rx="17" ry="2.5" fill="#49666e" opacity=".13"/><g transform="translate(0 -1) scale(.93)" stroke-linejoin="round" stroke-linecap="round"><path d="M-17 -26H14L18 -21H-13Z" fill="#94dce0" stroke="#467c90" stroke-width=".80"/><path d="M-17 -26L-13 -21V3L-17 -1Z" fill="#458c9c" stroke="#345f79" stroke-width=".82"/><rect x="-13" y="-21" width="31" height="24" rx="1.1" fill="#63a9ba" stroke="#3b647e" stroke-width=".88"/><path d="M-12.2 -20.2H-3.5V2.1H-12.2Z" fill="#79bcca" opacity=".78"/><path d="M9.8 -20.2H17.1V2.1H9.8Z" fill="#528faa" opacity=".62"/><path d="M-16.5 -25.5H13.7L17.4 -21.4H-12.8Z" fill="none" stroke="#d5f5f1" stroke-width=".72"/><path d="M-10.8 -24.65H9.0L9.9 -23.6H-9.85Z" fill="#315b70" stroke="#447d90" stroke-width=".25"/><path d="M-10.2 -23.4H10.1" stroke="#e1f9f3" stroke-width=".4" opacity=".82"/><path d="M-12.4 -20.3V2.1" stroke="#9cdddc" stroke-width=".68"/><rect x="-7.7" y="-16.7" width="4.4" height="5.6" rx=".45" fill="#365e75" stroke="#487c8c" stroke-width=".55"/><rect x="-6.9" y="-15.8" width="2.8" height="3.9" rx=".25" fill="#c1d6de" stroke="#6d9aa6" stroke-width=".4"/><path d="M-6.55 -15.45H-4.7" stroke="#f8ffff" stroke-width=".45"/><path d="M-20 -11.2H-13.0L-8.4 -8.3H-15.6Z" fill="#90cdd0" stroke="#3f7489" stroke-width=".75"/><path d="M-20 -11.2L-15.6 -8.3V4.9L-20 1.6Z" fill="#47879a" stroke="#345e79" stroke-width=".78"/><path d="M-15.6 -8.3H-8.4V4.9H-15.6Z" fill="#65a9b9" stroke="#3a617b" stroke-width=".83"/><path d="M-15.1 -7.7V4.3" fill="none" stroke="#a6dedf" stroke-width=".62"/><path d="M-9.6 -7.2V-4.6M-9.6 -3.8V-1.7" stroke="#375f75" stroke-width=".92"/><circle cx="6.6" cy="-6.5" r="9.0" fill="#7f8baa" stroke="#456079" stroke-width=".78"/><circle cx="6.0" cy="-7.0" r="8.8" fill="#d6ddec" stroke="#8b9fb4" stroke-width=".80"/><path d="M-.9 -11.8A8.3 8.3 0 0 1 12.9 -11.7" stroke="#fbffff" stroke-width="1.1" fill="none"/><circle cx="6.0" cy="-7.0" r="6.85" fill="#a3a0bc" stroke="#7e809b" stroke-width=".66"/><circle cx="6.0" cy="-7.0" r="5.25" fill="#353b50" stroke="#56566f" stroke-width=".66"/><circle cx="6.4" cy="-6.7" r="3.7" fill="#292e43"/><path d="M2.8 -10.0Q4.0 -11.2 5.7 -11.0" fill="none" stroke="#c5d6dc" stroke-width="1.05" stroke-opacity=".75"/><g transform="translate(13.8 -17.7)" fill="#f1fcff" stroke="#e1f4f6" stroke-width=".55"><path d="M-2.15 0H2.15M0 -2.15V2.15M-1.15 -1.15L1.15 1.15M1.15 -1.15L-1.15 1.15" fill="none"/><g stroke="none"><circle cx="-2.95" cy="0" r=".42"/><circle cx="2.95" cy="0" r=".42"/><circle cx="0" cy="-2.95" r=".42"/><circle cx="0" cy="2.95" r=".42"/></g></g></g>';
+if(type==='march37')return '<g transform="scale(.85)"><ellipse cy="3" rx="13" ry="2.5" fill="#805c56" opacity=".16"/><path d="M-3 2V-4H3V2" fill="#c5ad8c" stroke="#a88c72" stroke-width=".7"/><g stroke-linecap="round" stroke-linejoin="round" stroke-width=".65"><path d="M-9 -14Q-14 -13 -13 -6L-10 0Q-5 3 0 0Q5 3 10 0L13 -6Q13 -12 8 -14Z" fill="#e9f8fc" stroke="#84abc4"/><path d="M-8 -13L-5 -5L-9 1L-3 2L0 -2L3 2L9 1L5 -5L8 -13Z" fill="#609ccd" stroke="#437da9"/><path d="M-6 -12L0 -8L6 -12L5 -5L0 -4L-5 -5Z" fill="#fffdf5" stroke="#a3bdce"/><path d="M-8 -9L-12 -4L-8 -1M8 -9L12 -4L8 -1" fill="none" stroke="#c0e1f1" stroke-width="1.6"/><path d="M0 -8L-3 -5L0 -4L3 -5Z" fill="#efb8d1" stroke="#c482ac"/><path d="M-14 -23Q-15 -35 -4 -35Q4 -38 11 -31Q16 -26 13 -16Q8 -9 3 -11L-10 -11Q-15 -15 -14 -23Z" fill="#e8aacb" stroke="#b374a3"/><path d="M10 -30Q14 -24 12 -17L9 -12L6 -13Q10 -21 10 -30" fill="#cd8ebb" stroke="none"/><path d="M-11 -25Q-11 -30 -1 -31Q11 -31 11 -23L11 -19Q10 -12 1 -11Q-8 -12 -11 -19Z" fill="#fff1e7" stroke="#c899a1"/><path d="M-13 -23Q-15 -32 -8 -34Q-2 -37 6 -33Q12 -33 13 -24L10 -21Q7 -27 4 -29Q2 -25 -4 -23L-3 -28Q-7 -25 -10 -21L-11 -25L-13 -21Z" fill="#f1bbd8" stroke="#bd86b0"/><path d="M-9 -31Q-3 -35 1 -33" fill="none" stroke="#ffeaf2" stroke-width="1.35"/><path d="M-7 -22Q-5 -24 -3 -22M3 -22Q5 -24 7 -22" fill="none" stroke="#b98aa9"/><defs><linearGradient id="m20-eye" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#e68eb9"/><stop offset=".56" stop-color="#b4a7dd"/><stop offset="1" stop-color="#6cbbd8"/></linearGradient></defs><g fill="url(#m20-eye)" stroke="none"><ellipse cx="-5" cy="-19.7" rx="1.65" ry="2.05"/><ellipse cx="5" cy="-19.7" rx="1.65" ry="2.05"/></g><g fill="#fff" stroke="none"><circle cx="-5.5" cy="-20.5" r=".55"/><circle cx="4.5" cy="-20.5" r=".55"/></g><path d="M-2 -15.9Q0 -14 2 -15.9" fill="none" stroke="#b27582"/><g fill="#f1b2c4" opacity=".5" stroke="none"><ellipse cx="-8" cy="-17" rx="1.7" ry=".8"/><ellipse cx="8" cy="-17" rx="1.7" ry=".8"/></g><g transform="translate(10 -11) rotate(22)" fill="#f6c2df" stroke="#7fc9df" stroke-width=".75"><ellipse cy="-1.65" rx="1.35" ry="2.35"/><ellipse cy="-1.65" rx="1.35" ry="2.35" transform="rotate(90)"/><ellipse cy="-1.65" rx="1.35" ry="2.35" transform="rotate(180)"/><ellipse cy="-1.65" rx="1.35" ry="2.35" transform="rotate(270)"/><circle r=".7" fill="#fff3f4" stroke="#a3d9e8" stroke-width=".35"/></g><rect x="-5" y="-4.5" width="10" height="6.5" rx="1.1" fill="#89d0e0" stroke="#5d91ad"/><circle cy="-1.2" r="2.3" fill="#3d6284" stroke="#d9f3f5" stroke-width=".8"/><circle cx="-.5" cy="-1.7" r=".55" fill="#e8faff" stroke="none"/></g></g>';
+    if(type==='danHeng')return '<g transform="scale(.85)"><ellipse cy="3" rx="13" ry="2.5" fill="#805c56" opacity=".16"/><path d="M-3 2V-4H3V2" fill="#c5ad8c" stroke="#a88c72" stroke-width=".7"/><g stroke-linecap="round" stroke-linejoin="round" stroke-width=".65"><path d="M-9 -14Q-14 -13 -13 -6L-10 0Q-5 3 0 0Q5 3 10 0L13 -6Q13 -12 8 -14Z" fill="#f5f0e6" stroke="#81928e"/><path d="M-8 -13L-5 -5L-9 1L-3 2L0 -2L3 2L9 1L5 -5L8 -13Z" fill="#343c40" stroke="#283637"/><path d="M-7 -13L0 -9L6 -13L5 -6L0 -4L-5 -6Z" fill="#75b6ad" stroke="#437f80"/><path d="M-8 -9L-12 -4L-8 -1M8 -9L12 -4L8 -1" stroke="#95c9c1" stroke-width="1.6" fill="none"/><path d="M-13 -23Q-15 -35 -4 -35Q4 -38 11 -31Q16 -26 13 -15Q9 -11 4 -12L-10 -12Q-15 -15 -13 -23Z" fill="#333b42" stroke="#24272d"/><path d="M-11 -25Q-11 -30 -1 -31Q11 -31 11 -23L11 -19Q10 -12 1 -11Q-8 -12 -11 -19Z" fill="#fff0e3" stroke="#c49e8c"/><path d="M-13 -23Q-15 -32 -8 -34Q-2 -37 6 -33Q12 -33 13 -24L10 -20Q7 -27 5 -29L1 -23L1 -28L-5 -23L-4 -29L-10 -21L-11 -25L-13 -21Z" fill="#414b51" stroke="#252d31"/><path d="M-9 -31Q-3 -35 1 -33" fill="none" stroke="#68747b" stroke-width="1.35"/><path d="M-7 -22L-3 -22M3 -22L7 -22" fill="none" stroke="#4d5452"/><g fill="#458c89" stroke="none"><ellipse cx="-5" cy="-19.7" rx="1.65" ry="2.05"/><ellipse cx="5" cy="-19.7" rx="1.65" ry="2.05"/></g><g fill="#fff" stroke="none"><circle cx="-5.5" cy="-20.5" r=".55"/><circle cx="4.5" cy="-20.5" r=".55"/></g><path d="M7.3 -18.7l2.1 -.8" fill="none" stroke="#b85f5d" stroke-width=".8"/><path d="M-1.5 -15.9Q0 -15.3 1.5 -15.9" fill="none" stroke="#a97c72"/><path d="M10 -16L11.8 -13.5L10.5 -10.8L9.5 -13.5Z" fill="#80c9bc" stroke="#477e76"/><path d="M-7 -1L-3 -.5M3 -.5L7 -1" stroke="#ede9dc" stroke-width="1.3"/></g></g>';
+    if(type==='lingCookie')return '<g transform="scale(.94 .87)"><ellipse cy="3" rx="12.6" ry="2.25" fill="#7d634f" opacity=".13"/><ellipse cy="-12.2" rx="15.5" ry="13.3" fill="#ba8c62" stroke="#9a704e" stroke-width=".75"/><ellipse cy="-12.4" rx="14.7" ry="12.55" fill="#e8c29a" stroke="#cc9f73" stroke-width=".48"/><ellipse cy="-9.65" rx="12.15" ry="9.65" fill="#fff0dc" stroke="#c7a58b" stroke-width=".55"/><path d="M10.7 -10.2Q11.8 -6 8 -2.9Q4 .2 0 -.2Q7 -1.7 10.7 -10.2Z" fill="#e5c8ad" opacity=".27"/><path d="M0 -24.5C-8.8 -25.4 -14.2 -20.1 -14.2 -13.5Q-14.3 -10 -11.4 -7.7Q-11.4 -12.6 -7.1 -14.7Q-7.9 -12.4 -5.2 -13.4Q-2.2 -15 .1 -20.1Q.6 -22.3 0 -24.5Z" fill="#34343c" stroke="#282831" stroke-width=".65" stroke-linejoin="round"/><path d="M-11.4 -19.4Q-8.1 -23.1 -3.2 -23.2Q-5.5 -19.2 -8.4 -17.4" fill="none" stroke="#777985" stroke-width="1.05" opacity=".75" stroke-linecap="round"/><path d="M0 -24.5C8.8 -25.4 14.2 -20.1 14.2 -13.5Q14.3 -10 11.4 -7.7Q11.4 -12.6 7.1 -14.7Q7.9 -12.4 5.2 -13.4Q2.2 -15 -.1 -20.1Q-.6 -22.3 0 -24.5Z" fill="#fbfaf3" stroke="#aaa7a4" stroke-width=".65" stroke-linejoin="round"/><path d="M3 -23Q8.8 -23 11.6 -19.2" fill="none" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/><path d="M3.2 -22.5Q5.2 -18.8 8.4 -17.4" fill="none" stroke="#c4c1be" stroke-width=".85" stroke-linecap="round"/></g>';
+    if(type==='cherry')return '<ellipse cy="3" rx="11" ry="3" fill="#805c56" fill-opacity="0.188"/><path d="M-4 -8Q-5 -23 5 -30Q11 -28 9 -23" fill="none" stroke="#678261" stroke-width="1.5"/><path d="M5 -29Q19 -38 19 -24Q11 -23 5 -29" fill="#86a27b" stroke="#617d5c" stroke-width="1"/><circle cx="-4" cy="-5" r="9" fill="#b85564" stroke="#8d4550" stroke-width=".85"/><path d="M-1 -13Q7 -10 5 -4Q3 4 -5 4Q1 0 -1 -13Z" fill="#813f4e" opacity=".32"/><path d="M-9 -8Q-8 -11 -4 -11" fill="none" stroke="#f3b0a7" stroke-width="2" stroke-linecap="round"/>';
+    return '<ellipse cy="3" rx="7" ry="2.8" fill="#805c56" fill-opacity="0.188"/><rect x="-4.8" y="-44" width="9.6" height="45" rx="2.5" fill="#e2b3a7" stroke="#ac7d73" stroke-width=".7"/><path d="M2 -43V0" stroke="#936f65" opacity=".32" stroke-width="1.8"/><path d="M-3 -42V-2" stroke="#fff9e7" opacity=".48" stroke-width=".7"/><path d="M-4.5 -36l9.5 8M-4.5 -22l9.5 8M-4.5 -8l9.5 8" stroke="#fff1da" stroke-width="3"/><path d="M0 -44v-5" stroke="#756253" stroke-width="1.6" stroke-linecap="round"/>'+(lit?'<g class="cake-flame"><ellipse cx="0" cy="-57" rx="10" ry="13" fill="#ffd187" opacity=".13"/><ellipse cx="0" cy="-56" rx="7" ry="10" fill="#ffd28a" opacity=".23"/><path d="M0 -50Q-11 -53 1 -68Q1 -61 6 -56Q8 -49 0 -50Z" fill="#f4b966" stroke="#d8944e" stroke-width="1"/><path d="M0 -51Q-4 -56 1 -60Q4 -53 0 -51" fill="#fff4c2"/></g>':'')+(blown?'<path class="cake-smoke" d="M1 -52q-10 -7 0 -12t2 -14" fill="none" stroke="#9c988e" stroke-width="2" stroke-linecap="round"/>':'');
   }
-  function itemScale(type){return type==='candle'?Math.max(.85,1-Math.max(0,state.items.length-12)*.005):Math.max(.64,1-Math.max(0,state.items.length-12)*.01);}
+  function itemScale(type){var base=type==='candle'?Math.max(.85,1-Math.max(0,state.items.length-12)*.005):Math.max(.64,1-Math.max(0,state.items.length-12)*.01);return type==='camera37'?base*.78:base;}
   function art(interactive){
-    var c=icings[state.icing],p=interactive?'cs-ui':'cs-keepsake';
+    var c=icings[state.icing],p=(interactive?'cs-ui':'cs-keepsake')+'-'+state.icing;
     var out='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="'+esc(getLabel())+'" style="display:block;width:100%;height:auto">';
-    out+='<g opacity=".65" fill="none" stroke="#c8baa3" stroke-width=".8"><path d="M61 76h27M74 63v27M392 65h27M405 52v27"/><circle cx="74" cy="76" r="4"/><circle cx="405" cy="65" r="4"/><path d="M47 127l9 -2m370 1l9 3" /></g><ellipse cx="240" cy="283" rx="178" ry="12" fill="#aa917f17"/><ellipse cx="240" cy="269" rx="173" ry="20" fill="#c6d1c2" stroke="#9eae9c" stroke-width="1.1"/><ellipse cx="240" cy="260" rx="174" ry="24" fill="#e4eadc" stroke="#9eae9c" stroke-width="1.1"/><ellipse cx="240" cy="260" rx="156" ry="18" fill="none" stroke="#becdbb" stroke-width=".9"/>';
-    out+='<path d="M103 132V229a137 43 0 0 0 274 0V132Z" fill="'+c.side+'" stroke="'+c.line+'" stroke-width="1.1"/>';
+    // SVG-native, low-cost reflected light and matte micrograin; all resources are
+    // embedded for the collection's standalone SVG and PNG export.
+    out+='<defs><linearGradient id="'+p+'-porcelain" x1="0%" y1="0%" x2="33%" y2="100%"><stop stop-color="#f0f3e9"/><stop offset=".33" stop-color="#e3e9df"/><stop offset=".79" stop-color="#b4c3b5"/><stop offset="1" stop-color="#9eafa0"/></linearGradient><linearGradient id="'+p+'-rim" x1="0%" y1="0%" x2="100%" y2="83%"><stop stop-color="#a8b8a8"/><stop offset=".28" stop-color="#e4ebdc"/><stop offset=".5" stop-color="#dce5d7"/><stop offset=".84" stop-color="#b3c1b0"/><stop offset="1" stop-color="#8da08f"/></linearGradient><linearGradient id="'+p+'-occlusion" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="'+c.line+'" stop-opacity=".24"/><stop offset=".15" stop-color="'+c.line+'" stop-opacity=".03"/><stop offset=".52" stop-color="'+c.line+'" stop-opacity="0"/><stop offset=".89" stop-color="'+c.line+'" stop-opacity=".09"/><stop offset="1" stop-color="'+c.line+'" stop-opacity=".30"/></linearGradient><pattern id="'+p+'-grain" x="0" y="0" width="17" height="13" patternUnits="userSpaceOnUse"><g fill="'+c.line+'" opacity=".24"><circle cx="2" cy="4" r=".36"/><circle cx="8" cy="10" r=".29"/><circle cx="14" cy="5" r=".32"/><circle cx="5" cy="1" r=".19"/></g><g fill="#fffdf3" opacity=".46"><circle cx="11" cy="2" r=".45"/><circle cx="3" cy="10" r=".38"/><circle cx="15" cy="10" r=".4"/></g></pattern><radialGradient id="'+p+'-candleGlow"><stop stop-color="#ffdc91" stop-opacity=".36"/><stop offset=".36" stop-color="#ffd18b" stop-opacity=".18"/><stop offset="1" stop-color="#ffc47c" stop-opacity="0"/></radialGradient></defs>';
+    out+='<g opacity=".6" fill="none" stroke="#c8baa3" stroke-width=".75"><path d="M61 76h27M74 63v27M392 65h27M405 52v27"/><circle cx="74" cy="76" r="4"/><circle cx="405" cy="65" r="4"/><path d="M47 127l9 -2m370 1l9 3" /></g>';
+    // The plate remains the original 174x24 ellipse. Little layers of ambient
+    // occlusion are painted underneath instead of adding a heavy blur filter.
+    out+='<ellipse cx="241" cy="282" rx="177" ry="13" fill="#8c7167" opacity=".045"/><ellipse cx="240" cy="282" rx="163" ry="11" fill="#79685c" opacity=".08"/><ellipse cx="241" cy="281" rx="135" ry="8" fill="#776d61" opacity=".095"/><ellipse cx="240" cy="269" rx="173" ry="20" fill="url(#'+p+'-rim)" stroke="#829584" stroke-width=".85"/><ellipse cx="240" cy="260" rx="174" ry="24" fill="url(#'+p+'-porcelain)" stroke="#91a68f" stroke-width="1"/><ellipse cx="240" cy="260" rx="163" ry="21" fill="none" stroke="#f7faf0" stroke-width="1.4" opacity=".75"/><ellipse cx="240" cy="260" rx="156" ry="18" fill="none" stroke="#9bac98" stroke-width=".7"/><path d="M70 265Q145 287 245 282" fill="none" stroke="#f9fbef" stroke-width="1.05" stroke-opacity=".76"/><path d="M247 282Q354 281 403 266" fill="none" stroke="#738a7d" stroke-opacity=".28" stroke-width=".9"/><ellipse cx="242" cy="252" rx="142" ry="25" fill="#718269" opacity=".12"/><ellipse cx="240" cy="251" rx="137" ry="22" fill="#6e7e67" opacity=".11"/>';
+    // Keep the user-selected frosting as a truly solid base. Shading is a
+    // very faint same-hue occlusion at the cylindrical edges, not a white wash.
+    out+='<path d="M103 132V229a137 43 0 0 0 274 0V132Z" fill="'+c.side+'" stroke="'+c.line+'" stroke-width="1.1"/><path d="M103 132V229a137 43 0 0 0 274 0V132Z" fill="url(#'+p+'-occlusion)"/><path d="M103 132V229a137 43 0 0 0 274 0V132Z" fill="url(#'+p+'-grain)" opacity=".57"/><path d="M105 229Q240 312 375 229" fill="none" stroke="'+c.line+'" stroke-width="1.45" stroke-opacity=".26"/><path d="M117 159v63" stroke="#fffdf3" stroke-opacity=".36" stroke-width="1.15" stroke-linecap="round"/><path d="M364 163v62" stroke="'+c.line+'" stroke-opacity=".2" stroke-width="1.4" stroke-linecap="round"/>';
     // Keep the legacy ribbon ID so old saved cakes become a shell-piped border.
-    var creamFill='#fff5e5',creamShade='#ead5ba',creamLine='#c5ad91',creamLight='#fffdf5';
+    var creamFill='#fff5e5',creamShade='#e5cdb1',creamLine='#c2a485',creamLight='#fffdf6';
     function shell(x,y,scale,angle){return '<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+') rotate('+angle.toFixed(1)+') scale('+scale+')"><path d="M-9 1C-9 -5 -5 -8 1 -7C5 -7 9 -4 9 -1L12 2Q7 1 2 4Q-4 6 -8 3Z" fill="'+creamShade+'" stroke="'+creamLine+'" stroke-width=".65"/><path d="M-8 0C-8 -4 -5 -6 1 -6Q6 -6 10 1Q4 0 -1 3Q-6 4 -8 0Z" fill="'+creamFill+'"/><path d="M-6 -1Q-2 -6 6 -1M-6 1Q-1 -3 8 0M-4 3Q0 0 9 1" fill="none" stroke="'+creamLine+'" stroke-opacity=".75" stroke-width=".75" stroke-linecap="round"/><path d="M-5 -3Q-1 -6 3 -4" fill="none" stroke="'+creamLight+'" stroke-width="1.2" stroke-linecap="round"/></g>';}
     function rosette(x,y,scale){return '<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+scale+')"><path d="M-9 1Q-14 -7 -6 -10Q-3 -15 5 -10Q12 -11 13 -3Q16 4 9 8Q6 14 -2 11Q-10 13 -12 7Z" fill="'+creamShade+'" stroke="'+creamLine+'" stroke-width=".65"/><path d="M-9 3Q-12 -4 -5 -8Q0 -10 7 -7Q13 -2 9 5Q5 11 -3 8Q-8 8 -9 3Z" fill="'+creamFill+'" stroke="'+creamLine+'" stroke-width=".65"/><path d="M-7 3Q-5 -6 3 -5Q10 -3 6 3Q2 8 -3 4Q-6 0 -1 -2Q3 -3 4 1Q2 3 0 1" fill="none" stroke="'+creamLine+'" stroke-width="1.15" stroke-linecap="round"/><path d="M-7 -4Q-3 -8 1 -7M7 5Q6 8 2 9" fill="none" stroke="'+creamLight+'" stroke-width="1.2" stroke-linecap="round"/></g>';}
     function frontY(x,base,depth){return base+depth*Math.sqrt(Math.max(0,1-Math.pow((x-240)/137,2)));}
@@ -414,9 +550,11 @@ window.GardenShop={init,render,getSVG,getLabel,getWishHeading,isDone,reset}
     if(state.side==='pearl'){
       for(var pi=0;pi<11;pi++){var p1=110+23.6*pi,p2=p1+23.6,pm=(p1+p2)/2,py1=frontY(p1,156,49),py2=frontY(p2,156,49),pym=frontY(pm,156,49);out+='<path d="M'+p1.toFixed(1)+' '+py1.toFixed(1)+'Q'+pm.toFixed(1)+' '+(pym+15).toFixed(1)+' '+p2.toFixed(1)+' '+py2.toFixed(1)+'" stroke="'+creamLine+'" stroke-width=".65" fill="none"/>';for(var pj=0;pj<4;pj++){var t=pj/4,px=p1+(p2-p1)*t,py=(1-t)*(1-t)*py1+2*t*(1-t)*(pym+15)+t*t*py2,r=pj%2===0?2.8:2.2;out+='<circle cx="'+px.toFixed(1)+'" cy="'+py.toFixed(1)+'" r="'+r+'" fill="'+creamFill+'" stroke="'+creamLine+'" stroke-width=".6"/><circle cx="'+(px-.65).toFixed(1)+'" cy="'+(py-.65).toFixed(1)+'" r=".75" fill="'+creamLight+'"/>';}}
     }
-    out+='<ellipse cx="240" cy="132" rx="137" ry="55" fill="'+c.color+'" stroke="'+c.line+'" stroke-width="1.2"/><ellipse cx="240" cy="132" rx="124" ry="47" fill="none" stroke="'+c.line+'" stroke-width=".65" opacity=".48"/><path d="M150 105Q176 93 204 92" fill="none" stroke="#fffdf7" stroke-opacity=".38" stroke-width="1.4" stroke-linecap="round"/>';
+    out+='<ellipse cx="240" cy="132" rx="137" ry="55" fill="'+c.color+'" stroke="'+c.line+'" stroke-width="1.15"/><ellipse cx="240" cy="132" rx="135.5" ry="53.5" fill="url(#'+p+'-grain)" opacity=".44"/><ellipse cx="240" cy="132" rx="124" ry="47" fill="none" stroke="'+c.line+'" stroke-width=".55" opacity=".33"/><path d="M108 129C112 110 151 88 197 82" stroke="#fffdf7" stroke-opacity=".68" stroke-width="1.4" stroke-linecap="round" fill="none"/><path d="M150 105Q176 93 204 92M131 125Q136 118 144 116" fill="none" stroke="#fffdf7" stroke-opacity=".45" stroke-width="1.0" stroke-linecap="round"/><path d="M119 154Q182 197 301 179" fill="none" stroke="'+c.line+'" stroke-opacity=".3" stroke-width=".85" stroke-linecap="round"/><path d="M164 168Q205 179 242 179M325 155Q341 148 347 139" fill="none" stroke="#fffdf7" stroke-opacity=".52" stroke-width=".85" stroke-linecap="round"/>';
+    // Candle reflections only when lit, local to each flame rather than the whole cake.
+    if(state.lit){state.items.forEach(function(o){if(o.type==='candle')out+='<ellipse cx="'+o.x.toFixed(1)+'" cy="'+o.y.toFixed(1)+'" rx="28" ry="11" fill="url(#'+p+'-candleGlow)" opacity=".8" pointer-events="none"/>';});}
     for(var j=0;j<24;j++){var a=j*Math.PI*2/24,px=240+128*Math.cos(a),py=132+49*Math.sin(a);out+='<path d="M'+(px-3.2).toFixed(1)+' '+py.toFixed(1)+'q3.2 -5 6.4 0q-3.2 4 -6.4 0" fill="#fffdf8" fill-opacity=".96" stroke="'+c.line+'" stroke-width=".6"/>';}
-    if(state.side!=='plain')for(var k=0;k<27;k++){var xx=107+k*10.2,yy=frontY(xx,229,42);if(state.side==='ribbon'){if(k%2===0)out+=shell(xx,yy,.60,0);}else {var r=state.side==='pearl'?(k%2===0?3.3:2.2):2.8;out+='<ellipse cx="'+xx.toFixed(1)+'" cy="'+yy.toFixed(1)+'" rx="'+r+'" ry="'+(r*.8).toFixed(1)+'" fill="'+creamFill+'" stroke="'+creamLine+'" stroke-width=".65"/><circle cx="'+(xx-.7).toFixed(1)+'" cy="'+(yy-.7).toFixed(1)+'" r=".65" fill="'+creamLight+'"/>';}}
+    if(state.side!=='plain')for(var k=0;k<27;k++){var xx=107+k*10.2,yy=frontY(xx,229,42);if(state.side==='ribbon'){if(k%2===0)out+=shell(xx,yy,.60,0);}else {var r=state.side==='pearl'?(k%2===0?3.3:2.2):2.8;out+='<ellipse cx="'+xx.toFixed(1)+'" cy="'+yy.toFixed(1)+'" rx="'+r+'" ry="'+(r*.8).toFixed(1)+'" fill="'+creamFill+'" stroke="'+creamLine+'" stroke-width=".65"/><circle cx="'+(xx-.7).toFixed(1)+'" cy="'+(yy-.7).toFixed(1)+'" r=".73" fill="'+creamLight+'"/>';}}
     if(interactive)out+='<ellipse data-cake-surface="1" cx="240" cy="132" rx="131" ry="49" fill="transparent"/>';
     state.items.map(function(o,i){return {o:o,i:i};}).sort(function(a,b){return a.o.y-b.o.y;}).forEach(function(v){var candle=v.o.type==='candle',sz=itemScale(v.o.type);out+='<g class="cake-decor" '+(interactive?'data-cake-item="'+v.i+'"':'')+' transform="translate('+v.o.x.toFixed(1)+' '+v.o.y.toFixed(1)+') scale('+sz.toFixed(2)+')">'+(interactive?'<rect class="cake-hit" x="'+(candle?-5:-8)+'" y="'+(candle?-45:-19)+'" width="'+(candle?10:16)+'" height="'+(candle?48:23)+'"/>':'')+piece(v.o.type,state.lit,interactive&&smoke)+'</g>';});
     if(interactive&&smoke)out+='<g class="cake-spark" fill="none" stroke="#b49052" stroke-width="2"><path d="M80 119l9 -7m-1 15l12 0m295 -15l-9 -7m7 18l-11 0M200 48l-4 -12M278 48l4 -12"/></g>';
@@ -499,85 +637,119 @@ window.GardenShop={init,render,getSVG,getLabel,getWishHeading,isDone,reset}
     $('cakeClear').onclick=function(){mutate(function(){state.items=[];state.lit=false;state.done=false;});};
     $('cakeCenter').onclick=function(){add(bestSpot(state.selected));};
     $('cakeAddCandle').onclick=function(){add(bestSpot('candle'),'candle');};
-    $('cakeLight').onclick=function(){if(hasCandle()&&!state.lit&&!state.done)mutate(function(){state.lit=true;});};
+    $('cakeLight').onclick=function(){if(hasCandle()&&!state.lit&&!state.done){window.StreetSound.effect('light');mutate(function(){state.lit=true;});}};
+    /* WISH-ANIMATION v15 JS START */
     function celebrateWish(litCake){
       const prior=document.getElementById('wishCelebration');if(prior&&typeof prior.closeWish==='function')prior.closeWish();else if(prior)prior.remove();
       const wrap=document.createElement('div');wrap.id='wishCelebration';wrap.className='wish-celebration';wrap.setAttribute('role','dialog');wrap.setAttribute('aria-modal','true');wrap.setAttribute('aria-label','生日祝福');
-      wrap.innerHTML='<div class="wish-night"></div><canvas class="wish-cosmos" aria-hidden="true"></canvas><div class="wish-candle-stage" aria-hidden="true">'+litCake+'</div><div class="wish-celebration-copy"><div class="wish-signet" aria-hidden="true">✦</div><span>✦ &nbsp; MAKE A WISH &nbsp; ✦</span><strong>23岁，生日快乐！</strong><p>愿望已许下，带着它出发吧。</p></div><button type="button" class="wish-skip" aria-label="跳过动画">跳过动画</button>';
-      // Each actual candle gets a tiny disappearing curl of smoke.
-      const stage=wrap.querySelector('.wish-candle-stage');
-      stage.querySelectorAll('.cake-flame').forEach(flame=>{
-        const smokePath=document.createElementNS('http://www.w3.org/2000/svg','path');
-        smokePath.setAttribute('class','cake-candle-smoke');smokePath.setAttribute('d','M0 -47 Q-7 -54 0 -60 T3 -73');smokePath.setAttribute('fill','none');smokePath.setAttribute('stroke','#f7e9d4');smokePath.setAttribute('stroke-width','1.3');smokePath.setAttribute('stroke-linecap','round');flame.parentNode.appendChild(smokePath);
+      wrap.innerHTML='<div class="wish-night"></div><div class="wish-stage-light"></div><div class="wish-candle-stage" aria-hidden="true">'+litCake+'</div><canvas class="wish-cosmos" aria-hidden="true"></canvas><div class="wish-celebration-copy"><span>✦ &nbsp; MAKE A WISH &nbsp; ✦</span><strong>23岁，生日快乐！</strong><p>愿望已许下，带着它出发吧。</p><div class="wish-signature-rule" aria-hidden="true"></div></div><button type="button" class="wish-skip" aria-label="跳过动画">跳过动画</button>';
+      const stage=wrap.querySelector('.wish-candle-stage'),flames=Array.from(stage.querySelectorAll('.cake-flame'));
+      flames.forEach(flame=>{
+        const smokePath=document.createElementNS('http://www.w3.org/2000/svg','path');smokePath.setAttribute('class','cake-candle-smoke');smokePath.setAttribute('d','M0 -47Q-7 -54 1 -60T3 -73');smokePath.setAttribute('fill','none');smokePath.setAttribute('stroke','#f5e4cb');smokePath.setAttribute('stroke-width','1.2');smokePath.setAttribute('stroke-linecap','round');flame.parentNode.appendChild(smokePath);
       });
+      stage.querySelectorAll('ellipse[fill*="-candleGlow"]').forEach(node=>node.classList.add('cake-candle-reflection'));
       document.body.appendChild(wrap);
       const canvas=wrap.querySelector('.wish-cosmos'),ctx=canvas.getContext('2d'),reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-      const priorOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
-      let w=0,h=0,dpr=1,frame=0,closed=false,timer=0,start=performance.now();
-      const stars=Array.from({length:95},(_,i)=>({x:((i*73.137)%100)/100,y:((i*39.413)%100)/100,r:.5+(i%6)*.18,phase:i*2.399}));
-      const fireworks=[
-        {x:.23,y:.25,t:1.00,travel:.55,rad:.23,colors:['#f7d08a','#fff2c0','#dc936f'],form:0},
-        {x:.78,y:.21,t:1.32,travel:.6,rad:.22,colors:['#efb8c7','#ffd9d4','#d6b8e7'],form:1},
-        {x:.18,y:.68,t:1.83,travel:.6,rad:.19,colors:['#b4d2c1','#e6f6d7','#f7e3ad'],form:1},
-        {x:.83,y:.70,t:2.02,travel:.65,rad:.19,colors:['#f4c887','#f8e6b4','#c8c0ec'],form:0},
-        {x:.50,y:.12,t:2.55,travel:.55,rad:.17,colors:['#ffe4a7','#efb9c1','#f8f0d9'],form:1},
-        {x:.25,y:.2,t:3.15,travel:.65,rad:.24,colors:['#f0b29a','#fff1bf','#e9c5d8'],form:0},
-        {x:.76,y:.23,t:3.36,travel:.6,rad:.24,colors:['#b5d4cc','#fff0b7','#ebc5dc'],form:1},
-        {x:.50,y:.81,t:3.84,travel:.60,rad:.20,colors:['#e7c89a','#fce8ca','#f5c5c5'],form:0}
+      const original=$('cakeCanvas'),priorOverflow=document.body.style.overflow,priorVisibility=original?original.style.visibility:'';document.body.style.overflow='hidden';if(original)original.style.visibility='hidden';
+      let w=0,h=0,dpr=1,frame=0,closed=false,timer=0,start=performance.now(),origin={x:0,y:0},candlePoints=[];
+      const duration=5.9,TAU=Math.PI*2;const stopWishAudio=window.StreetSound.wish();
+      const palette=['#ffe0a4','#fff5d0','#efaeae','#f6c888','#a9e1d6','#bfc9f7','#e8b9d8'];
+      const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3);
+      const fade=x=>Math.max(0,Math.min(1,x));
+      function rand(i,seed){const n=Math.sin(i*127.1+seed*311.7)*43758.5453;return n-Math.floor(n);}
+      function resize(){if(!ctx)return;w=canvas.clientWidth||window.innerWidth;h=canvas.clientHeight||window.innerHeight;dpr=Math.min(window.devicePixelRatio||1,2);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);const box=stage.getBoundingClientRect(),r=wrap.getBoundingClientRect();origin={x:box.left-r.left+box.width*.5,y:box.top-r.top+box.height*.37};candlePoints=flames.map(f=>{const b=f.getBoundingClientRect();return{x:b.left-r.left+b.width*.5,y:b.top-r.top+b.height*.55};});if(candlePoints.length===0)candlePoints=[origin];if(reduce)draw(3.5);}
+      // Every comet springs from the actual cake, with differing flower patterns and
+      // lengths. The larger primary blossom is followed by asymmetric companion blooms.
+      const flowers=[
+        {x:.5,y:.19,t:1.36,flight:.48,r:.46,n:132,petals:7,col:[0,1,2,3],seed:7},
+        {x:.17,y:.34,t:1.57,flight:.55,r:.25,n:70,petals:5,col:[2,3,6],seed:10},
+        {x:.83,y:.32,t:1.66,flight:.57,r:.25,n:70,petals:6,col:[4,1,5],seed:15},
+        {x:.23,y:.13,t:2.35,flight:.45,r:.21,n:48,petals:8,col:[1,3],seed:23},
+        {x:.78,y:.15,t:2.48,flight:.48,r:.23,n:54,petals:5,col:[2,6,5],seed:26}
       ];
-      function resize(){if(!ctx)return;w=canvas.clientWidth||window.innerWidth;h=canvas.clientHeight||window.innerHeight;dpr=Math.min(window.devicePixelRatio||1,2);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);}
-      function spark(x,y,r,alpha,color,cross){if(alpha<=0)return;ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.strokeStyle=color;if(cross){ctx.lineWidth=.65;ctx.beginPath();ctx.moveTo(x-r*2.5,y);ctx.lineTo(x+r*2.5,y);ctx.moveTo(x,y-r*2.5);ctx.lineTo(x,y+r*2.5);ctx.stroke();}ctx.beginPath();ctx.arc(x,y,Math.max(.2,r),0,Math.PI*2);ctx.fill();}
+      function dot(x,y,r,color,alpha){if(alpha<=0)return;ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,Math.max(.2,r),0,TAU);ctx.fill();}
+      function line(x1,y1,x2,y2,color,alpha,width){if(alpha<=0)return;ctx.globalAlpha=alpha;ctx.strokeStyle=color;ctx.lineWidth=width;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();}
+      function flare(x,y,r,color,alpha){if(alpha<=0)return;ctx.globalAlpha=alpha;const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(.13,color);g.addColorStop(1,'rgba(255,203,145,0)');ctx.fillStyle=g;ctx.fillRect(x-r,y-r,r*2,r*2);}
+      function star(x,y,r,color,alpha){
+        if(alpha<=0)return;ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(x,y-r);ctx.quadraticCurveTo(x+r*.16,y-r*.15,x+r*.72,y);ctx.quadraticCurveTo(x+r*.16,y+r*.15,x,y+r);ctx.quadraticCurveTo(x-r*.16,y+r*.15,x-r*.72,y);ctx.quadraticCurveTo(x-r*.16,y-r*.15,x,y-r);ctx.fill();
+      }
       function draw(t){
-        if(!ctx||closed)return;ctx.clearRect(0,0,w,h);
-        const reveal=Math.min(1,Math.max(.16,(t-.25)/1.1));
-        stars.forEach((s,i)=>{const tw=.43+.20*Math.sin(t*1.8+s.phase);spark(s.x*w,s.y*h,s.r,tw*reveal,i%4===0?'#ebd6a4':'#c0c9e3',i%13===0);});
-        if(!reduce){
-          const base=Math.min(w,h),gravity=base*.025;
-          fireworks.forEach((f,j)=>{
-            const elapsed=t-f.t,ex=f.x*w,ey=f.y*h;
-            if(elapsed<0||elapsed>f.travel+2.3)return;
-            if(elapsed<f.travel){
-              const q=elapsed/f.travel,ease=1-Math.pow(1-q,2.7),originX=ex+(j%2?18:-18)*base/390,originY=h*.91;
-              const rx=originX+(ex-originX)*ease,ry=originY+(ey-originY)*ease;
-              for(let i=0;i<9;i++){const q2=Math.max(0,q-i*.022),a2=1-Math.pow(1-q2,2.7);spark(originX+(ex-originX)*a2,originY+(ey-originY)*a2,Math.max(.35,2.1-i*.2),.64*(1-i/9),'#f9d5a0',false);}
-              spark(rx,ry,2.0,.95,'#fff3c0',true);return;
-            }
-            const age=elapsed-f.travel,duration=2.05,u=Math.min(1,age/duration),radius=f.rad*base,expand=(a)=>1-Math.exp(-a*2.75);
-            const glow=Math.max(0,1-age/.28);if(glow>0){const halo=ctx.createRadialGradient(ex,ey,0,ex,ey,12+age*50);halo.addColorStop(0,'rgba(255,228,176,'+(.4*glow)+')');halo.addColorStop(1,'rgba(255,228,176,0)');ctx.globalAlpha=1;ctx.fillStyle=halo;ctx.fillRect(ex-32,ey-32,64,64);}
-            const N=f.form?45:37;
-            for(let i=0;i<N;i++){
-              const angle=i*Math.PI*2/N+j*.618,layer=i%3===0?.63:1,petal=f.form?(1+.14*Math.cos(angle*5)):1,dist=radius*layer*petal*(.88+((i*7+j)%11)*.025),a=Math.pow(1-u,1.05)*(.82+.18*Math.sin(i*3.7+age*8)),color=f.colors[(i+j)%f.colors.length];
-              const xx=ex+Math.cos(angle)*dist*expand(age),yy=ey+Math.sin(angle)*dist*expand(age)+gravity*age*age;
-              const prev=Math.max(0,age-.10),tx=ex+Math.cos(angle)*dist*expand(prev),ty=ey+Math.sin(angle)*dist*expand(prev)+gravity*prev*prev;
-              ctx.globalAlpha=a*.7;ctx.strokeStyle=color;ctx.lineCap='round';ctx.lineWidth=i%4===0?1.1:.6;ctx.beginPath();ctx.moveTo(tx,ty);ctx.lineTo(xx,yy);ctx.stroke();
-              spark(xx,yy,i%4===0?1.5:1.0,a,color,i%11===0&&age>.35);
-              if(i%7===0){const glimmerAge=Math.max(0,age-.3),gx=ex+Math.cos(angle+.15)*dist*.73*expand(glimmerAge),gy=ey+Math.sin(angle+.15)*dist*.73*expand(glimmerAge)+gravity*age*age;spark(gx,gy,.7,a*.48,'#fff6d7',false);}
-            }
+        if(!ctx||closed)return;ctx.clearRect(0,0,w,h);let base=Math.min(w,h),gravity=base*.052;
+        // Candlelight is intimate before the breath: simply a warm glow per real flame.
+        if(t<1.15&&!reduce){let a=fade((1.14-t)/.35);candlePoints.forEach((p,i)=>{flare(p.x,p.y,Math.min(50,base*.075),'rgba(255,195,101,.28)',a*(.86+.12*Math.sin(t*13+i)));});}
+        if(t>=.68&&t<1.12&&!reduce){let a= Math.sin((t-.68)/.44*Math.PI);for(let i=0;i<4;i++){let q=(t-.68)*1.8+i*.1;const source=candlePoints[i%candlePoints.length];line(source.x+6+q*20,source.y-2-i*4,source.x+12+q*48,source.y-5-i*4,'#f8dfbb',a*.23,1);}}
+        if(t>1.32&&t<3.15&&!reduce){
+          // Five independent ascending trails, all emanating from the cake's surface.
+          flowers.forEach((f,j)=>{
+            const age=t-f.t;if(age<0||age>f.flight)return;const ex=w*f.x,ey=h*f.y,q=age/f.flight;
+            for(let k=12;k>=0;k--){let u=Math.max(0,q-k*.024),a=ease(u),px=origin.x+(ex-origin.x)*a+Math.sin(u*Math.PI)*(j%2?-13:13),py=origin.y+(ey-origin.y)*a;dot(px,py,Math.max(.6,2.4-k*.13),palette[(j+k)%palette.length],.8*(1-k/13));}
+            const a=ease(q);star(origin.x+(ex-origin.x)*a,origin.y+(ey-origin.y)*a,5.6,'#fff2bf',.95);
           });
-          // Floating motes across the scene, more like glittering wishes than confetti.
-          if(t>1.8)for(let i=0;i<30;i++){
-            const dt=t-1.8,xx=((i*41.61)%100)/100*w+Math.sin(dt*1.1+i)*8,yy=((((i*27.47)%100)/100*h)-dt*(6+i%4)*1.2+h)%h;
-            const a=Math.max(0,Math.min(.65,dt*.28))*(.35+.6*Math.pow(Math.sin(i*1.7+dt*2),2));spark(xx,yy,.65+(i%4)*.23,a,'#f5d8a5',i%9===0);
-          }
-        }else{
-          [[.2,.22],[.78,.24],[.18,.72],[.82,.7]].forEach((p,j)=>{for(let i=0;i<18;i++){const a=i*Math.PI/9,r=Math.min(w,h)*.13;const x=p[0]*w+Math.cos(a)*r,y=p[1]*h+Math.sin(a)*r;spark(x,y,1.1,.8,'#f5d8a5',i%3===0);}});
         }
+        flowers.forEach(f=>{
+          const age=reduce?1.15:t-f.t-f.flight;if(age<0||age>2.55)return;
+          const ex=w*f.x,ey=h*f.y,R=base*f.r,expand=a=>1-Math.exp(-2.9*a),decay=Math.pow(fade(1-age/2.65),.92);
+          if(age<.38&&!reduce)flare(ex,ey,R*.40,'rgba(255,232,170,.9)',fade(1-age/.38));
+          for(let i=0;i<f.n;i++){
+            const angle=i*TAU/f.n+f.seed*.31,outer=(i%4===0?1.04:i%4===1?.64:i%4===2?.83:.96);
+            const shape= .79+.22*Math.cos(f.petals*angle+f.seed*.2),speed=R*outer*shape*(.87+rand(i,f.seed)*.26),color=palette[f.col[i%f.col.length]];
+            const r=speed*expand(age),x=ex+Math.cos(angle)*r,y=ey+Math.sin(angle)*r+gravity*age*age*.55;
+            const prev=Math.max(0,age-.31-.18*rand(i+4,f.seed)),trail=speed*expand(prev),tx=ex+Math.cos(angle)*trail,ty=ey+Math.sin(angle)*trail+gravity*prev*prev*.55;
+            const twinkle=.78+.22*Math.sin(i*2.399+age*11),a=decay*twinkle*(reduce?.72:1);
+            line(tx,ty,x,y,color,a*.89,i%6===0?2.2:1.32);
+            dot(x,y,i%6===0?2.1:1.26,color,a);if(i%12===0)star(x,y,3.6+rand(i,7)*2.3,'#fff2bf',a*.80);
+            if(i%5===0&&age>.30){const dr=r*.69;dot(ex+Math.cos(angle+.045)*dr,ey+Math.sin(angle+.045)*dr+gravity*age*age*.32,.72,'#fff1c7',a*.42);}
+          }
+        });
+        // The finale is a broad but brief upward fountain, a handful of satin confetti
+        // and star-shaped gold flakes. No repeating background field of tiny dots.
+        const ft=reduce?1.1:t-1.68;if(ft>0&&ft<3.8){
+          const alpha=fade(ft/.28)*fade((3.8-ft)/1.30);
+          for(let i=0;i<62;i++){
+            const delay=rand(i,11)*.74,age=ft-delay;if(age<0)continue;const q=age/3.2,angle=-Math.PI*.92+rand(i,8)*Math.PI*.84,speed=base*(.36+rand(i,9)*.54);
+            const x=origin.x+Math.cos(angle)*speed*age*.54,y=origin.y+Math.sin(angle)*speed*age*.46+base*.105*age*age;
+            if(x<-20||x>w+20||y<-20||y>h+20)continue;
+            const color=palette[i%palette.length],a=alpha*fade(1-q*.54)*(.65+.35*Math.sin(i+age*2)**2);
+            if(i%5===0){star(x,y,3.1+rand(i,6)*4.0,color,a*.85);}else if(i%4===0){ctx.save();ctx.translate(x,y);ctx.rotate((i*.76+age*(i%2?1.7:-2.1)));ctx.globalAlpha=a*.75;ctx.fillStyle=color;ctx.fillRect(-1.9,-4.1,3.8,8.2);ctx.restore();}else {line(x-2.2,y-4.9,x,y,color,a*.46,.7);dot(x,y,.8+rand(i,14),color,a);}
+          }
+        }
+        // Delicate curves wrap the cake at the moment of celebration.
+        if(t>1.82&&t<3.5&&!reduce){const q=(t-1.82)/1.68,a=Math.sin(Math.PI*q)*.82,R=base*(.14+.41*q);for(let j=0;j<2;j++){for(let i=0;i<20;i++){const p=i/20,theta=-Math.PI*.82+p*Math.PI*.64+j*Math.PI;const x=origin.x+Math.cos(theta+q*.5)*R,y=origin.y+Math.sin(theta+q*.5)*R*.46;star(x,y,(i%5===0?3.7:1.7),palette[(i+j)%palette.length],a*(.48+.52*Math.sin(p*Math.PI)));}}}
         ctx.globalAlpha=1;
       }
-      function tick(now){const t=(now-start)/1000;draw(t);if(!closed&&t<6.65)frame=requestAnimationFrame(tick);}
-      function close(){
-        if(closed)return;closed=true;cancelAnimationFrame(frame);clearTimeout(timer);window.removeEventListener('resize',resize);document.removeEventListener('keydown',onKey);document.body.style.overflow=priorOverflow;wrap.remove();
-        if($('cakeDone')&&$('cakeDone').focus){try{$('cakeDone').focus({preventScroll:true});}catch(e){}}
-      }
+      function tick(now){const t=(now-start)/1000;draw(t);if(!closed&&t<duration)frame=requestAnimationFrame(tick);}
+      function close(){if(closed)return;closed=true;stopWishAudio();cancelAnimationFrame(frame);clearTimeout(timer);window.removeEventListener('resize',resize);document.removeEventListener('keydown',onKey);document.body.style.overflow=priorOverflow;if(original)original.style.visibility=priorVisibility;wrap.remove();if($('cakeDone')&&$('cakeDone').focus){try{$('cakeDone').focus({preventScroll:true});}catch(e){}}}
       function onKey(e){if(e.key==='Escape')close();}
       wrap.closeWish=close;wrap.querySelector('.wish-skip').onclick=close;document.addEventListener('keydown',onKey);window.addEventListener('resize',resize);
-      resize();if(reduce){draw(4);timer=setTimeout(close,4500);}else{frame=requestAnimationFrame(tick);timer=setTimeout(close,6650);}
+      resize();if(reduce){timer=setTimeout(close,3900);}else{frame=requestAnimationFrame(tick);timer=setTimeout(close,duration*1000);}
     }
     $('cakeBlow').onclick=function(){if(state.lit){const snapshot=art(false);smoke=true;mutate(function(){state.lit=false;state.done=true;});celebrateWish(snapshot);setTimeout(function(){smoke=false;render();},1400);}};
+    /* WISH-ANIMATION v15 JS END */
     var canvas=$('cakeCanvas');canvas.addEventListener('pointerdown',begin);canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);
     render();
   }
-  window.CakeShop={init:init,render:render,getSVG:function(){return art(false);},getLabel:getLabel,isDone:function(){return state.done;},reset:function(){state=defaults();history=[];smoke=false;render();save();}};
+  function collectionBorder(){
+    const top=['berry','star','leaf','cream','camera37','march37','danHeng','lingCookie','heart','apple','flower','cherry','macaron'];
+    const bottom=['blueberry','heart','lemon','flower','peach','cream','star','raspberry','leaf','macaron','cherry','pearl','berry'];
+    const left=['leaf','berry','cream','peach','star','blueberry','lemon','flower','heart','macaron','raspberry','cherry','pearl','apple'];
+    const right=['heart','cherry','leaf','macaron','blueberry','star','apple','cream','raspberry','peach','flower','lemon','berry','pearl'];
+    let art='<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1180" viewBox="0 0 900 1180"><defs><linearGradient id="paperEdge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6e4df"/><stop offset=".5" stop-color="#f6eddb"/><stop offset="1" stop-color="#e9efdf"/></linearGradient></defs>';
+    art+='<rect x="13" y="13" width="874" height="1154" rx="24" fill="none" stroke="#bb9d83" stroke-width="1.25"/><rect x="22" y="22" width="856" height="1136" rx="20" fill="none" stroke="#e1c1ac" stroke-width=".8"/>';
+    art+='<rect x="66" y="72" width="768" height="1036" rx="14" fill="none" stroke="#dbc8aa" stroke-width="1.05"/><rect x="72" y="78" width="756" height="1024" rx="12" fill="none" stroke="#ebdaca" stroke-width=".7"/>';
+    function sprig(x,y,angle){return '<g transform="translate('+x+' '+y+') rotate('+angle+')" stroke="#b7a48a" fill="none" stroke-linecap="round" opacity=".72"><path d="M-10 0Q0 -5 10 0M-5 0q-2 -5 -5 -5M5 0q2 5 5 5" stroke-width="1"/><circle r="1.4" fill="#dcb9a2" stroke="none"/></g>'}
+    function icon(id,x,y){
+      const z=id==='candle'?.65:(id==='march37'||id==='danHeng'?1.16:id==='lingCookie'?1.05:id==='camera37'?.78:1.02);
+      const shift=id==='candle'?17:id==='leaf'?10:id==='star'?10:id==='cream'?12:12;
+      return '<g transform="translate('+x+' '+(y+shift)+') scale('+z+')" opacity=".9">'+piece(id,false,false)+'</g>';
+    }
+    top.forEach((id,i)=>{let x=88+i*60.33;art+=icon(id,x,43);if(i<top.length-1)art+=sprig(x+30.165,45,0)});
+    bottom.forEach((id,i)=>{let x=88+i*60.33;art+=icon(id,x,1138);if(i<bottom.length-1)art+=sprig(x+30.165,1140,0)});
+    left.forEach((id,i)=>{let y=110+i*73.85;art+=icon(id,44,y);if(i<left.length-1)art+=sprig(44,y+38,90)});
+    right.forEach((id,i)=>{let y=110+i*73.85;art+=icon(id,856,y);if(i<right.length-1)art+=sprig(856,y+38,90)});
+    [[40,44],[860,44],[40,1136],[860,1136]].forEach(([x,y])=>{art+='<g transform="translate('+x+' '+y+')" fill="#cba88e" stroke="#edd7ba" stroke-width=".7"><path d="M0 -9Q2 -2 9 0Q2 2 0 9Q-2 2 -9 0Q-2 -2 0 -9Z"/><circle r="2.2" fill="#fff7e5"/></g>'});
+    return art+'</svg>';
+  }
+  window.CakeShop={init:init,render:render,getSVG:function(){return art(false);},getBorderSVG:collectionBorder,getLabel:getLabel,isDone:function(){return state.done;},reset:function(){state=defaults();history=[];smoke=false;render();save();}};
 })();
 
 "use strict";
@@ -613,26 +785,29 @@ function show(which){if(which==="cover"){state.started=false;which="intro"}if(wh
 function renderShop(){if(window.matchMedia("(max-width:680px)").matches&&state.open.filter(Boolean).length>1){let first=state.open.findIndex(Boolean);state.open=state.open.map((v,i)=>i===first)}let n=state.things.length;$("coins").innerHTML=[0,1,2].map(i=>'<span class="coin '+(i<n?'spent':'')+'">'+(i<n?'·':'✦')+'</span>').join("");$("cabinet").innerHTML=cabinets.map((d,i)=>'<div class="drawer drawer-'+d.tone+' '+(state.open[i]?'open':'')+'"><button class="drawer-handle" data-drawer="'+i+'" aria-expanded="'+state.open[i]+'"><span class="drawer-label"><span class="drawer-mark" aria-hidden="true">'+d.mark+'</span><span class="dtitle">'+d.name+'<small>'+d.sub+'</small></span></span><span class="drawer-knob">'+(state.open[i]?'−':'+')+'</span></button>'+(state.open[i]?'<div class="drawer-inner">'+d.ids.map(id=>{let g=goods.find(q=>q.id===id);return '<button class="goods '+(state.things.includes(id)?'selected':'')+'" data-good="'+id+'" aria-pressed="'+state.things.includes(id)+'">'+icon(g)+'<strong>'+g.name+'</strong><small>'+g.desc+'</small></button>'}).join("")+(d.egg?'<button class="secret-item" id="drawerSecret">'+(state.secretDrawer?'✦ 小纸条已收藏':'柜子最里面有张折起来的纸条…')+'</button>':'')+'</div>':'')+'</div>').join("");$("basketItems").innerHTML=n?state.things.map(id=>{let g=goods.find(x=>x.id===id);return '<button class="basket-tag" data-good="'+id+'" aria-label="放回'+g.name+'">'+icon(g)+g.name+' ×</button>'}).join(""):'<span class="basket-empty">纸袋还是空空的。</span>';$("shopNotice").textContent=n===3?"金币花完了，想换东西就点击纸袋里的宝贝。":"还剩 "+(3-n)+" 枚金币；拉开不同的柜子试试。";$("shopNext").disabled=n===0}
 function getItemSVG(g){return icon(g)}
 const wishes={
-sleep:{letter:"每晚都能睡个好觉，醒来时不必着急",card:"每晚好眠，醒来也不必着急"},
-calm:{letter:"忙完该忙的事，还能安心给自己留一会儿什么都不做的时间",card:"忙碌之外，也有安心发呆的时间"},
-luck:{letter:"常常碰到一些不在计划里的好事，像出门刚好遇见晴天",card:"不经意间，常常遇见小幸运"},
-courage:{letter:"有勇气试试真正想做的事，哪怕偶尔失败，也别忘了替自己鼓掌",card:"有勇气去做真正想做的事"},
-sweet:{letter:"吃到很多喜欢的东西，平时也有很多能让你笑出声的小事",card:"日子有甜，笑声比烦恼多一点"},
-free:{letter:"可以去想去的地方，也能按自己喜欢的方式慢慢生活",card:"去想去的地方，过自己喜欢的生活"}
+sleep:{letter:"每晚都能睡个好觉",card:"🌙 每晚都能睡个好觉"},
+calm:{letter:"有很多安心留给自己的独处时光",card:"🍃 有很多安心留给自己的独处时光"},
+luck:{letter:"迎来好运",card:"🍀 好运降临"},
+courage:{letter:"有勇气试试真正想做的事",card:"💪 有勇气试试真正想做的事"},
+sweet:{letter:"吃到很多喜欢的东西，日子也甜甜蜜蜜",card:"🍰 吃到很多喜欢的东西，日子也甜甜蜜蜜"},
+free:{letter:"去任何想去的地方，不被束缚",card:"🕊️ 去任何想去的地方，不被束缚"}
 };
 function getWishes(ids){return ids.map(id=>wishes[id]).filter(Boolean)}
-function makeWishLetter(ids){let a=getWishes(ids);return a.length?"从小街带回家的祝愿，我替你装进了这里。新的一岁，愿你"+a.map(w=>w.letter).join("；")+"。":"希望新的一岁，每一天都多一点属于自己的开心。"}
-function makeWishCard(ids){let a=getWishes(ids);return a.length?a.map(w=>w.card):["愿你每天都有一点属于自己的开心"];}
+function makeWishLetter(ids){let a=getWishes(ids);return "希望新的一岁，你可以尽情享受喜欢的事，"+a.map(w=>"你会"+w.letter+"，").join("")+"你会拥有很多的连胜、很好的位置，获得多多的饭撒、美味的饭和很多很多发自内心的笑。";}
+function makeWishCard(ids){let a=getWishes(ids);return a.length?a.map(w=>w.card):["愿你每天都能收获属于自己的幸福"];}
 function renderFinal(){$("personalWish").textContent=makeWishLetter(state.things);$("giftScene").hidden=state.opened;$("finalCard").hidden=!state.opened;$("finalActions").hidden=!state.opened;$("previewBox").hidden=true;$("saveMessage").textContent="";$("finalHeading").textContent=state.opened?"生日收藏已送达":"礼物已经装好啦";$("finalSub").textContent=state.opened?"这条小街里，每一份喜爱都是你亲手留下的。":"打开你亲手收集的小小生日礼盒。";$("itemWishHeading").textContent="来自杂货铺的"+["零","一","两","三"][state.things.length]+"份祝愿";$("finalItems").innerHTML=state.things.map(id=>goods.find(g=>g.id===id)).map(g=>'<div>'+getItemSVG(g)+'<span>'+g.name+'</span></div>').join("");$("finalFlowers").innerHTML=window.GardenShop.getSVG();$("finalGardenHeading").textContent=window.GardenShop.getWishHeading();$("finalCraft").innerHTML='<div class="collection-image cake-art">'+window.CakeShop.getSVG()+'</div><small class="collection-subtitle">'+esc(window.CakeShop.getLabel())+'</small><h3>属于你的蛋糕</h3>'}
 function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function burst(){let colors=["#c7838d","#91a98e","#ddbd72","#aa9dc8","#e1ac85"];for(let i=0;i<54;i++){let s=document.createElement("i");s.className="confetti";s.style.left=(Math.random()*100)+"vw";s.style.background=colors[i%5];s.style.setProperty("--drift",(Math.random()*150-75)+"px");s.style.animationDelay=(Math.random()*.4)+"s";document.body.appendChild(s);setTimeout(()=>s.remove(),2600)}}
 document.addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;if(b.dataset.go){show(b.dataset.go);return}if(b.dataset.back){show(b.dataset.back);return}if(b.dataset.cakeTab){document.querySelectorAll("[data-cake-tab]").forEach(t=>t.setAttribute("aria-selected",String(t===b)));document.querySelectorAll("[data-cake-panel]").forEach(t=>t.classList.toggle("mobile-active",t.dataset.cakePanel===b.dataset.cakeTab));return}if(b.dataset.drawer!==undefined){let i=Number(b.dataset.drawer),willOpen=!state.open[i];if(window.matchMedia("(max-width:680px)").matches)state.open=[false,false,false];state.open[i]=willOpen;renderShop();save();return}if(b.dataset.good){let id=b.dataset.good,ix=state.things.indexOf(id);if(ix>=0)state.things.splice(ix,1);else if(state.things.length<3)state.things.push(id);else{$("shopNotice").textContent="金币不够了，先把一件宝贝放回去吧。";return}renderShop();sync();save();return}if(b.id==="drawerSecret"){state.secretDrawer=true;renderShop();$("shopNotice").textContent="小纸条：你不用总是很厉害，开心的时候做自己就好。";sync();save()}});
-$("enter").onclick=()=>show("map");$("sunSecret").onclick=()=>{state.secretSun=true;sync();save()};$("shopNext").onclick=()=>{if(shopDone())show("map")};$("mapGift").onclick=()=>{if(done().every(Boolean)){state.opened=false;show("final")}};$("gardenDone").onclick=()=>{if(window.GardenShop.isDone())show("map")};$("cakeDone").onclick=()=>{if(window.CakeShop.isDone())show("map")};
-$("openGift").onclick=()=>{state.opened=true;renderFinal();burst();save();window.scrollTo({top:0,behavior:"smooth"})};$("returnStreet").onclick=()=>show("map");$("coverHome").onclick=()=>show("cover");function restart(){state={things:[],open:[false,false,false],started:false,secretSun:false,secretDrawer:false,opened:false,screen:"intro"};window.GardenShop.reset();window.CakeShop.reset();save();show("intro")}$("again").onclick=restart;$("restartEntry").onclick=()=>{if(window.confirm("清空这一次的小街收藏，重新开始吗？"))restart()};
+$("enter").onclick=()=>{window.StreetSound.enter();show("map")};$("sunSecret").onclick=()=>{state.secretSun=true;sync();save()};$("shopNext").onclick=()=>{if(shopDone())show("map")};$("mapGift").onclick=()=>{if(done().every(Boolean)){state.opened=false;show("final")}};$("gardenDone").onclick=()=>{if(window.GardenShop.isDone())show("map")};$("cakeDone").onclick=()=>{if(window.CakeShop.isDone())show("map")};
+$("openGift").onclick=()=>{window.StreetSound.effect("gift");state.opened=true;renderFinal();burst();save();window.scrollTo({top:0,behavior:"smooth"})};$("returnStreet").onclick=()=>show("map");$("coverHome").onclick=()=>show("cover");function restart(){state={things:[],open:[false,false,false],started:false,secretSun:false,secretDrawer:false,opened:false,screen:"intro"};window.GardenShop.reset();window.CakeShop.reset();save();show("intro")}$("again").onclick=restart;$("restartEntry").onclick=()=>{if(window.confirm("清空这一次的小街收藏，重新开始吗？"))restart()};
 async function drawArt(ctx,markup,x,y,w,h){let svg=String(markup);if(!svg.includes('xmlns="http://www.w3.org/2000/svg"'))svg=svg.replace("<svg","<svg xmlns=\"http://www.w3.org/2000/svg\"");let u=URL.createObjectURL(new Blob([svg],{type:"image/svg+xml"}));try{const img=new Image();await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;img.src=u});let scale=Math.min(w/img.width,h/img.height);let iw=img.width*scale,ih=img.height*scale;ctx.drawImage(img,x+(w-iw)/2,y+(h-ih)/2,iw,ih)}finally{URL.revokeObjectURL(u)}}
-$("saveCard").onclick=async()=>{let b=$("saveCard");b.disabled=true;$("saveMessage").textContent="正在装帧你的收藏…";try{let c=document.createElement("canvas");c.width=900;c.height=1180;let ctx=c.getContext("2d");ctx.fillStyle="#f8f0de";ctx.fillRect(0,0,900,1180);ctx.strokeStyle="#bba179";ctx.lineWidth=3;ctx.strokeRect(28,28,844,1124);ctx.setLineDash([6,8]);ctx.strokeStyle="#d4bd93";ctx.strokeRect(40,40,820,1100);ctx.setLineDash([]);ctx.textAlign="center";ctx.fillStyle="#a7646c";ctx.font="24px Georgia, serif";ctx.fillText("TUOTUO · BIRTHDAY COLLECTION",450,109);ctx.fillStyle="#304c43";ctx.font="bold 63px serif";ctx.fillText("坨坨，生日快乐！",450,194);ctx.font="24px Georgia, serif";ctx.fillText("12 / 28",450,241);ctx.strokeStyle="#d4bd93";ctx.beginPath();ctx.moveTo(95,270);ctx.lineTo(805,270);ctx.stroke();
+$("saveCard").onclick=async()=>{let b=$("saveCard");b.disabled=true;$("saveMessage").textContent="正在装帧你的收藏…";try{let c=document.createElement("canvas");c.width=900;c.height=1180;let ctx=c.getContext("2d");ctx.fillStyle="#fffaf1";ctx.fillRect(0,0,900,1180);
+let tint=ctx.createLinearGradient(0,0,900,1180);tint.addColorStop(0,"#f9e7df");tint.addColorStop(.45,"#fffaf1");tint.addColorStop(1,"#edf2e3");ctx.fillStyle=tint;ctx.fillRect(0,0,900,1180);
+ctx.fillStyle="#fffaf3";ctx.beginPath();ctx.roundRect(58,64,784,1052,22);ctx.fill();
+await drawArt(ctx,window.CakeShop.getBorderSVG(),0,0,900,1180);ctx.textAlign="center";ctx.fillStyle="#a7646c";ctx.font="24px Georgia, serif";ctx.fillText("TUOTUO · BIRTHDAY COLLECTION",450,109);ctx.fillStyle="#304c43";ctx.font="bold 63px serif";ctx.fillText("坨坨，生日快乐！",450,194);ctx.font="24px Georgia, serif";ctx.fillText("12 / 28",450,241);ctx.strokeStyle="#d4bd93";ctx.beginPath();ctx.moveTo(95,270);ctx.lineTo(805,270);ctx.stroke();
 for(let i=0;i<state.things.length;i++){let g=goods.find(g=>g.id===state.things[i]);let cx=450+(i-(state.things.length-1)/2)*235;await drawArt(ctx,icon(g),cx-65,305,130,128);ctx.font="31px sans-serif";ctx.fillStyle="#304c43";ctx.fillText(g.name,cx,468)}
-await drawArt(ctx,window.GardenShop.getSVG(),86,500,355,225);await drawArt(ctx,window.CakeShop.getSVG(),475,500,330,225);ctx.font="25px sans-serif";const gardenTitle=window.GardenShop.getWishHeading();if(gardenTitle.length>13){const split=gardenTitle.lastIndexOf("、",12)+1||12;ctx.fillText(gardenTitle.slice(0,split),264,744,350);ctx.fillText(gardenTitle.slice(split),264,775,350)}else{ctx.fillText(gardenTitle,264,755,350)}ctx.fillText("属于你的蛋糕",640,755);ctx.fillStyle="#a7646c";ctx.font="bold 33px serif";ctx.fillText("愿你拥有喜欢的每一天",450,833);ctx.fillStyle="#304c43";ctx.font="28px sans-serif";makeWishCard(state.things).forEach((s,i,a)=>ctx.fillText(s,450,943+(i-(a.length-1)/2)*48));ctx.font="22px Georgia, serif";ctx.fillStyle="#a17b57";ctx.fillText("MADE JUST FOR YOU",450,1097);let png=c.toDataURL("image/png");$("previewImage").src=png;$("downloadImage").href=png;$("previewBox").hidden=false;$("saveMessage").textContent="你的专属收藏图已准备好，手机长按图片保存，电脑可点击下载。";$("previewBox").scrollIntoView({behavior:"smooth",block:"center"})}catch(e){console.error(e);$("saveMessage").textContent="此浏览器不能生成图片，可以截图留念。"}finally{b.disabled=false}};
+await drawArt(ctx,window.GardenShop.getSVG(),86,500,355,225);await drawArt(ctx,window.CakeShop.getSVG(),475,500,330,225);ctx.font="25px sans-serif";const gardenTitle=window.GardenShop.getWishHeading();if(gardenTitle.length>13){const split=gardenTitle.lastIndexOf("、",12)+1||12;ctx.fillText(gardenTitle.slice(0,split),264,744,350);ctx.fillText(gardenTitle.slice(split),264,775,350)}else{ctx.fillText(gardenTitle,264,755,350)}ctx.fillText("属于你的蛋糕",640,755);ctx.fillStyle="#a7646c";ctx.font="bold 33px serif";ctx.fillText("愿你拥有喜欢的每一天",450,833);ctx.fillStyle="#304c43";ctx.font="28px system-ui, Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif";makeWishCard(state.things).forEach((s,i,a)=>ctx.fillText(s,450,943+(i-(a.length-1)/2)*48));ctx.font="22px Georgia, serif";ctx.fillStyle="#a17b57";ctx.fillText("MADE JUST FOR YOU",450,1097);let png=c.toDataURL("image/png");$("previewImage").src=png;$("downloadImage").href=png;$("previewBox").hidden=false;$("saveMessage").textContent="你的专属收藏图已准备好，手机长按图片保存，电脑可点击下载。";$("previewBox").scrollIntoView({behavior:"smooth",block:"center"})}catch(e){console.error(e);$("saveMessage").textContent="此浏览器不能生成图片，可以截图留念。"}finally{b.disabled=false}};
 window.GardenShop.init(sync);window.CakeShop.init(sync);
 show("intro");
 })();
