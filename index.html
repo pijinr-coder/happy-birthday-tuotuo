@@ -199,6 +199,9 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
 #finalFlowers{display:block;position:relative;width:100%;height:auto;aspect-ratio:auto;min-width:0;overflow:hidden;}
 #finalFlowers img{display:block;width:100%;height:auto;max-width:100%;max-height:none;aspect-ratio:600/340;object-fit:contain;object-position:center;margin:0;}
 .treasures{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+
+#craft .cake-swipe-cue{display:none}
+@media(max-width:680px){#craft .cake-swipe-cue{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 4px;padding:1px 8px;color:#805e53;font-size:11px;line-height:1.15;border-radius:5px;background:#eee2d6}#craft .cake-swipe-cue span{font-size:17px;line-height:1;font-weight:700;color:#96645e}#craft .cake-swipe-cue strong{font-weight:650}#craft .cake-scroll-hint{display:none}}
 </style></head>
 <body>
 <div class="shell" id="app"><header class="topbar"><button type="button" class="brand home-brand" id="coverHome" aria-label="回到生日扉页"><i>✦</i><span>TUOTUO'S LITTLE STREET</span></button><div class="progress" aria-label="旅程进度"><span class="dot" id="d1"></span><span class="dot" id="d2"></span><span class="dot" id="d3"></span></div><div class="street-meta"><time>12 / 28</time><button type="button" class="street-sound" id="streetSound" aria-label="关闭音乐和音效" aria-pressed="true" title="关闭声音">♫</button></div></header>
@@ -277,7 +280,7 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
     <div class="cake-controls"><div class="mobile-cake-tabs" role="tablist" aria-label="蛋糕装饰选项"><button type="button" role="tab" data-cake-tab="flavor" aria-selected="false">口味</button><button type="button" role="tab" data-cake-tab="icing" aria-selected="false">奶油色</button><button type="button" role="tab" data-cake-tab="side" aria-selected="false">侧面</button><button type="button" role="tab" data-cake-tab="toppings" aria-selected="true">装饰</button></div>
       <fieldset data-cake-panel="flavor"><legend><span>01</span> 今天的夹心</legend><div id="cakeFlavors" class="cake-options"></div></fieldset>
       <fieldset data-cake-panel="icing"><legend><span>02</span> 奶油的颜色</legend><div id="cakeIcings" class="cake-options cake-icing"></div></fieldset>
-      <fieldset data-cake-panel="side"><legend><span>03</span> 侧面裱花</legend><div id="cakeSides" class="cake-options cake-sides"></div></fieldset><fieldset class="mobile-active" data-cake-panel="toppings"><legend><span>04</span> 自由装点 · 19 种</legend><div id="cakeToppings" class="cake-options cake-toppings"></div><small>轻点可添加，即使点到已有装饰也能继续摆放。最多 48 件。<span class="cake-scroll-hint">左右滑动查看更多。</span></small></fieldset>
+      <fieldset data-cake-panel="side"><legend><span>03</span> 侧面裱花</legend><div id="cakeSides" class="cake-options cake-sides"></div></fieldset><fieldset class="mobile-active" data-cake-panel="toppings"><legend><span>04</span> 自由装点 · 19 种</legend><div class="cake-swipe-cue" aria-hidden="true"><span>‹</span><strong>左右滑动查看更多装饰</strong><span>›</span></div><div id="cakeToppings" class="cake-options cake-toppings"></div><small>轻点可添加，即使点到已有装饰也能继续摆放。最多 48 件。<span class="cake-scroll-hint">左右滑动查看更多。</span></small></fieldset>
       
     </div>
   </div>
