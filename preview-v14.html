@@ -728,7 +728,28 @@ if(type==='march37')return '<g transform="scale(.85)"><ellipse cy="3" rx="13" ry
     var canvas=$('cakeCanvas');canvas.addEventListener('pointerdown',begin);canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);
     render();
   }
-  window.CakeShop={init:init,render:render,getSVG:function(){return art(false);},getLabel:getLabel,isDone:function(){return state.done;},reset:function(){state=defaults();history=[];smoke=false;render();save();}};
+  function collectionBorder(){
+    const top=['berry','star','leaf','cream','camera37','march37','danHeng','lingCookie','heart','apple','flower','cherry','macaron'];
+    const bottom=['blueberry','heart','lemon','flower','peach','cream','star','raspberry','leaf','macaron','cherry','pearl','berry'];
+    const left=['leaf','berry','cream','peach','star','blueberry','lemon','flower','heart','macaron','raspberry','cherry','pearl','apple'];
+    const right=['heart','cherry','leaf','macaron','blueberry','star','apple','cream','raspberry','peach','flower','lemon','berry','pearl'];
+    let art='<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1180" viewBox="0 0 900 1180"><defs><linearGradient id="paperEdge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6e4df"/><stop offset=".5" stop-color="#f6eddb"/><stop offset="1" stop-color="#e9efdf"/></linearGradient></defs>';
+    art+='<rect x="13" y="13" width="874" height="1154" rx="24" fill="none" stroke="#bb9d83" stroke-width="1.25"/><rect x="22" y="22" width="856" height="1136" rx="20" fill="none" stroke="#e1c1ac" stroke-width=".8"/>';
+    art+='<rect x="66" y="72" width="768" height="1036" rx="14" fill="none" stroke="#dbc8aa" stroke-width="1.05"/><rect x="72" y="78" width="756" height="1024" rx="12" fill="none" stroke="#ebdaca" stroke-width=".7"/>';
+    function sprig(x,y,angle){return '<g transform="translate('+x+' '+y+') rotate('+angle+')" stroke="#b7a48a" fill="none" stroke-linecap="round" opacity=".72"><path d="M-10 0Q0 -5 10 0M-5 0q-2 -5 -5 -5M5 0q2 5 5 5" stroke-width="1"/><circle r="1.4" fill="#dcb9a2" stroke="none"/></g>'}
+    function icon(id,x,y){
+      const z=id==='candle'?.65:(id==='march37'||id==='danHeng'?1.16:id==='lingCookie'?1.05:id==='camera37'?.78:1.02);
+      const shift=id==='candle'?17:id==='leaf'?10:id==='star'?10:id==='cream'?12:12;
+      return '<g transform="translate('+x+' '+(y+shift)+') scale('+z+')" opacity=".9">'+piece(id,false,false)+'</g>';
+    }
+    top.forEach((id,i)=>{let x=88+i*60.33;art+=icon(id,x,43);if(i<top.length-1)art+=sprig(x+30.165,45,0)});
+    bottom.forEach((id,i)=>{let x=88+i*60.33;art+=icon(id,x,1138);if(i<bottom.length-1)art+=sprig(x+30.165,1140,0)});
+    left.forEach((id,i)=>{let y=110+i*73.85;art+=icon(id,44,y);if(i<left.length-1)art+=sprig(44,y+38,90)});
+    right.forEach((id,i)=>{let y=110+i*73.85;art+=icon(id,856,y);if(i<right.length-1)art+=sprig(856,y+38,90)});
+    [[40,44],[860,44],[40,1136],[860,1136]].forEach(([x,y])=>{art+='<g transform="translate('+x+' '+y+')" fill="#cba88e" stroke="#edd7ba" stroke-width=".7"><path d="M0 -9Q2 -2 9 0Q2 2 0 9Q-2 2 -9 0Q-2 -2 0 -9Z"/><circle r="2.2" fill="#fff7e5"/></g>'});
+    return art+'</svg>';
+  }
+  window.CakeShop={init:init,render:render,getSVG:function(){return art(false);},getBorderSVG:collectionBorder,getLabel:getLabel,isDone:function(){return state.done;},reset:function(){state=defaults();history=[];smoke=false;render();save();}};
 })();
 
 "use strict";
@@ -781,7 +802,10 @@ document.addEventListener("click",e=>{let b=e.target.closest("button");if(!b)ret
 $("enter").onclick=()=>{window.StreetSound.enter();show("map")};$("sunSecret").onclick=()=>{state.secretSun=true;sync();save()};$("shopNext").onclick=()=>{if(shopDone())show("map")};$("mapGift").onclick=()=>{if(done().every(Boolean)){state.opened=false;show("final")}};$("gardenDone").onclick=()=>{if(window.GardenShop.isDone())show("map")};$("cakeDone").onclick=()=>{if(window.CakeShop.isDone())show("map")};
 $("openGift").onclick=()=>{window.StreetSound.effect("gift");state.opened=true;renderFinal();burst();save();window.scrollTo({top:0,behavior:"smooth"})};$("returnStreet").onclick=()=>show("map");$("coverHome").onclick=()=>show("cover");function restart(){state={things:[],open:[false,false,false],started:false,secretSun:false,secretDrawer:false,opened:false,screen:"intro"};window.GardenShop.reset();window.CakeShop.reset();save();show("intro")}$("again").onclick=restart;$("restartEntry").onclick=()=>{if(window.confirm("清空这一次的小街收藏，重新开始吗？"))restart()};
 async function drawArt(ctx,markup,x,y,w,h){let svg=String(markup);if(!svg.includes('xmlns="http://www.w3.org/2000/svg"'))svg=svg.replace("<svg","<svg xmlns=\"http://www.w3.org/2000/svg\"");let u=URL.createObjectURL(new Blob([svg],{type:"image/svg+xml"}));try{const img=new Image();await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;img.src=u});let scale=Math.min(w/img.width,h/img.height);let iw=img.width*scale,ih=img.height*scale;ctx.drawImage(img,x+(w-iw)/2,y+(h-ih)/2,iw,ih)}finally{URL.revokeObjectURL(u)}}
-$("saveCard").onclick=async()=>{let b=$("saveCard");b.disabled=true;$("saveMessage").textContent="正在装帧你的收藏…";try{let c=document.createElement("canvas");c.width=900;c.height=1180;let ctx=c.getContext("2d");ctx.fillStyle="#f8f0de";ctx.fillRect(0,0,900,1180);ctx.strokeStyle="#bba179";ctx.lineWidth=3;ctx.strokeRect(28,28,844,1124);ctx.setLineDash([6,8]);ctx.strokeStyle="#d4bd93";ctx.strokeRect(40,40,820,1100);ctx.setLineDash([]);ctx.textAlign="center";ctx.fillStyle="#a7646c";ctx.font="24px Georgia, serif";ctx.fillText("TUOTUO · BIRTHDAY COLLECTION",450,109);ctx.fillStyle="#304c43";ctx.font="bold 63px serif";ctx.fillText("坨坨，生日快乐！",450,194);ctx.font="24px Georgia, serif";ctx.fillText("12 / 28",450,241);ctx.strokeStyle="#d4bd93";ctx.beginPath();ctx.moveTo(95,270);ctx.lineTo(805,270);ctx.stroke();
+$("saveCard").onclick=async()=>{let b=$("saveCard");b.disabled=true;$("saveMessage").textContent="正在装帧你的收藏…";try{let c=document.createElement("canvas");c.width=900;c.height=1180;let ctx=c.getContext("2d");ctx.fillStyle="#fffaf1";ctx.fillRect(0,0,900,1180);
+let tint=ctx.createLinearGradient(0,0,900,1180);tint.addColorStop(0,"#f9e7df");tint.addColorStop(.45,"#fffaf1");tint.addColorStop(1,"#edf2e3");ctx.fillStyle=tint;ctx.fillRect(0,0,900,1180);
+ctx.fillStyle="#fffaf3";ctx.beginPath();ctx.roundRect(58,64,784,1052,22);ctx.fill();
+await drawArt(ctx,window.CakeShop.getBorderSVG(),0,0,900,1180);ctx.textAlign="center";ctx.fillStyle="#a7646c";ctx.font="24px Georgia, serif";ctx.fillText("TUOTUO · BIRTHDAY COLLECTION",450,109);ctx.fillStyle="#304c43";ctx.font="bold 63px serif";ctx.fillText("坨坨，生日快乐！",450,194);ctx.font="24px Georgia, serif";ctx.fillText("12 / 28",450,241);ctx.strokeStyle="#d4bd93";ctx.beginPath();ctx.moveTo(95,270);ctx.lineTo(805,270);ctx.stroke();
 for(let i=0;i<state.things.length;i++){let g=goods.find(g=>g.id===state.things[i]);let cx=450+(i-(state.things.length-1)/2)*235;await drawArt(ctx,icon(g),cx-65,305,130,128);ctx.font="31px sans-serif";ctx.fillStyle="#304c43";ctx.fillText(g.name,cx,468)}
 await drawArt(ctx,window.GardenShop.getSVG(),86,500,355,225);await drawArt(ctx,window.CakeShop.getSVG(),475,500,330,225);ctx.font="25px sans-serif";const gardenTitle=window.GardenShop.getWishHeading();if(gardenTitle.length>13){const split=gardenTitle.lastIndexOf("、",12)+1||12;ctx.fillText(gardenTitle.slice(0,split),264,744,350);ctx.fillText(gardenTitle.slice(split),264,775,350)}else{ctx.fillText(gardenTitle,264,755,350)}ctx.fillText("属于你的蛋糕",640,755);ctx.fillStyle="#a7646c";ctx.font="bold 33px serif";ctx.fillText("愿你拥有喜欢的每一天",450,833);ctx.fillStyle="#304c43";ctx.font="28px sans-serif";makeWishCard(state.things).forEach((s,i,a)=>ctx.fillText(s,450,943+(i-(a.length-1)/2)*48));ctx.font="22px Georgia, serif";ctx.fillStyle="#a17b57";ctx.fillText("MADE JUST FOR YOU",450,1097);let png=c.toDataURL("image/png");$("previewImage").src=png;$("downloadImage").href=png;$("previewBox").hidden=false;$("saveMessage").textContent="你的专属收藏图已准备好，手机长按图片保存，电脑可点击下载。";$("previewBox").scrollIntoView({behavior:"smooth",block:"center"})}catch(e){console.error(e);$("saveMessage").textContent="此浏览器不能生成图片，可以截图留念。"}finally{b.disabled=false}};
 window.GardenShop.init(sync);window.CakeShop.init(sync);
