@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f8f3e8">
+<meta name="description" content="一条只在生日这天为 Tuotuo 开放的小街。">
+<title>坨坨的生日小街 · 12.28</title>
+<style>
+:root{--paper:#f8f3e8;--ink:#304c43;--sub:#6c7567;--rose:#b86d71;--sage:#8da58d;--gold:#b49052;--line:#d7cbb6;--white:#fffcf5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background-image:radial-gradient(ellipse at 94% 0%,#f6dada80,transparent 40%),radial-gradient(ellipse at 0% 95%,#d4e3ca90,transparent 42%);}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.19;z-index:10;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.68' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23927d56' opacity='.15' filter='url(%23n)' d='M0 0h72v72H0z'/%3E%3C/svg%3E")}
+button{font:inherit;cursor:pointer;color:inherit;-webkit-tap-highlight-color:transparent}button:focus-visible{outline:3px solid #c88f56;outline-offset:3px}button:disabled{opacity:.44;cursor:not-allowed}button:not(:disabled):active{transform:translateY(2px)}[hidden]{display:none!important}
+.shell{max-width:940px;margin:0 auto;padding:0 24px 45px}.topbar{display:flex;align-items:center;justify-content:space-between;padding:22px 0 13px;border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.12em;color:var(--sub)}.brand{display:flex;align-items:center;gap:8px;font-weight:750;letter-spacing:.08em;color:var(--ink)}.brand i{display:inline-grid;place-items:center;border:1px solid var(--ink);height:20px;width:20px;transform:rotate(-10deg);font:15px Georgia,serif;border-radius:5px}.topbar time{font-family:Georgia,serif}.progress{display:flex;gap:5px;align-items:center}.dot{border:1px solid #a4ad97;background:#f8f3e8;border-radius:50%;width:10px;height:10px}.dot.on{background:#9cb194;border-color:#71896e}.dot.now{box-shadow:0 0 0 3px #d6deca}
+h1,h2,h3{font-family:"Songti SC","Noto Serif CJK SC","SimSun",Georgia,serif;margin:0;line-height:1.25;font-weight:500}h1{font-size:clamp(40px,7vw,76px);letter-spacing:-.03em}h2{font-size:clamp(29px,5vw,46px)}h3{font-size:20px}.eyebrow{color:var(--rose);font-size:10px;letter-spacing:.23em;text-transform:uppercase;font-weight:750;margin:0 0 14px}.muted{color:var(--sub)}.small{font-size:12px}.primary,.secondary{border:0;border-radius:7px;padding:13px 24px;min-height:48px;font-weight:650;transition:transform .16s,box-shadow .16s;letter-spacing:.035em}.primary{color:#fffdf5;background:var(--ink);box-shadow:0 4px 0 #203b32}.secondary{background:#f3e9d8;border:1px solid var(--line);box-shadow:0 2px 0 #d8cab2}.primary:disabled{box-shadow:none}.strip{font-size:12px;letter-spacing:.13em;color:var(--sub);display:flex;align-items:center;gap:10px}.strip:before{content:"";width:25px;height:1px;background:var(--line)}.serif{font-family:Georgia,"Songti SC","SimSun",serif}
+.screen{animation:arrive .45s ease both}@keyframes arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.hero{padding:46px 0 8px;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:30px;min-height:540px}.hero-copy p{max-width:360px}.hero h1 em{display:block;font-style:normal;font-size:.48em;letter-spacing:.06em;color:var(--rose);margin-bottom:6px}.hero h1 span{display:block;margin:8px 0 10px}.hero .lead{font-size:16px;margin:22px 0 26px;line-height:1.9}.hero-art{position:relative;background:#f7eadc;border:1px solid var(--line);overflow:hidden;border-radius:48% 48% 10px 10px/33% 33% 10px 10px;box-shadow:8px 9px 0 #d7cbb64d;isolation:isolate}.hero-art svg{width:100%;display:block}.seal{position:absolute;right:12px;bottom:15px;display:grid;place-items:center;width:64px;height:64px;border:1px solid #b7686b;border-radius:50%;color:#b7686b;transform:rotate(8deg);font-family:Georgia,serif;line-height:1.05;font-size:14px;background:#fff8ebbb;text-align:center}.seal small{font-size:8px;letter-spacing:.15em}.hero-footer{display:flex;justify-content:space-between;gap:8px;border-top:1px dashed var(--line);padding:16px 0;color:var(--sub);font-size:11px;letter-spacing:.06em}.route{display:flex;gap:6px;flex-wrap:wrap;margin-top:25px}.route span{border:1px solid var(--line);padding:4px 10px;border-radius:20px;font-size:11px;color:var(--sub)}
+.scene-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin:35px 0 21px}.scene-head p:not(.eyebrow){margin:9px 0 0;max-width:540px}.badge{display:grid;place-items:center;min-width:64px;height:68px;padding:8px;text-align:center;background:#f9e9d6;border:1px dashed #bc9b67;color:#896d3f;font:24px Georgia,serif;transform:rotate(3deg);border-radius:5px}.badge small{font:10px system-ui;letter-spacing:.1em}.scene{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px #655d3a0a}.shop-top{position:relative;background:#e6e4d2;padding:21px;text-align:center;border-bottom:1px solid var(--line);overflow:hidden}.awning{height:14px;display:grid;grid-template-columns:repeat(10,1fr);overflow:hidden;position:absolute;left:0;right:0;top:0}.awning i{background:#b77e7b;border-radius:0 0 100% 100%;height:18px}.awning i:nth-child(even){background:#faf1de}.shop-top h3{margin-top:4px;letter-spacing:.14em}.shop-top .serif{font-size:11px;letter-spacing:.16em;color:#7d8271}.coins{display:flex;justify-content:center;gap:8px;padding:20px 12px 6px}.coin{height:30px;width:30px;display:grid;place-items:center;border-radius:50%;border:1px solid #b79552;background:#eac985;color:#9a7438;font-family:Georgia,serif;box-shadow:inset 0 0 0 3px #f5db9b,0 3px #b4924c}.coin.spent{background:#efe8d9;border:1px dashed #c9bd9e;color:#bdb298;box-shadow:none}.shelf{padding:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.goods{border:1px solid #e2d6bf;position:relative;display:flex;align-items:center;flex-direction:column;gap:3px;padding:13px 10px 12px;min-width:0;min-height:143px;background:#faf6e9;border-radius:7px;transition:background .2s,transform .2s;box-shadow:inset 0 -5px #e9dcc642}.goods.selected{background:#e1ebd9;border-color:#89a081;box-shadow:inset 0 0 0 2px #9aaf8d70}.goods.selected:after{content:"✓";position:absolute;right:9px;top:7px;font-weight:900;color:#547c57}.goods svg{width:59px;height:64px;overflow:visible}.goods strong{font-family:"Songti SC","SimSun",serif;font-size:18px;font-weight:600;white-space:nowrap}.goods small{font-size:10px;color:#777e6f;line-height:1.5;max-width:145px;text-align:center}.notice{min-height:28px;text-align:center;margin:5px 14px 16px;color:#6e7668;font-size:12px}.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0 8px}.actions .primary{flex:1;max-width:320px}.actions .secondary{font-size:13px}.station-note{font-size:12px;color:var(--sub);margin:12px 0 0;text-align:center}
+.garden{position:relative;background:linear-gradient(#e6ecda,#f9eed6 76%);overflow:hidden;text-align:center;padding:16px}.garden::before,.garden::after{content:"";position:absolute;border-radius:50%;filter:blur(1px);background:#fdf8d6aa;width:110px;height:110px;top:18px;right:20px}.garden::after{width:70px;height:45px;left:10%;right:auto;top:30px;background:#fffdf3bb;box-shadow:32px 14px 0 #fffdf3bb}.garden svg.landscape{width:100%;height:auto;display:block;max-height:190px;position:absolute;bottom:0;left:0;right:0;opacity:.75}.garden-plots{position:relative;display:grid;grid-template-columns:repeat(3,1fr);align-items:end;gap:8px;padding:60px 0 20px;z-index:1}.plot{height:178px;display:grid;grid-template-rows:1fr auto;justify-items:center;align-items:end;border:0;background:transparent;padding:0;min-width:0;position:relative}.plot svg{height:126px;width:100%;max-width:118px;overflow:visible;filter:drop-shadow(0 3px 2px #524f2a16)}.plot.empty svg{opacity:.85}.plot .pot{position:relative;width:90%;max-width:126px;min-height:36px;padding:7px 4px;background:#bd9175;color:#fff5e1;border-top:7px solid #995f48;clip-path:polygon(5% 0,95% 0,86% 100%,14% 100%);font-size:11px;letter-spacing:.02em;line-height:1.15}.plot.empty .pot{background:#c8a886;border-top-color:#a38769}.plot:not(.empty) svg{animation:bloom .6s cubic-bezier(.17,.86,.3,1.3) both;transform-origin:bottom center}@keyframes bloom{from{transform:scale(.3);opacity:.3}to{transform:scale(1);opacity:1}}
+.seed-box{padding:17px 18px 0}.seed-box-label{color:var(--sub);font-size:12px;margin:0 0 10px}.seed-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.seed{border:1px solid var(--line);border-radius:6px;background:#f6ecdc;padding:10px 3px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;min-height:67px}.seed:before{content:"";width:25px;height:25px;border-radius:50%;background:var(--seed);box-shadow:inset 0 0 0 2px #fff8e7,0 0 0 1px #b7a68b}.seed.selected{background:#e5ead9;border-color:#738b71;outline:1px solid #738b71}
+.workshop{padding:19px 20px 12px;background:linear-gradient(0deg,#f8eddb,#fffaf0)}.workbench{background:#e6d5b8;position:relative;border:1px solid #c5ad88;border-radius:10px;min-height:245px;display:grid;place-items:center;overflow:hidden;background-image:repeating-linear-gradient(0deg,transparent 0 20px,#b3a18015 21px 22px)}.workbench:before{content:"";position:absolute;left:16px;bottom:12px;width:67px;height:67px;border-radius:50%;background:repeating-linear-gradient(33deg,var(--yarn,#d99090) 0 4px,#fff5e23a 5px 6px),var(--yarn,#d99090);box-shadow:0 6px 4px #614a3020;border:1px solid #9a715444}.workbench:after{content:"";position:absolute;right:10px;top:26px;width:6px;height:126px;border-radius:3px 8px 6px 4px;background:linear-gradient(90deg,#ad7949,#efbc80,#b68c58);transform:rotate(31deg);box-shadow:2px 1px 4px #654c382b}.hoop{position:relative;width:224px;height:224px;border:12px solid #b08e5a;border-radius:50%;box-shadow:inset 0 0 0 3px #cbb388,0 9px 12px #7c5d3b38;background:#fff6e2;display:grid;place-items:center}.hoop svg{width:172px;height:172px;overflow:visible;filter:drop-shadow(0 2px 0 #0000000f)}.hoop:before{content:"";width:28px;height:10px;position:absolute;top:-16px;background:#a67b45;border-radius:3px;box-shadow:0 2px 0 #8c6a3d}.workbench .counter{position:absolute;top:12px;left:12px;padding:4px 8px;font-size:12px;color:#846642;background:#fffae8aa;border-radius:4px}
+.work-options{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;margin:18px 0 15px}.work-options .small{display:block;margin-bottom:7px;color:var(--sub)}.swatches,.shapes{display:flex;gap:7px;flex-wrap:wrap}.swatch{height:36px;width:36px;padding:0;border-radius:50%;border:3px solid var(--white);background:var(--sw);box-shadow:0 0 0 1px #b7ab92}.swatch.selected{box-shadow:0 0 0 2px var(--ink)}.shape{height:36px;padding:3px 11px;background:#f7e6ce;border:1px solid #ccbda3;border-radius:5px;font-size:13px}.shape.selected{background:#e0e9d5;border:1px solid #7c9674}.stitch-row{display:flex;gap:9px;align-items:center;margin:8px 0}.stitch-row .primary{flex:1}.stitch-row .secondary{min-height:48px;padding:9px 12px}
+.final-head{text-align:center;margin:32px 0 24px}.final-head h2{font-size:clamp(34px,6vw,54px)}.gift-scene{display:grid;place-items:center;min-height:350px;background:radial-gradient(ellipse at center,#fff6db,#f3dfd1);border:1px solid var(--line);border-radius:12px;position:relative;overflow:hidden}.gift{background:none;border:0;position:relative;z-index:1;width:225px;height:230px;display:grid;place-items:center}.gift svg{width:100%;height:auto;filter:drop-shadow(0 15px 12px #65553835);animation:float 3s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}.gift-label{position:absolute;bottom:0;background:#fff7e5;border:1px solid #c6a775;border-radius:30px;padding:5px 14px;font-size:12px;letter-spacing:.08em}.sparkle{position:absolute;color:#bb8b51;animation:twinkle 2s infinite ease-in-out;font-size:25px}@keyframes twinkle{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.15)}}.final-card{margin:0 auto;max-width:650px;background:#fffaf0;border:1px solid #c9b38d;box-shadow:8px 8px 0 #d9c8a4;border-radius:10px;padding:22px;position:relative;overflow:hidden}.final-card::before{content:"";position:absolute;inset:8px;border:1px dashed #d7bfa0;pointer-events:none;border-radius:7px}.final-title{text-align:center;padding:7px 0 20px}.final-title .eyebrow{margin-bottom:7px}.final-title h2{font-size:clamp(29px,6vw,45px)}.final-title p{font-family:Georgia,serif;letter-spacing:.1em;color:#b76c70;font-size:12px;margin:9px 0 0}.treasures{display:grid;grid-template-columns:1fr 1fr;gap:10px}.treasure{border:1px solid #e6daca;background:#f7eddb;min-width:0;text-align:center;min-height:118px;padding:12px;border-radius:6px}.treasure svg{width:76px;height:76px;display:block;margin:auto}.treasure h3{font-size:14px;margin:4px 0 0}.treasure small{font-size:10px;color:#67785f}.treasure.gift-items{grid-column:1/-1;padding:14px 9px}.gift-items .icons{display:flex;justify-content:center;gap:18px}.gift-items .icons div{display:grid;justify-items:center;gap:1px;font-size:12px}.gift-items .icons svg{width:45px;height:47px}.bouquet{display:flex;justify-content:center;gap:0}.bouquet svg{width:33%;max-width:66px;display:block;margin:0}.note{padding:21px 6px 8px;border-top:1px dashed #cdb896;margin-top:22px;text-align:left;line-height:1.95;font-size:14px}.note .salute{font-family:"Songti SC","SimSun",serif;font-size:18px;color:var(--rose);font-weight:600}.note p{margin:10px 0}.note .sign{text-align:right;font-size:12px;color:#7b7b66;margin-top:20px}.after-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0}.confetti{position:fixed;z-index:20;pointer-events:none;top:-10px;height:8px;width:5px;animation:fall 1.9s cubic-bezier(.2,.65,.7,1) forwards}@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(550deg);opacity:0}}
+footer{margin-top:36px;display:flex;justify-content:space-between;align-items:center;color:#8a8778;font-size:10px;letter-spacing:.08em;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:600px){.shell{padding:0 16px 28px}.topbar{padding:19px 0 12px}.hero{grid-template-columns:1fr;gap:25px;padding:33px 0 13px;min-height:0}.hero-copy{text-align:center}.hero-copy .lead{margin:15px auto 19px;font-size:14px}.hero-copy .route{justify-content:center;margin-top:20px}.hero h1{font-size:51px}.hero-art{width:min(100%,420px);margin:0 auto}.hero-art svg{max-height:310px}.hero-footer{font-size:10px}.scene-head{margin:25px 0 19px;gap:10px}.scene-head h2{font-size:34px}.scene-head p:not(.eyebrow){font-size:13px}.badge{height:56px;min-width:53px;font-size:20px}.badge small{font-size:9px}.shelf{padding:10px;gap:7px}.goods{padding:9px 4px 11px;min-height:130px}.goods strong{font-size:16px}.goods svg{width:50px;height:53px}.goods small{font-size:10px}.garden{padding:10px}.garden-plots{padding:46px 0 12px}.plot{height:151px}.plot svg{height:110px}.seed-box{padding:13px 10px 0}.seed{padding:10px 1px 7px}.seed-box-label{font-size:11px}.workshop{padding:12px}.workbench{min-height:236px}.hoop{width:190px;height:190px;border-width:10px}.hoop svg{width:152px;height:152px}.workbench:before{width:43px;height:43px;left:6px}.workbench:after{height:90px;right:8px}.work-options{gap:10px}.swatch{width:31px;height:31px}.shape{padding:2px 8px;height:31px}.work-options .small{font-size:11px}.actions .secondary{padding:11px 14px}.final-card{padding:18px 13px}.gift-items .icons{gap:13px}.note{font-size:13px;padding:17px 7px 9px}.final-head{margin-top:26px}}
+@media(max-width:360px){.shell{padding:0 11px 22px}.goods strong{font-size:14px}.goods small{font-size:9px}.shop-top{padding:20px 10px 13px}.hero h1{font-size:44px}.work-options{gap:7px}.shape{font-size:11px}.swatch{width:28px;height:28px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+.map-title{font-size:clamp(32px,5vw,48px);line-height:1.22;margin-bottom:12px}.map-intro{font-size:14px;line-height:1.75;margin-bottom:18px}.street-stops{display:grid;gap:9px;margin:17px 0}.street-stops button{display:flex;align-items:center;gap:12px;padding:12px 13px;background:#fffbf1;border:1px solid #d9cbb3;border-radius:9px;text-align:left;min-height:62px;width:100%;transition:background .18s}.street-stops button:hover{background:#e9ecdd}.street-index{color:#bd816d;font:19px Georgia,serif;border:1px solid #d2b89a;border-radius:100%;display:grid;place-items:center;flex:0 0 34px;height:34px}.street-stops strong{font-size:15px;font-weight:650;display:block;margin-bottom:2px}.street-stops small{font-size:12px;color:var(--sub);display:block}.stamp{margin-left:auto;font-size:11px;border-radius:99px;background:#efe4d2;color:#998366;padding:3px 8px;white-space:nowrap}.stamp.done{background:#e0e9d6;color:#50714c}.map-count{font-size:12px;color:var(--sub);margin:11px 0 0}.map-gift{width:100%}.map-hotspot{position:absolute;top:41%;height:41%;border:0;cursor:pointer;background:transparent;border-radius:30px 30px 3px 3px;transition:.2s;z-index:2}.map-hotspot:hover,.map-hotspot:focus-visible{outline:2px dashed #a78852;background:#fff8e12c}.map-hotspot.one{left:4%;width:34%}.map-hotspot.two{left:36%;width:31%;top:36%;height:46%}.map-hotspot.three{left:64%;width:34%}.secret-sun{position:absolute;right:17%;top:11%;border:0;background:transparent;color:#b28a4c;font-size:26px;z-index:3;animation:twinkle 2.7s infinite}.secret-note{padding:12px 14px;margin:24px 0 0;background:#fff9e8;border:1px dashed #cbb58e;border-radius:8px;text-align:center;color:#7b684e;font-size:13px}.cabinet{padding:16px 18px 0;display:grid;gap:10px}.drawer{background:#e6d1b0;border:1px solid #ba9f77;border-radius:8px;overflow:hidden;box-shadow:inset 0 -2px 0 #c5aa83,0 3px 0 #bfa78155}.drawer-handle{display:flex;align-items:center;justify-content:space-between;gap:10px;border:0;background:linear-gradient(180deg,#e9d9bd,#ddc6a1);width:100%;text-align:left;color:#795c40;padding:13px 14px;min-height:59px}.drawer-handle .dtitle{font-family:"Songti SC","SimSun",serif;font-weight:600;font-size:17px;text-align:left}.drawer-handle .dtitle small{font:11px system-ui;display:block;color:#917b5a;margin-top:3px}.drawer-knob{width:37px;height:17px;border:1px solid #b18b56;border-radius:14px;background:#e7bf76;box-shadow:inset 0 2px 0 #f6d991,0 3px #a78554;display:grid;place-items:center;color:#957444;font-size:11px}.drawer.open .drawer-knob{transform:translateY(2px);box-shadow:inset 0 2px 0 #f6d991}.drawer-inner{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;background:#d8bb91;animation:arrive .28s ease}.drawer-inner .goods{min-height:115px;background:#fff4df}.drawer-inner .goods.selected{background:#e0ead6}.drawer .secret-item{grid-column:1/-1;border:1px dashed #b9a07b;background:#fff4dd;color:#916a45;border-radius:7px;padding:6px 10px;text-align:center}.basket{background:#f4ead5;margin:0 17px 17px;padding:11px 12px;border:1px dashed #d1b790;border-radius:8px}.basket-title{display:flex;justify-content:space-between;flex-wrap:wrap;gap:3px;color:var(--ink);font-size:13px;font-weight:650}.basket-title small{font-size:10px;color:#93816b;font-weight:400}.basket-items{display:flex;gap:7px;min-height:50px;align-items:center;flex-wrap:wrap}.basket-tag{border:1px solid #cdb994;background:#fffaf0;border-radius:99px;padding:3px 8px 3px 4px;display:inline-flex;align-items:center;gap:5px;font-size:12px}.basket-tag svg{width:28px;height:28px}.basket-empty{font-size:12px;color:#978971}.mini-landscape svg,.mini-cake svg{width:100%;height:auto;max-height:150px;margin:auto;display:block}.mini-landscape,.mini-cake{min-height:150px}.mini-landscape h3,.mini-cake h3{font-size:14px}.gift-items .icons{flex-wrap:wrap}.note{font-size:14px}.map-gift:disabled{color:#fff;opacity:.47}.floating-star{display:inline;padding:0 5px;color:#ae8b51}.map-hotspot:focus-visible{outline-offset:0}
+@media(max-width:600px){.hero .map-title{font-size:36px}.hero-copy:has(#mapCopy:not([hidden])){text-align:left}.hero:has(#mapCopy:not([hidden])){gap:18px}.hero:has(#mapCopy:not([hidden]))>div:last-child{grid-row:1}.hero:has(#mapCopy:not([hidden])) .hero-art svg{max-height:240px}.street-stops{gap:7px;margin:12px 0}.street-stops button{min-height:54px;padding:8px 10px}.street-stops small{font-size:10px}.map-intro{font-size:12px;margin:6px 0}.map-count{margin-top:8px}.cabinet{padding:12px 10px 0}.drawer-handle{min-height:52px;padding:10px}.drawer-inner{gap:7px;padding:7px}.drawer-inner .goods{min-height:104px}.basket{margin:0 10px 14px}.secret-note{font-size:12px;margin-top:14px}}
+
+/* Cover navigation and coordinated cabinet themes. */
+.home-brand{border:0;background:none;padding:0;text-align:left;cursor:pointer}.home-brand:hover{color:#a7646c}.home-brand:focus-visible{outline:2px solid #a7646c;outline-offset:5px}.cover-link,.text-reset{border:0;background:none;padding:9px 0;color:#8b7863;font-size:12px;display:block;text-align:left;cursor:pointer}.text-reset{margin:auto}.cover-link:hover,.text-reset:hover{text-decoration:underline}.drawer-label{display:flex;align-items:center;gap:11px;min-width:0}.drawer-mark{display:grid;place-items:center;font:22px Georgia,serif;flex:none;width:32px;height:32px;border-radius:50%;border:1px solid #a99a7e80;background:#fff9e5;color:#736b57}.drawer-rest .drawer-handle{background:linear-gradient(175deg,#e5e9df,#cedacb)}.drawer-rest .drawer-inner{background:#d4dfce}.drawer-journey .drawer-handle{background:linear-gradient(175deg,#e7e1ee,#cdc5e0)}.drawer-journey .drawer-inner{background:#dcd3e8}.drawer-luck .drawer-handle{background:linear-gradient(175deg,#f8e8c8,#e6cba3)}.drawer-luck .drawer-inner{background:#ead4af}.drawer-rest,.drawer-journey,.drawer-luck{border-color:#c4b49b;box-shadow:0 3px 0 #bfa78133}.drawer-handle .dtitle small{color:#675c50;font-size:12px}.drawer-handle .dtitle{color:#4d5047}.drawer-inner .goods{background:linear-gradient(150deg,#fffdf6,#f7f0e4);border:1px solid #d1c4ad}.drawer-inner .goods.selected{background:#f2ecd1;border-color:#a39161}.drawer-inner .goods svg{width:52px;height:52px}
+@media(max-width:600px){.home-brand span{font-size:10px;letter-spacing:.03em}.drawer-label{gap:8px}.drawer-mark{height:28px;width:28px;font-size:18px}.drawer-handle .dtitle small{font-size:10px}.drawer-knob{flex:none}.cover-link{margin-top:3px}.map-title{white-space:normal}}
+#garden .garden-scene{padding:12px;background:#fffaf1;border:1px solid #d8cbb5}
+#garden .garden-sign{display:flex;align-items:center;justify-content:space-between;padding:6px 10px 12px;color:#647b62;font-family:Georgia,"Songti SC",serif;letter-spacing:.12em;font-size:13px}
+#garden #gardenCount{font:12px system-ui;letter-spacing:.05em;color:#8a765b}
+#garden .garden-field{position:relative;border:1px solid #c3c8ac;border-radius:8px;overflow:hidden;background:#e3ead5;box-shadow:inset 0 0 0 3px #fff9ec}
+#garden #gardenBoard{width:100%;height:auto;display:block;touch-action:none;user-select:none;cursor:crosshair}
+#garden #gardenBoard .garden-move{cursor:grab}
+#garden #gardenBoard .garden-move:active{cursor:grabbing}
+#garden #gardenWater{position:absolute;right:9px;top:9px;color:#466e6b;background:#fffff0d9;border:1px solid #a8b6aa;border-radius:20px;padding:6px 12px;font-size:12px}
+#garden .garden-toolbox{padding:12px 4px 0}
+#garden .garden-palette-head{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:650;gap:4px}
+#garden .garden-palette-head small{color:#7d8271;font-size:11px;font-weight:400}
+#garden .garden-seeds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:9px 0}
+#garden .garden-seed{min-width:0;border:1px solid #dad0bd;background:#f9f2e5;border-radius:7px;padding:5px 2px;display:flex;flex-direction:column;align-items:center;gap:0;font-size:11px;white-space:nowrap}
+#garden .garden-seed svg{height:42px;width:42px;max-width:100%;display:block}
+#garden .garden-seed small{font-size:9px;color:#8a765b}
+#garden .garden-seed[aria-pressed=true]{border-color:#758c70;background:#e5ebdc;box-shadow:inset 0 0 0 1px #9fb39a}
+#garden .garden-tools{display:flex;gap:7px;margin-top:10px}
+#garden .garden-tools button{background:#fffaf1;border:1px solid #d5c6a9;border-radius:6px;min-height:35px;padding:6px 10px;font-size:12px}
+#garden .garden-hint{margin:9px 0 0;font-size:12px;color:#737d69;text-align:center;min-height:22px}
+#garden #gardenBoard .garden-butterfly{transform-box:fill-box;transform-origin:center;animation:garden-butterfly-drift 4s ease-in-out infinite;cursor:pointer}
+#garden #gardenBoard .garden-drops{pointer-events:none;animation:garden-rain .8s ease-out both}
+@keyframes garden-butterfly-drift{0%,100%{transform:translate(0,0) rotate(-8deg)}45%{transform:translate(-28px,-15px) rotate(12deg)}75%{transform:translate(8px,7px) rotate(-10deg)}}
+@keyframes garden-rain{0%{opacity:0;transform:translateY(-22px)}35%{opacity:.85}100%{opacity:0;transform:translateY(30px)}}
+@media(max-width:500px){#garden .garden-scene{padding:7px}#garden .garden-toolbox{padding:10px 2px 0}#garden .garden-tools{gap:5px}#garden .garden-tools button{font-size:11px;padding:5px 8px}#garden .garden-seeds{gap:4px}#garden .garden-seed small{font-size:9px}#garden .garden-seed svg{height:38px;width:38px}#garden .garden-palette-head small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#garden #gardenBoard .garden-butterfly,#garden #gardenBoard .garden-drops{animation:none}}
+
+#garden #gardenBoard .garden-grow{transform-box:view-box;transform-origin:0 0;animation:garden-bloom .72s cubic-bezier(.2,.7,.3,1.22) both}
+@keyframes garden-bloom{0%{transform:scale(.48);opacity:.72}70%{transform:scale(1.11);opacity:1}100%{transform:scale(1);opacity:1}}
+@media(prefers-reduced-motion:reduce){#garden #gardenBoard .garden-grow{animation:none}}
+#craft {padding-top:28px}
+#craft .cake-heading{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:22px}
+#craft .cake-heading p:last-child{margin:10px 0 0;max-width:530px}
+#craft .cake-back{flex-shrink:0;min-height:38px;padding:8px 14px;font-size:12px}
+#craft .cake-workshop{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.85fr);gap:20px;align-items:start}
+#craft .cake-board{position:relative;overflow:hidden;border:1px solid #d7cbb6;border-radius:100px 100px 15px 15px/56px 56px 15px 15px;background:linear-gradient(160deg,#fff8ec,#efd8ce 65%,#f6e7d3);padding:19px 14px 15px;box-shadow:5px 6px 0 #d7cbb64d}
+#craft .cake-board-label{display:flex;justify-content:space-between;align-items:center;color:#8b665d;font:10px Georgia,serif;letter-spacing:.11em;padding:0 14px}
+#craft .cake-board-label span:last-child{border:1px solid #c09387;border-radius:50%;width:29px;height:29px;display:grid;place-items:center;transform:rotate(9deg);font-size:12px}
+#craft .cake-canvas{width:100%;position:relative;touch-action:none;user-select:none;cursor:crosshair}
+#craft .cake-canvas svg{width:100%;height:auto;display:block;overflow:visible}
+#craft .cake-canvas .cake-decor{cursor:grab}
+#craft .cake-canvas .cake-decor:active{cursor:grabbing}
+#craft .cake-canvas .cake-decor> .cake-hit{fill:transparent}
+#craft .cake-hint{min-height:41px;line-height:1.6;font-size:12px;text-align:center;color:#755d55;margin:4px 8px 5px}
+#craft .cake-tools{display:flex;justify-content:center;gap:8px}
+#craft .cake-tools button{font-size:12px;border:1px solid #ad9386;background:#fffaf1bb;border-radius:20px;padding:8px 13px;min-height:36px;color:#795f55}
+#craft .cake-controls{border-top:1px solid #cbbba0;border-bottom:1px solid #cbbba0;padding:0 0 14px}
+#craft fieldset{border:0;border-bottom:1px dashed #d7cbb6;padding:14px 0;margin:0;min-width:0}
+#craft fieldset legend{padding:12px 0 0;font-weight:650;letter-spacing:.025em;font-size:13px}
+#craft fieldset legend span{color:#b86d71;font:13px Georgia,serif;margin-right:8px}
+#craft .cake-options{display:flex;flex-wrap:wrap;gap:7px}
+#craft .cake-options button{flex:1 1 auto;min-height:41px;border:1px solid #d4c5b1;border-radius:8px;background:#fffaf1;color:#304c43;padding:7px 6px;font-size:12px;line-height:1.3;position:relative;white-space:nowrap}
+#craft .cake-options button[aria-pressed=true]{background:#e7ecdf;border-color:#7c9b80;box-shadow:0 0 0 1px #7c9b80 inset;font-weight:650}
+#craft .cake-icing button{display:flex;align-items:center;justify-content:center;gap:6px}
+#craft .cake-icing i{display:inline-block;width:16px;height:16px;border-radius:50%;border:1px solid #b9a894;box-shadow:0 0 0 1px #fff inset}
+#craft .cake-toppings button{flex:0 1 calc(25% - 6px);display:grid;justify-items:center;min-width:53px;white-space:normal;font-size:11px;padding:2px}
+#craft .cake-toppings svg{width:31px;height:29px;overflow:visible}
+#craft .cake-controls small{display:block;color:#7c7167;line-height:1.5;margin-top:8px;font-size:11px}
+#craft .cake-wish{padding-top:13px}
+#craft .cake-wish p{font:13px Georgia,serif;color:#b86d71;margin:0 0 10px}
+#craft .cake-wish p span{font:650 13px system-ui,sans-serif;color:#304c43;margin-left:5px}
+#craft .cake-ritual{display:flex;gap:7px}
+#craft .cake-ritual button{flex:1;min-height:42px;padding:7px 5px;font-size:12px}
+#craft .cake-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:19px 0}
+#craft .cake-footer span{font-size:12px;color:#6c7567}
+#craft button:disabled{opacity:.5;cursor:default}
+#craft .cake-flame{transform-box:fill-box;transform-origin:50% 100%;animation:cakeWaver 1.2s ease-in-out infinite alternate}
+#craft .cake-spark{animation:cakeSpark .75s ease-out both;transform-box:fill-box;transform-origin:center}
+#craft .cake-smoke{animation:cakeSmoke 1.3s ease-out both}
+@keyframes cakeWaver{0%{transform:scale(.94,1.03) rotate(-6deg)}100%{transform:scale(1.08,.92) rotate(6deg)}}
+@keyframes cakeSpark{0%{opacity:0;transform:scale(.25)}30%{opacity:1}100%{opacity:0;transform:scale(1.8)}}
+@keyframes cakeSmoke{0%{opacity:.75;transform:translateY(8px)}100%{opacity:0;transform:translateY(-20px)}}
+@media(max-width:680px){#craft{padding-top:17px}#craft .cake-heading{gap:8px;align-items:center;margin-bottom:13px}#craft .cake-heading h2{font-size:31px}#craft .cake-heading .muted{font-size:12px}#craft .cake-back{padding:7px 10px;font-size:11px}#craft .cake-workshop{grid-template-columns:1fr;gap:18px}#craft .cake-board{padding:13px 8px 10px}#craft .cake-canvas{max-width:475px;margin:0 auto}#craft .cake-hint{min-height:0}#craft .cake-controls{padding-bottom:12px}#craft .cake-footer span{max-width:46%}#craft .cake-footer button{padding:12px 13px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){#craft .cake-flame,#craft .cake-spark,#craft .cake-smoke{animation:none}}
+
+/* A little pâtisserie, drawn on warm-white stationery. */
+#craft .cake-board{border-color:#d8cdbb;border-radius:22px;background:radial-gradient(ellipse at 50% 53%,#fffcf7 0%,#fffaf3 56%,#f9eee4 100%);box-shadow:4px 5px 0 #d7cbb638}
+#craft .cake-board-label{color:#8c7768;padding:0 12px;border-bottom:1px dashed #d9cdbb;padding-bottom:9px}
+#craft .cake-board-label span:last-child{border-color:#bc8f87}
+#craft .cake-wish{padding:0 8px 9px;border-bottom:1px dashed #dccfc0;text-align:center;margin:3px 0 7px}
+#craft .cake-wish small{display:block;font-size:11px;color:#8a7066;margin-top:6px;line-height:1.4}
+#craft .cake-ritual{gap:5px}
+#craft .cake-ritual button{border:1px solid #bfaea1;border-radius:7px;background:#fffcf5;color:#745a4e;padding:6px 5px;box-shadow:none;min-height:40px;font-weight:600;font-size:12px}
+#craft .cake-ritual #cakeBlow:not(:disabled){background:#b86d71;color:#fffdf6;border-color:#b86d71;box-shadow:0 2px 0 #93595b}
+#craft .cake-ritual #cakeLight:not(:disabled){background:#e9eddf;color:#385448;border-color:#99aa93}
+#craft .cake-hint{min-height:0;margin:9px 6px 8px}
+#craft .cake-options button{min-height:40px}
+#craft .cake-icing button{flex:1 1 calc(50% - 6px)}
+#craft .cake-toppings button{flex:0 1 calc(25% - 6px);min-width:0}
+#craft .cake-toppings svg{height:35px;width:35px}
+@media(max-width:680px){
+ #craft .cake-heading{margin-bottom:9px;align-items:flex-start}
+ #craft .cake-heading h2{font-size:25px}
+ #craft .cake-heading .eyebrow{margin-bottom:5px}
+ #craft .cake-heading .muted{margin-top:6px;font-size:11px;line-height:1.45}
+ #craft .cake-board{padding:10px 7px 9px}
+ #craft .cake-board-label{font-size:9px;padding-bottom:3px}
+ #craft .cake-board-label span:last-child{width:23px;height:23px;font-size:10px}
+ #craft .cake-wish{padding:0 3px 7px}
+ #craft .cake-ritual button{font-size:11px;min-height:43px}
+ #craft .cake-hint{font-size:11px;margin:6px 4px}
+ #craft .cake-tools button{min-height:39px}
+}
+
+#craft #cakeFlavors button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}#craft .filling-slice{display:block;width:57px;height:39px;max-width:100%;overflow:visible}
+/* Count remains readable as the cake fills; does not increase board height. */
+#craft .cake-board-label span:last-child{width:auto;min-width:43px;padding:0 6px;border-radius:15px;white-space:nowrap;transform:rotate(0)}
+#craft .cake-tools #cakeCenter{white-space:nowrap}
+/* Preserve the original mobile edition, with modest reductions in vertical spacing only. */
+.mobile-cake-tabs{display:none}
+@media(max-width:600px){
+ .shell{padding-bottom:12px}.topbar{padding-top:13px;padding-bottom:10px}footer{margin-top:18px;padding-top:9px}
+ .hero{padding-top:23px;padding-bottom:8px;gap:20px}.hero-copy .lead{margin-top:11px;margin-bottom:14px}.hero-copy .route{margin-top:15px}.hero-footer{padding:10px 0}
+ .hero:has(#mapCopy:not([hidden])){gap:13px}.hero:has(#mapCopy:not([hidden])) .hero-art svg{height:auto;max-height:none}.hero:has(#mapCopy:not([hidden])) .hero-art{width:min(100%,280px);max-width:100%}.hero .hero-art{width:min(100%,330px)}.hero .hero-art svg{height:auto;max-height:none}
+ .scene-head{margin-top:18px;margin-bottom:12px}.scene-head p:not(.eyebrow){margin-top:5px}.actions{padding-top:11px;padding-bottom:4px}.shop-top{padding:14px 12px 10px}.coins{padding-top:12px;padding-bottom:4px}.cabinet{padding-top:9px}.notice{margin-bottom:8px}.basket{margin-bottom:9px}
+ #garden .garden-toolbox{padding-top:8px}#garden .garden-tools{margin-top:7px}#garden .garden-hint{margin-top:6px}
+ #craft{padding-top:13px}#craft .cake-heading{margin-bottom:10px}#craft .cake-workshop{gap:10px}#craft .cake-board{padding:7px 8px 8px}#craft .cake-board-label{padding-bottom:5px}#craft .cake-canvas svg{width:100%;height:auto;max-height:none}#craft .cake-wish{margin:0 0 4px;padding:0 4px 6px}
+ #craft .cake-controls{border:0;padding:0}#craft .mobile-cake-tabs{display:flex;gap:6px;border-bottom:1px solid #d2c4af;padding:1px 0 6px;margin-bottom:6px}#craft .mobile-cake-tabs button{flex:1;min-height:39px;padding:6px;border:1px solid #d2c4af;border-radius:7px;background:#fffaf0;font-size:12px;color:#796a58}#craft .mobile-cake-tabs button[aria-selected=true]{background:#e5ecdd;color:#314c43;border-color:#889e82;font-weight:650}#craft fieldset{padding:0;border:0}#craft fieldset legend{position:absolute;clip:rect(0 0 0 0);width:1px;height:1px;overflow:hidden}#craft fieldset:not(.mobile-active){display:none}#craft .cake-controls small{margin-top:5px}#craft .cake-toppings{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}#craft .cake-toppings button{min-height:48px;font-size:10px;padding:2px;line-height:1.1}#craft .cake-toppings svg{width:28px;height:28px}#craft .cake-icing button{flex:1 1 calc(50% - 6px)}#craft .cake-footer{padding:9px 0 3px}#app:has(#craft:not([hidden])) footer{display:none}
+}
+/* Small-height view: only the nonessential heading copy and margins contract. */
+@media(max-width:420px) and (max-height:700px){.topbar{padding-top:9px;padding-bottom:8px}.hero{padding-top:15px;gap:14px}.hero .hero-art{width:min(100%,290px)}.hero:has(#mapCopy:not([hidden])) .hero-art{width:min(100%,240px)}.hero-copy .route{margin-top:10px}.hero .lead{margin:8px auto 12px}.scene-head{margin-top:13px;margin-bottom:10px}#craft .cake-heading .muted{display:none}#craft .cake-heading{margin-bottom:7px}#craft .cake-board{padding:5px 7px}#craft .cake-canvas svg{width:min(100%,300px);margin:auto}#craft .cake-tools button{min-height:35px}#craft .cake-footer{padding-top:6px}#craft .cake-toppings button{min-height:43px}#craft .cake-toppings svg{width:25px;height:25px}}
+
+
+#craft .cake-scroll-hint{display:none}
+@media(max-width:680px){#craft .cake-toppings{grid-template-columns:none;grid-template-rows:repeat(2,minmax(44px,auto));grid-auto-columns:calc((100% - 24px)/7);grid-auto-flow:column;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;padding-bottom:2px}#craft .cake-toppings button{scroll-snap-align:start;min-width:0;white-space:normal;overflow-wrap:anywhere}#craft .cake-scroll-hint{display:inline;color:#99776b;margin-left:3px}}
+/* Final collection: identical art frames and caption baselines on both cards. */
+.treasure.collection-art{display:grid;grid-template-rows:auto 18px auto;align-content:start;gap:4px;padding:12px;min-height:0}.collection-image{width:100%;aspect-ratio:600/340;display:grid;place-items:center;min-width:0;overflow:hidden}.collection-image svg{width:100%!important;height:100%!important;max-height:none;display:block;margin:0;object-fit:contain}.collection-image.cake-art svg{transform:translateY(-3%)}.collection-subtitle{display:flex;justify-content:center;align-items:flex-end;text-align:center;font-size:10px;color:#67785f;line-height:1.25;min-width:0;overflow-wrap:anywhere}.treasure.collection-art h3{margin:0;font-size:14px;line-height:1.45;font-weight:600;text-align:center;overflow-wrap:anywhere}.treasure.gift-items h3{font-weight:600;line-height:1.45}@media(max-width:680px){.treasure.collection-art{grid-template-rows:auto 26px auto;padding:9px;gap:3px}.treasure.collection-art h3{font-size:14px;line-height:1.45}}
+
+/* One silent cinematic wish: candlelight, a brief night, then a little galaxy. */
+.wish-celebration{position:fixed;inset:0;z-index:1000;overflow:hidden;isolation:isolate;pointer-events:auto;animation:wishSceneExit 6.65s linear both;background:#101b31;color:#fff5dd}
+.wish-night{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 72%,#49384e 0%,#24304a 34%,#121b32 70%,#0b1527 100%);animation:wishNightIn .54s ease-out both;z-index:0}
+.wish-night:after{content:"";position:absolute;inset:12px;border:1px solid #e8cca126;border-radius:4px;pointer-events:none}
+.wish-cosmos{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.wish-candle-stage{position:absolute;left:50%;top:48%;width:min(82vw,490px);transform:translate(-50%,-50%);z-index:2;animation:wishCakeExit 2.15s ease-in-out both;pointer-events:none;filter:drop-shadow(0 16px 22px #0007)}
+.wish-candle-stage:before{content:"";position:absolute;inset:-26% -12% 0;z-index:-1;background:radial-gradient(ellipse,#f4c98945,#efb76c12 36%,transparent 70%);animation:wishHalo 1.5s ease-in-out both}
+.wish-candle-stage svg{width:100%;height:auto;display:block;filter:brightness(.84) saturate(.79)}
+.wish-candle-stage .cake-flame{transform-box:fill-box;transform-origin:50% 100%;animation:wishCandleFade 1.07s ease-in both;filter:drop-shadow(0 0 4px #ffd27c) drop-shadow(0 0 12px #efbf66)}
+.wish-candle-stage .cake-candle-smoke{animation:wishSmokeRise 1.25s .85s ease-out both;opacity:0}
+.wish-celebration-copy{position:absolute;top:49%;left:50%;width:min(92%,700px);transform:translate(-50%,-50%);z-index:3;text-align:center;padding:20px 8px;pointer-events:none;animation:wishMessage 6.65s ease both}
+.wish-celebration-copy:before{content:"";position:absolute;inset:-30% -8%;z-index:-1;background:radial-gradient(ellipse,#151f36ba 0%,#15213a6b 32%,transparent 66%)}
+.wish-celebration-copy span{font:600 12px Georgia,serif;letter-spacing:.24em;color:#f5d99b}
+.wish-celebration-copy strong{display:block;color:#fff5da;font-family:"Songti SC","SimSun",Georgia,serif;font-weight:600;font-size:clamp(33px,8vw,70px);line-height:1.35;margin:15px 0 10px;text-shadow:0 2px 25px #f7d6a443,0 0 4px #e8cda344;white-space:nowrap;letter-spacing:.015em}
+.wish-celebration-copy p{margin:0;color:#f2e3c8;font-size:clamp(12px,3.4vw,16px);letter-spacing:.075em;line-height:1.6}
+.wish-signet{display:flex;align-items:center;justify-content:center;gap:9px;color:#d8b878;margin-bottom:17px;font:22px Georgia,serif}
+.wish-signet:before,.wish-signet:after{content:"";height:1px;width:36px;background:linear-gradient(90deg,transparent,#d6ac6f)}
+.wish-signet:after{transform:rotate(180deg)}
+.wish-skip{position:absolute;right:21px;bottom:max(22px,env(safe-area-inset-bottom));background:#16243b96;border:1px solid #e8cda45c;color:#f7e8cc;border-radius:20px;padding:6px 12px;min-height:34px;z-index:4;font-size:11px;letter-spacing:.06em;box-shadow:none}
+@keyframes wishNightIn{from{opacity:0}to{opacity:1}}
+@keyframes wishSceneExit{0%{opacity:0}7%,91%{opacity:1}100%{opacity:0}}
+@keyframes wishCakeExit{0%{opacity:0;transform:translate(-50%,-48%) scale(.92)}20%,48%{opacity:1;transform:translate(-50%,-50%) scale(1)}72%{opacity:.35;transform:translate(-50%,-50%) scale(.985)}100%{opacity:0;transform:translate(-50%,-54%) scale(.96)}}
+@keyframes wishHalo{0%,50%{opacity:1}75%{opacity:.25}100%{opacity:0}}
+@keyframes wishCandleFade{0%,30%{opacity:1;transform:rotate(-4deg) scale(.94,1.06)}48%{opacity:1;transform:rotate(7deg) scale(1.08,.98)}70%{opacity:1;transform:rotate(-9deg) scale(.9,1.04)}90%{opacity:0;transform:rotate(24deg) scale(.65,.8)}100%{opacity:0}}
+@keyframes wishSmokeRise{0%{opacity:0;transform:translateY(3px)}18%{opacity:.64}75%{opacity:.18}100%{opacity:0;transform:translateY(-22px)}}
+@keyframes wishMessage{0%,24%{opacity:0;transform:translate(-50%,-43%) scale(.95)}38%,84%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-51%) scale(1)}}
+@media(max-width:460px){.wish-night:after{inset:8px}.wish-celebration-copy{width:96%}.wish-celebration-copy span{font-size:10px;letter-spacing:.19em}.wish-signet{margin-bottom:12px}.wish-skip{right:15px}}
+@media(prefers-reduced-motion:reduce){.wish-celebration{animation:none}.wish-candle-stage{display:none}.wish-night,.wish-celebration-copy{animation:none}.wish-celebration-copy{opacity:1;transform:translate(-50%,-50%)}}
+#garden .garden-field{border-color:#b5b597;box-shadow:0 4px 12px #6f705515,inset 0 0 0 3px #fff8e4}
+#garden .garden-seed{background:linear-gradient(145deg,#fff8eb,#f0e8d9)}
+#garden .garden-seed[aria-pressed=true]{background:linear-gradient(145deg,#eef0da,#dbe6cb)}
+</style></head>
+<body>
+<div class="shell" id="app"><header class="topbar"><button type="button" class="brand home-brand" id="coverHome" aria-label="回到生日扉页"><i>✦</i><span>TUOTUO'S LITTLE STREET</span></button><div class="progress" aria-label="旅程进度"><span class="dot" id="d1"></span><span class="dot" id="d2"></span><span class="dot" id="d3"></span></div><time>12 / 28</time></header>
+<main>
+<section class="screen hero" id="intro">
+<div class="hero-copy">
+<div id="entryCopy"><p class="eyebrow">A little street, just for you</p><h1><em>给坨坨的</em><span>生日小街</span></h1><p class="lead">今天有一条小街，<br>所有店铺都为你开着。<br>带上三枚金币，把喜欢的东西装进口袋。</p><button class="primary" id="enter">拿走门票，出发&nbsp; →</button><button type="button" class="text-reset" id="restartEntry" hidden>清空选择，重新过生日 ↻</button><div class="route"><span>杂货铺</span><span>小花园</span><span>蛋糕铺</span></div></div>
+<div id="mapCopy" hidden><p class="eyebrow">The street belongs to you today</p><h2 class="map-title">今天，随心逛逛。</h2><p class="muted map-intro">点小屋就能进店。没有固定顺序，随时回来逛一逛。三份礼物集齐后，礼盒会开启。</p><div class="street-stops" id="streetStops"><button data-go="shop"><span class="street-index">01</span><span><strong>新岁杂货铺</strong><small>翻柜子，挑几样好运</small></span><span class="stamp" id="shopStamp">未逛</span></button><button data-go="garden"><span class="street-index">02</span><span><strong>愿望花园</strong><small>种花，布置你的花园</small></span><span class="stamp" id="gardenStamp">未逛</span></button><button data-go="craft"><span class="street-index">03</span><span><strong>生日蛋糕铺</strong><small>亲手装饰，点灯许愿</small></span><span class="stamp" id="cakeStamp">未逛</span></button></div><button class="primary map-gift" id="mapGift" disabled>打开装满的生日礼盒</button><div class="map-count" id="streetStatus" aria-live="polite"></div><button type="button" class="cover-link" data-back="cover">← 回生日扉页</button></div>
+</div><div><div class="hero-art" aria-label="三间位于生日小街上的彩色小屋，可自由进入">
+<svg viewBox="0 0 490 425" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="插画：生日小街">
+<defs><pattern id="roof" width="14" height="9" patternUnits="userSpaceOnUse"><path d="M0 0H14M0 0v5M7 5v4" stroke="#fff8e4" opacity=".45" fill="none" stroke-width="1"/></pattern><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f3d9ca"/><stop offset="1" stop-color="#f9edcf"/></linearGradient></defs>
+<rect width="490" height="425" fill="url(#sky)"/><circle cx="365" cy="80" r="45" fill="#fff4ca" opacity=".9"/>
+<path d="M20 97q26-12 38 0q22-22 45 6q-36 9-83-6M220 47q23-17 41 0q19-14 36 5q-40 9-77-5" fill="#fffaf0" opacity=".75"/>
+<path d="M0 200Q120 148 220 216Q370 150 490 198V425H0" fill="#aabda2" opacity=".42"/><path d="M0 276Q110 214 232 276Q371 225 490 275V425H0" fill="#9cb598"/>
+<path d="M-30 339Q120 314 260 349Q403 311 520 344V425H-30" fill="#e9d2ae"/>
+<path d="M-5 391Q111 355 239 390Q386 352 495 380" stroke="#fcf4dc" stroke-width="8" fill="none" opacity=".8"/>
+<!-- bunting -->
+<path d="M15 90Q240 150 474 94" stroke="#846b56" stroke-width="1.6" fill="none"/>
+<g fill="#be7d78"><path d="m40 96 22 5-16 22z"/><path d="m126 113 22 3-13 24z"/><path d="m219 122 22 0-11 24z"/><path d="m310 117 22-3-8 25z"/><path d="m396 106 22-5-5 25z"/></g><g fill="#e5b76e"><path d="m83 106 22 4-15 23z"/><path d="m171 118 22 2-12 23z"/><path d="m264 121 22-2-10 25z"/><path d="m354 111 22-4-7 24z"/><path d="m440 98 21-5-3 23z"/></g>
+<!-- three houses -->
+<g stroke="#6f7460" stroke-width="1.8" stroke-linejoin="round">
+<path d="M29 235L101 184 175 235v107H29z" fill="#ead1ac"/><path d="M17 239l84-65 85 65-12 7-73-54-70 54z" fill="#a46c6b"/><path d="M17 239l84-65 85 65-12 7-73-54-70 54z" fill="url(#roof)"/>
+<rect x="43" y="252" width="118" height="23" rx="2" fill="#f9e8ce"/><text x="102" y="268" text-anchor="middle" fill="#68725c" stroke="none" font-size="12" font-family="serif">新岁杂货铺</text>
+<path d="M43 276H162v13H43" fill="#a87072"/><path d="M58 276v13m25-13v13m25-13v13m25-13v13" stroke="#fcebcf" stroke-width="8"/>
+<rect x="43" y="294" width="45" height="34" rx="2" fill="#f2d99b"/><path d="M65 294v34M43 311h45" stroke="#866b51"/><rect x="105" y="293" width="42" height="49" rx="3" fill="#859076"/><path d="M127 293v49" stroke="#b7b89e"/><circle cx="137" cy="320" r="2" fill="#f3dfa1" stroke="none"/>
+<path d="M181 221L249 169 318 221v122H181z" fill="#e9dec2"/><path d="M171 223l78-67 79 67-11 7-68-55-67 55z" fill="#7d9a83"/><path d="M171 223l78-67 79 67-11 7-68-55-67 55z" fill="url(#roof)"/>
+<rect x="194" y="231" width="111" height="27" rx="3" fill="#fff1d2"/><text x="249" y="249" text-anchor="middle" fill="#607d68" stroke="none" font-size="13" font-family="serif">愿望花园</text>
+<path d="M197 271H301v58H197z" fill="#dfddaf"/><path d="M249 271v58M197 297h104" stroke="#91a18a"/>
+<path d="M218 325v-25m58 25v-25" stroke="#66896e" stroke-width="3"/><circle cx="218" cy="296" r="10" fill="#d58c8f" stroke="none"/><circle cx="276" cy="296" r="10" fill="#f2c971" stroke="none"/>
+<rect x="190" y="326" width="118" height="10" rx="2" fill="#a4775d"/>
+<path d="M325 235L398 187 473 235v108H325z" fill="#efd7bc"/><path d="M313 238l85-63 86 63-12 9-74-54-73 54z" fill="#bd9468"/><path d="M313 238l85-63 86 63-12 9-74-54-73 54z" fill="url(#roof)"/>
+<rect x="338" y="252" width="120" height="24" rx="3" fill="#f5ead6"/><text x="398" y="269" text-anchor="middle" fill="#8f6d52" stroke="none" font-size="12" font-family="serif">生日蛋糕铺</text>
+<rect x="338" y="286" width="50" height="44" rx="3" fill="#f0cd90"/><path d="M363 286v44M338 308h50" stroke="#946f50"/><rect x="404" y="286" width="47" height="57" rx="3" fill="#a57f7b"/><rect x="412" y="293" width="31" height="22" rx="2" fill="#f4e2c3"/><circle cx="437" cy="324" r="2" fill="#f4e2c3" stroke="none"/>
+</g>
+<g fill="#729277"><path d="M12 340l-5-61 22 34zm469 3 10-52-28 28z"/><ellipse cx="13" cy="337" rx="11" ry="23"/><ellipse cx="474" cy="341" rx="14" ry="24"/></g>
+<g fill="#c77a80"><circle cx="14" cy="324" r="5"/><circle cx="20" cy="337" r="4"/><circle cx="473" cy="326" r="5"/></g>
+
+<g fill="#b58356" opacity=".8"><circle cx="76" cy="365" r="2"/><circle cx="82" cy="370" r="1.5"/><circle cx="315" cy="390" r="2"/><circle cx="334" cy="383" r="1.5"/></g>
+</svg><div id="mapOverlay" hidden><button class="map-hotspot one" data-go="shop" aria-label="进新岁杂货铺"></button><button class="map-hotspot two" data-go="garden" aria-label="进愿望花园"></button><button class="map-hotspot three" data-go="craft" aria-label="进生日蛋糕铺"></button><button class="secret-sun" id="sunSecret" aria-label="看看太阳旁的小星星">✦</button></div><div class="seal">23岁<small>OPEN</small></div></div><p id="mapSecretNote" class="secret-note" hidden></p></div>
+</section>
+<div class="hero-footer" id="introFooter"><span>一份不需要排队的生日礼物</span><span>无需登录 · 约 3 分钟</span></div>
+<section id="shop" class="screen" hidden>
+<div class="scene-head"><div><p class="eyebrow">The little shop / 01</p><h2>新岁杂货铺</h2><p class="muted">挑三件日常小物，每一件都藏着给新一岁的祝愿。</p></div><div class="badge">01<small>SHOP</small></div></div>
+<div class="scene"><div class="shop-top"><div class="awning" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>给坨坨的祝愿小铺</h3><div class="serif">OPEN THE LITTLE DRAWERS</div></div><div class="coins" id="coins" aria-label="剩余金币"></div>
+<div class="cabinet" id="cabinet" aria-label="三个杂货抽屉"></div><p id="shopNotice" class="notice" aria-live="polite"></p>
+<div class="basket"><div class="basket-title"><span>我的纸袋</span><small>点击已选礼物可以放回去</small></div><div id="basketItems" class="basket-items"></div></div></div>
+<div class="actions"><button class="secondary" data-back="map">← 回小街</button><button id="shopNext" class="primary" disabled>装好纸袋，回小街 →</button></div></section>
+<section class="screen" id="garden" hidden>
+  <div class="scene-head"><div><p class="eyebrow">Stop 02 / Garden of wishes</p><h2>愿望花园</h2><p class="muted">在自己的小花圃里种一片春天。花长在哪里，都由你决定。</p></div><div class="badge">02<small>GARDEN</small></div></div>
+  <div class="scene garden-scene">
+    <div class="garden-sign"><span>✿ &nbsp; Tuotuo 的小花圃</span><span id="gardenCount">0 / 24 株</span></div>
+    <div class="garden-field">
+      <svg id="gardenBoard" viewBox="0 0 600 340" role="group" aria-label="可自由种植的花园" tabindex="0"></svg>
+      <button id="gardenWater" type="button" aria-label="给花园浇水" title="给花园浇水">♒ 浇水</button>
+    </div>
+    <div class="garden-toolbox">
+      <div class="garden-palette-head"><span>挑一颗种子</span><small>点土壤种下 · 浇水开花</small></div>
+      <div class="garden-seeds" id="gardenSeeds" role="group" aria-label="选择种子"></div>
+      <div class="garden-tools"><button type="button" id="gardenUndo" disabled>↶ 撤销</button><button type="button" id="gardenRemove" disabled>摘掉选中花朵</button><button type="button" id="gardenClear" disabled>清空</button></div>
+      <p id="gardenHint" class="garden-hint" aria-live="polite">点一处空土，种下你的第一株幼苗。</p>
+    </div>
+  </div>
+  <div class="actions"><button class="secondary" data-back="map">← 回到街上</button><button class="primary" id="gardenDone" disabled>留住这片花园 ✓</button></div>
+</section>
+
+<section class="screen" id="craft" hidden>
+  <div class="cake-heading"><div><p class="eyebrow">03 / LA PÂTISSERIE</p><h2>为今天烤一只蛋糕</h2><p class="muted">今天你来当点心师。选一口喜欢的味道，再把小小的愿望放上去。</p></div><button type="button" class="secondary cake-back" data-back="map">← 回到小街</button></div>
+  <div class="cake-workshop">
+    <div class="cake-board">
+      <div class="cake-board-label"><span>今日特制 · TUOTUO</span><span id="cakeTicket">01</span></div>
+      <div id="cakeCanvas" class="cake-canvas" role="group" aria-label="蛋糕装饰区域"></div>
+      <div class="cake-wish"><div class="cake-ritual"><button type="button" id="cakeAddCandle">＋ 放蜡烛</button><button type="button" id="cakeLight">点亮蜡烛</button><button type="button" id="cakeBlow" disabled>许愿 · 吹蜡烛</button></div><small id="cakeWishHint">先请一根小蜡烛上场。</small></div>
+      <p id="cakeHint" class="cake-hint" aria-live="polite">轻点蛋糕即可添加，按住已有装饰拖动；密集时用自动找空位。</p>
+      <div class="cake-tools"><button id="cakeUndo" type="button">↶ 撤回</button><button id="cakeClear" type="button">重摆</button><button id="cakeCenter" type="button">自动找空位</button></div>
+    </div>
+    <div class="cake-controls"><div class="mobile-cake-tabs" role="tablist" aria-label="蛋糕装饰选项"><button type="button" role="tab" data-cake-tab="flavor" aria-selected="false">口味</button><button type="button" role="tab" data-cake-tab="icing" aria-selected="false">奶油色</button><button type="button" role="tab" data-cake-tab="side" aria-selected="false">侧面</button><button type="button" role="tab" data-cake-tab="toppings" aria-selected="true">装饰</button></div>
+      <fieldset data-cake-panel="flavor"><legend><span>01</span> 今天的夹心</legend><div id="cakeFlavors" class="cake-options"></div></fieldset>
+      <fieldset data-cake-panel="icing"><legend><span>02</span> 奶油的颜色</legend><div id="cakeIcings" class="cake-options cake-icing"></div></fieldset>
+      <fieldset data-cake-panel="side"><legend><span>03</span> 侧面裱花</legend><div id="cakeSides" class="cake-options cake-sides"></div></fieldset><fieldset class="mobile-active" data-cake-panel="toppings"><legend><span>04</span> 自由装点 · 18 种</legend><div id="cakeToppings" class="cake-options cake-toppings"></div><small>轻点可添加，即使点到已有装饰也能继续摆放。最多 48 件。<span class="cake-scroll-hint">左右滑动查看更多。</span></small></fieldset>
+      
+    </div>
+  </div>
+  <div class="cake-footer"><span id="cakeStatus">这只蛋糕只有今天才有。</span><button type="button" id="cakeDone" class="primary" disabled>收好我的蛋糕 →</button></div>
+</section>
+
+<section class="screen" id="final" hidden>
+<div class="final-head"><p class="eyebrow">Special delivery · December 28</p><h2 id="finalHeading">礼物已经装好啦</h2><p id="finalSub" class="muted">打开你亲手收集的小小生日礼盒。</p></div>
+<div class="gift-scene" id="giftScene"><span class="sparkle" style="left:13%;top:29%">✦</span><span class="sparkle" style="right:16%;top:19%;animation-delay:.5s">✧</span><span class="sparkle" style="right:12%;bottom:22%;animation-delay:.8s">✦</span><span class="sparkle" style="left:17%;bottom:15%;animation-delay:1s">✧</span><button class="gift" id="openGift" aria-label="打开生日礼物"><svg viewBox="0 0 240 205" role="img" aria-label="带蝴蝶结的礼盒"><g stroke="#805f52" stroke-width="1.6" stroke-linejoin="round"><path d="M29 78L120 47 212 78 120 110Z" fill="#edc1af"/><path d="M29 78v90l91 29v-87z" fill="#d7978e"/><path d="M120 110l92-32v90l-92 29z" fill="#c8827e"/><path d="M22 65l98-32 98 32v25l-98 33-98-33z" fill="#efc6b1"/><path d="M22 65l98 34 98-34-98-32z" fill="#ffe6c5"/><path d="M103 104l32 10v78l-15 5-17-5z" fill="#d8b775" stroke="none"/><path d="M104 60l31 10 46-15-29-10zM84 45l96 33-22 8-96-34z" fill="#d8b775" stroke="none"/><path d="M120 68c-56-2-80-50-43-48 20 1 35 22 43 48zm0 0c55-2 78-50 41-48-19 1-32 22-41 48z" fill="#bc8e52"/><path d="M120 63c-30-12-36-26-43-29m43 29c30-12 35-26 41-29" fill="none" stroke="#e9cb88" stroke-width="5"/><path d="M120 68l-21 51 23-8 11 9 4-47" fill="#d6b171"/><ellipse cx="120" cy="65" rx="15" ry="12" fill="#d9b772"/></g></svg><span class="gift-label">轻轻打开</span></button></div>
+<div class="final-card" id="finalCard" hidden><div class="final-title"><p class="eyebrow">Birthday collection · No. 1228</p><h2>坨坨，生日快乐！</h2><p>THIS LITTLE WORLD IS YOURS.</p></div><div class="treasures"><div class="treasure gift-items"><div class="icons" id="finalItems"></div><h3 id="itemWishHeading">来自杂货铺的祝愿</h3></div><div class="treasure collection-art"><div class="collection-image" id="finalFlowers"></div><div class="collection-subtitle" aria-hidden="true"></div><h3 id="finalGardenHeading">你的小花园</h3></div><div class="treasure collection-art" id="finalCraft"></div></div><div class="note"><div class="salute">亲爱的坨坨：</div><p>生日快乐！虽然我们不能经常见面，但希望你打开这条小街的时候，也能感受到这一份专门留给你的心意。</p><p id="personalWish"></p><p>新的一岁还有很多日子没拆封，希望你在每个平凡的日子里，都能找到一点值得期待的东西。生日快乐，坨坨。</p><div class="sign">From me · 12.28</div></div></div>
+<div class="after-actions" id="finalActions" hidden><button class="secondary" id="again">再逛一次小街 ↻</button><button class="secondary" id="returnStreet">回去修改收藏</button><button class="primary" id="saveCard">保存我的生日收藏 ↓</button></div>
+<p class="station-note" id="saveMessage" aria-live="polite"></p><div id="previewBox" hidden style="max-width:360px;margin:16px auto 0;text-align:center"><img id="previewImage" alt="Tuotuo 的专属生日收藏图" style="display:block;width:100%;border:1px solid #c9b38d;border-radius:8px;margin-bottom:12px"><a id="downloadImage" download="Tuotuo-生日收藏.png" style="color:#304c43;font-size:14px;padding:10px;display:inline-block">下载 PNG 图片 ↓</a></div>
+</section>
+</main><footer><span>MADE FOR TUOTUO · 12.28</span><span>所有选择仅留在此设备</span></footer></div>
+<script>
+(function(){
+'use strict';
+const types=[
+ {name:'雏菊',wish:'自由',c:'#f7e5b2',line:'#b8a06c',kind:0},
+ {name:'郁金香',wish:'热爱',c:'#d58e9c',line:'#af6675',kind:1},
+ {name:'蓝铃花',wish:'安宁',c:'#a6b9d8',line:'#728aab',kind:2},
+ {name:'向日葵',wish:'晴朗',c:'#e7b955',line:'#b18a4b',kind:3},
+ {name:'薰衣草',wish:'好运',c:'#b9a3cc',line:'#8d759f',kind:4}
+];
+const max=24, W=600,H=340;
+let flowers=[], history=[], seed=0, selected=null, nextId=1, notify=()=>{}, initialized=false, drag=null, watering=false, waterTimer=null, butterfly=false, growing=new Set(), waterMessage="";
+const el=id=>document.getElementById(id), clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+const snapshot=()=>flowers.map(f=>({...f}));
+function before(){history.push(snapshot());if(history.length>30)history.shift()}
+function changed(){try{localStorage.setItem("tuotuoGardenV14Trial",JSON.stringify({flowers,seed,nextId}))}catch(e){}render();notify()}
+function flowerDefs(){
+ const mixes=(hex,other,t)=>'#'+[1,3,5].map(i=>Math.round(parseInt(hex.slice(i,i+2),16)*(1-t)+parseInt(other.slice(i,i+2),16)*t).toString(16).padStart(2,'0')).join('');
+ const petals=types.map(t=>`<linearGradient id="gdnPetal${t.kind}" x1="12%" y1="4%" x2="76%" y2="96%"><stop stop-color="${mixes(t.c,'#fff9dd',.60)}"/><stop offset=".33" stop-color="${mixes(t.c,'#fff4d6',.24)}"/><stop offset=".65" stop-color="${t.c}"/><stop offset="1" stop-color="${mixes(t.line,'#865f55',.18)}"/></linearGradient>`).join('');
+ return `<defs>${petals}<linearGradient id="gdnLeaf2" x1="12%" y1="0%" x2="80%" y2="100%"><stop stop-color="#ced8a1"/><stop offset=".34" stop-color="#8eae74"/><stop offset=".55" stop-color="#779a66"/><stop offset="1" stop-color="#567a58"/></linearGradient><linearGradient id="gdnLeafR" x1="86%" y1="0%" x2="11%" y2="100%"><stop stop-color="#c3d1a0"/><stop offset=".43" stop-color="#92b07a"/><stop offset="1" stop-color="#638457"/></linearGradient><radialGradient id="gdnGoldCore" cx="32%" cy="26%" r="80%"><stop stop-color="#f8d98a"/><stop offset=".52" stop-color="#d6a953"/><stop offset="1" stop-color="#a67c3d"/></radialGradient><radialGradient id="gdnBrownCore" cx="32%" cy="25%" r="80%"><stop stop-color="#b88b50"/><stop offset=".5" stop-color="#966b3e"/><stop offset="1" stop-color="#694b36"/></radialGradient></defs>`;
+}
+function petals(t,n,r=13){return Array.from({length:n},(_,i)=>{
+ const angle=360*i/n+(i%3-1)*3,tip=r+12,end=r+2,outline=`M0-3C-7-10-10-${tip-2}-2-${tip}C5-${tip+3} 11-${end} 0-3Z`;
+ return `<g transform="rotate(${angle})"><path d="${outline}" fill="url(#gdnPetal${t.kind})" stroke="${t.line}" stroke-opacity=".59" stroke-width=".65"/><path d="M0-4Q-8-${r+5}-2-${tip}Q-6-${r+7}-4-${r-2}Q-1-${r/2} 0-4Z" fill="#fff7da" opacity="${i%3===0?.34:.18}"/><path d="M0-4Q6-${r} 5-${r+6}Q10-${r-1} 0-4Z" fill="${t.line}" opacity=".18"/></g>`
+ }).join('')}
+function flowerShape(type){
+ const t=types[type]||types[0], pigment='url(#gdnPetal'+t.kind+')', stem='<path d="M0 0Q-4-24 0-54" stroke="#577552" stroke-width="2.7" stroke-linecap="round" fill="none"/><path d="M-.7-2Q-4-25-.6-51" stroke="#a9be8e" stroke-width=".72" stroke-linecap="round" fill="none"/><path d="M-1-15Q-16-17-28-31Q-28-12-1-15" stroke="#6b8d63" fill="url(#gdnLeaf2)" stroke-width=".65"/><path d="M0-25Q14-32 27-40Q29-23 0-25" stroke="#6b8d63" fill="url(#gdnLeafR)" stroke-width=".65"/><path d="M-1-15Q-12-20-28-31Q-19-16-1-15M0-25Q16-33 27-40Q14-24 0-25" fill="#597c58" opacity=".20"/><path d="M-1-15Q-15-19-25-27M0-25Q15-31 25-36" stroke="#e2e4b3" stroke-width=".74" stroke-opacity=".74" fill="none"/><path d="M-15-21l1-7M-10-19l-7 2M10-29l1-6M15-32l7 3" stroke="#d2dda0" stroke-width=".55" stroke-opacity=".52" fill="none"/>';
+ let bloom='';
+ if(t.kind===0||t.kind===3)bloom=`<g transform="translate(0 -60)">${petals(t,t.kind===3?10:8,t.kind===3?16:12)}<circle cx=".8" cy="1.3" r="${t.kind===3?11.6:7.6}" fill="${t.line}" opacity=".35"/><circle r="${t.kind===3?11:7}" fill="url(#${t.kind===3?'gdnBrownCore':'gdnGoldCore'})" stroke="${t.line}" stroke-opacity=".62" stroke-width=".8"/>${Array.from({length:t.kind===3?17:9},(_,j)=>{const a=j*2.4,r=t.kind===3?8*Math.sqrt((j+1)/17):4.5*Math.sqrt((j+1)/9),x=(Math.cos(a)*r).toFixed(1),y=(Math.sin(a)*r).toFixed(1);return '<circle cx="'+x+'" cy="'+y+'" r="1.15" fill="'+(t.kind===3?'#6e4d34':'#a37c40')+'" opacity=".58"/><circle cx="'+(Number(x)-.3)+'" cy="'+(Number(y)-.3)+'" r=".69" fill="#f9e3aa" opacity=".72"/>'}).join('')}</g>`;
+ if(t.kind===1)bloom=`<g transform="translate(0 -47)"><path d="M0 4Q-24-4-21-23L-9-15Q-4-31 0-26Q5-29 10-16L23-23Q24-4 0 4Z" fill="${pigment}" stroke="${t.line}" stroke-opacity=".72" stroke-width="1"/><path d="M0 4Q-18-1-21-23Q-6-20 0 4Z" fill="${t.line}" opacity=".23"/><path d="M0 4Q9-15 23-23Q24-4 0 4Z" fill="${pigment}" stroke="${t.line}" stroke-opacity=".43" stroke-width=".8"/><path d="M0 4Q-5-12-9-15Q1-7 4-4Q6-13 11-17Q9-1 0 4Z" fill="#f5b2ba" opacity=".28"/><path d="M-16-19Q-9-12-6-5Q-12-9-16-19Z" fill="#fff0dd" opacity=".38"/></g>`;
+ if(t.kind===2)bloom=`<g stroke="${t.line}" stroke-width=".85" stroke-opacity=".7" fill="${pigment}"><path d="M0-52Q-16-77-28-64L-21-47Q-14-51-9-46Q-8-56 0-52Z"/><path d="M0-53Q11-79 23-66L24-48Q18-51 12-47Q10-55 0-53Z"/><path d="M-21-47Q-14-56-9-46Q-12-40-21-47M24-48Q17-55 12-47Q19-42 24-48" fill="#667eaa"/><path d="M0-42Q-7-66 5-66Q19-66 16-54L10-42Q5-47 0-42Z"/><path d="M0-42Q6-50 10-42Q6-37 0-42" fill="#697fa9"/><path d="M-25-64Q-17-66-12-54Q-15-59-25-64M16-68Q12-66 10-54Q17-61 16-68M4-64Q-1-57 3-46Q3-55 4-64" fill="#eef0e9" stroke="none" opacity=".48"/></g>`;
+ if(t.kind===4)bloom=`<g transform="translate(0 -53)" fill="${pigment}" stroke="${t.line}" stroke-opacity=".7" stroke-width=".6"><path d="M0 5V-29" stroke="#6c815b" stroke-width="1.5"/>${Array.from({length:5},(_,i)=>[-1,1].map(side=>`<ellipse cx="${side*(4+i*.85)}" cy="${-25+i*6}" rx="${2.4+i*.4}" ry="5.5" transform="rotate(${side*36} ${side*(4+i*.85)} ${-25+i*6})"/>`).join('')).join('')}<path d="M0-28Q-6-34 0-38Q6-34 0-28Z" fill="#d7c6e1"/></g>`;
+ return stem+bloom;
+}
+function sproutShape(type){
+ const t=types[type]||types[0];return `<path d="M0 0Q-3-13 0-26" stroke="#65846b" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M0-8Q-18-21-19-10Q-10-5 0-8M0-15Q18-28 20-18Q11-13 0-15" stroke="#6e9170" fill="#9fba8e" stroke-width="1.1"/><path d="M0-25Q-10-37-5-41Q0-43 0-37Q5-45 10-37Q7-30 0-25Z" fill="${t.c}" stroke="${t.line}" stroke-width="1.2"/><path d="M0-25Q-6-31-10-32M0-25Q6-30 9-32" stroke="#71906c" fill="none" stroke-width="1.3" stroke-linecap="round"/>`;
+}
+function detailShape(type){
+ const t=types[type]||types[0];return `<path d="M-1-14Q-22-39-28-23M0-25Q16-38 27-31" fill="none" stroke="#dbe8bb" stroke-width=".8" opacity=".8"/><path d="M0-8Q13-26 16-42" stroke="#698b6c" stroke-width="1.2" fill="none"/><path d="M16-40q-5-8-1-12q4 1 5 5q4-3 6-1q-1 6-10 8z" fill="${t.c}" stroke="${t.line}" stroke-width=".9"/><g fill="#fff8d7" stroke="#b0a166" stroke-width=".3"><path d="M-30-62l1.6 3.9 4 1.6-4 1.6-1.6 3.9-1.6-3.9-4-1.6 4-1.6Z"/><circle cx="28" cy="-66" r="1.8"/></g>`;
+}
+function flower(f,interactive){
+ const stage=f.stage||0, scale=.78+(f.y-150)/680, grown=stage===2, body=stage===0?sproutShape(f.type):flowerShape(f.type)+(grown?detailShape(f.type):'');
+ return `<g transform="translate(${f.x} ${f.y})" ${interactive?'class="garden-move" data-flower="'+f.id+'" role="button" aria-label="'+types[f.type].name+(stage===0?'幼苗':grown?'盛开':'开花')+'" tabindex="0"':''}><ellipse cy="1" rx="${stage===0?11:16}" ry="4.5" fill="#927c63" opacity=".31"/>${interactive&&selected===f.id?'<ellipse cy="-1" rx="18" ry="9" fill="none" stroke="#537b68" stroke-width="2" stroke-dasharray="4 3"/>':''}<g transform="scale(${scale*(grown?1.1:1)})"><g ${interactive&&growing.has(f.id)?'class="garden-grow"':''}>${body}</g></g>${interactive?'<rect x="-12" y="-13" width="24" height="22" rx="9" fill="transparent"/>':''}</g>`;
+}
+function landscape(){
+ const leaf=(x,y,ang,sz,fill)=>`<g transform="translate(${x} ${y}) rotate(${ang}) scale(${sz})"><path d="M0 0Q-9-8 0-21Q11-9 0 0Z" fill="${fill}"/><path d="M0-1V-16" stroke="#f3e8b3" stroke-width=".6" opacity=".39"/></g>`;
+ const sprigs=[[21,123,-8,.91],[46,124,-19,.78],[72,113,11,.84],[532,121,-6,.82],[562,126,8,1],[578,148,17,.68],[7,302,-14,.8],[15,325,-6,.63],[583,303,13,.85],[593,326,12,.64]];
+ const branches=sprigs.map(([x,y,ang,size],j)=>`<g transform="translate(${x} ${y}) rotate(${ang}) scale(${size})"><path d="M0 0Q-5-34 4-62M-1-20Q-12-28-14-37M1-33Q16-42 17-50" fill="none" stroke="#77906a" stroke-width="1.4" stroke-linecap="round"/>${leaf(-14,-36,-53,.72,'#91a879')}${leaf(17,-50,51,.73,'#a7b884')}${leaf(-2,-17,-40,.85,'#829b72')}${leaf(1,-28,34,.74,'#b0bc8b')}${leaf(1,-43,-24,.82,'#9bae78')}${leaf(4,-58,12,.75,'#b5c391')}${j%3===0?'<circle cx="4" cy="-66" r="2.1" fill="#f1d49c"/>':''}</g>`).join('');
+ const tree=(x,y,sc)=>`<g transform="translate(${x} ${y}) scale(${sc})" opacity=".76"><path d="M0 0Q-3-35 2-67M-1-22Q-17-37-27-53M-1-34Q18-43 29-69M-12-34L-35-43M14-49L37-54" stroke="#a58a65" stroke-width="1.5" fill="none" stroke-linecap="round"/>${Array.from({length:15},(_,i)=>{const a=i*2.4,r=11+((i*13)%29),lx=Math.cos(a)*r,ly=-49+Math.sin(a)*r*.67;return leaf(lx.toFixed(1),ly.toFixed(1),i*137%360,.7+(i%3)*.15,['#a9b57f','#bbc895','#8da774','#d0d29a'][i%4])}).join('')}</g>`;
+ const flecks=Array.from({length:34},(_,i)=>{const x=43+(i*73)%515,y=164+(i*47)%144;return `<path d="M${x} ${y}l${2+i%5} ${(i%3)-1}" stroke="${i%2?'#9d7953':'#f5e4c0'}" opacity=".27" stroke-linecap="round" stroke-width=".85"/>`}).join('');
+ return flowerDefs()+`<defs><linearGradient id="gdnSky" x1="0%" y1="0%" x2="20%" y2="100%"><stop stop-color="#fcf1d9"/><stop offset=".7" stop-color="#e7ebcf"/><stop offset="1" stop-color="#c3d3aa"/></linearGradient><radialGradient id="gdnGlow"><stop stop-color="#fff8d7" stop-opacity=".97"/><stop offset=".34" stop-color="#fbe8b0" stop-opacity=".66"/><stop offset="1" stop-color="#f3dfb5" stop-opacity="0"/></radialGradient><linearGradient id="gdnFar" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#b6cda4"/><stop offset="1" stop-color="#9cb28e"/></linearGradient><linearGradient id="gdnGrass" x1="0%" y1="0%" x2="20%" y2="100%"><stop stop-color="#c7d6a8"/><stop offset="1" stop-color="#aebf8a"/></linearGradient><linearGradient id="gdnSoil" x1="0%" y1="0%" x2="10%" y2="100%"><stop stop-color="#ecd4b1"/><stop offset=".45" stop-color="#d9bb96"/><stop offset="1" stop-color="#c8a87d"/></linearGradient><linearGradient id="gdnShine" x1="0%" y1="0%" x2="70%" y2="100%"><stop stop-color="#fff7d7" stop-opacity=".28"/><stop offset="1" stop-color="#fff7d7" stop-opacity="0"/></linearGradient></defs>
+ <rect width="600" height="340" fill="url(#gdnSky)"/><circle cx="490" cy="42" r="119" fill="url(#gdnGlow)"/><circle cx="490" cy="42" r="25" fill="#fff3c8" opacity=".9"/>
+ <path d="M0 103Q80 65 166 96Q247 43 337 91Q426 51 600 93V169H0Z" fill="#d1d6b3"/><path d="M0 118Q89 58 220 107Q309 62 405 96Q493 63 600 116V177H0Z" fill="url(#gdnFar)"/>
+ <path d="M0 145Q141 105 263 142Q435 103 600 134V190H0Z" fill="#9fb78a"/><path d="M0 158Q142 122 293 151Q456 124 600 146V340H0Z" fill="url(#gdnGrass)"/>
+ <g opacity=".53">${tree(140,143,.77)}${tree(190,144,.61)}${tree(421,145,.78)}${tree(463,144,.56)}</g>
+ <path d="M28 198Q1 169 97 151Q222 139 383 155Q552 144 578 193V301Q586 325 517 330H72Q12 326 23 302Z" fill="#8b9b70" opacity=".42" transform="translate(0 3)"/>
+ <path d="M28 199Q0 169 96 150Q237 138 382 155Q552 146 577 191V302Q586 323 517 328H72Q17 326 23 302Z" fill="url(#gdnSoil)" stroke="#a88c6d" stroke-width="1.55"/>
+ <path d="M35 199Q10 173 98 158Q236 146 382 163Q548 155 568 196V301Q578 316 517 320H74Q26 320 31 302Z" fill="none" stroke="#f9e4bc" stroke-width="1.3" opacity=".7"/>${flecks}
+ <path d="M35 237Q160 219 306 238T563 226M35 282Q187 268 326 281T560 274" fill="none" stroke="#ae8d62" opacity=".14" stroke-width="1" stroke-dasharray="3 10"/>
+ <path d="M405 0L499 0L347 328H248Z" fill="url(#gdnShine)" opacity=".8"/><path d="M498 0L537 0L448 328H402Z" fill="url(#gdnShine)" opacity=".5"/>
+ <path d="M0 326Q100 312 158 330T360 330T600 324V340H0Z" fill="#b2c495"/><path d="M0 339Q60 326 117 333T278 338T460 332T600 337V340H0Z" fill="#879e71" opacity=".6"/>
+ ${branches}<g fill="#fff5d4" opacity=".72"><circle cx="71" cy="111" r="1.7"/><circle cx="104" cy="67" r="1.1"/><circle cx="169" cy="83" r="1.9"/><circle cx="278" cy="39" r="1.4"/><circle cx="386" cy="108" r="1.8"/><circle cx="538" cy="74" r="2.1"/><circle cx="505" cy="117" r="1.1"/><circle cx="63" cy="308" r="1.1"/></g>`;
+}
+function wings(){return '<g transform="translate(413 107)"><g class="garden-butterfly" data-butterfly="true"><path d="M0 3Q-30-22-22 0Q-12 19 0 3Q30-22 22 0Q12 19 0 3Z" fill="#efd6a8" stroke="#b89470" stroke-width="1.6"/><path d="M0 1v10m0-10-5-6m5 6 5-6" stroke="#7b7459" fill="none" stroke-linecap="round" stroke-width="1.25"/><circle cx="-9" cy="0" r="2" fill="#c79383"/><circle cx="9" cy="0" r="2" fill="#c79383"/></g></g>'}
+function drops(){return '<g class="garden-drops" stroke="#78a7bf" stroke-width="2.8" stroke-linecap="round">'+Array.from({length:34},(_,i)=>{const x=40+(i*67)%520,y=95+(i*83)%190;return '<path d="M'+x+' '+y+'l-4 10"/>'}).join('')+'</g>'}
+function scene(interactive){return landscape()+[...flowers].sort((a,b)=>a.y-b.y).map(f=>flower(f,interactive)).join('')+(flowers.some(f=>f.stage===2)||flowers.filter(f=>f.stage>=1).length>=3?wings():'')+(interactive&&watering?drops():'')}
+function getSVG(){return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="你种下的愿望花园">'+scene(false)+'</svg>'}
+function getLabel(){return flowers.length?flowers.length+'朵花 · '+[...new Set(flowers.map(f=>types[f.type].wish))].join('、'):'还未种下花朵'}
+function isDone(){return flowers.length>0}
+function render(){
+ const board=el('gardenBoard');if(!board)return;
+ board.innerHTML=scene(true);el('gardenCount').textContent=flowers.length+' / '+max+' 株';el('gardenDone').disabled=!isDone();el('gardenUndo').disabled=!history.length;el('gardenRemove').disabled=selected==null;el('gardenClear').disabled=!flowers.length;
+ if(el('gardenSeeds'))el('gardenSeeds').innerHTML=types.map((t,i)=>`<button class="garden-seed" type="button" data-seed="${i}" aria-pressed="${seed===i}" aria-label="${t.name}，${t.wish}"><svg viewBox="-29 -92 58 97" aria-hidden="true">${flowerDefs()}${flowerShape(i)}</svg><strong>${t.name}</strong><small>${t.wish}</small></button>`).join('');
+ const seedlings=flowers.filter(f=>f.stage===0).length, blooms=flowers.filter(f=>f.stage===1).length;
+ el('gardenHint').textContent=waterMessage||(selected!=null?'拖动这株花调整位置，或把它摘掉。':seedlings?'还有 '+seedlings+' 株幼苗，浇水就能看见花苞绽开。':blooms?'再浇一次水，花会开得更盛，还有小蝴蝶来访。':flowers.length===max?'花圃已经满了。拖动花朵还能改变布局。':flowers.length?'花园盛开啦，还可以种下更多花。':'点一处空土，种下你的第一株幼苗。');
+}
+function point(e){const board=el('gardenBoard'),r=board.getBoundingClientRect();return{x:(e.clientX-r.left)*W/r.width,y:(e.clientY-r.top)*H/r.height}}
+function bounded(p){return{x:Math.round(clamp(p.x,35,565)),y:Math.round(clamp(p.y,157,312))}}
+function plant(p){
+ if(flowers.length===max){el('gardenHint').textContent='花圃已满，先摘掉一朵吧。';return}
+ before();waterMessage='';flowers.push({...bounded(p),type:seed,id:nextId++,stage:0});selected=null;changed()
+}
+function init(callback){
+ if(typeof callback==='function')notify=callback; if(initialized){render();return} const board=el('gardenBoard');if(!board)return;initialized=true;try{const s=JSON.parse(localStorage.getItem("tuotuoGardenV14Trial"));if(s&&Array.isArray(s.flowers)&&s.flowers.length<=max&&s.flowers.every(f=>Number.isInteger(f.id)&&Number.isFinite(f.x)&&Number.isFinite(f.y)&&types[f.type])){flowers=s.flowers.map(f=>({...bounded(f),id:f.id,type:f.type,stage:Number.isInteger(f.stage)?clamp(f.stage,0,2):1}));seed=types[s.seed]?s.seed:0;nextId=Math.max(1,...flowers.map(f=>f.id+1));}}catch(e){}
+ el('gardenSeeds').addEventListener('click',e=>{const b=e.target.closest('[data-seed]');if(b){seed=Number(b.dataset.seed);selected=null;waterMessage='';render()}});
+ board.addEventListener('pointerdown',e=>{if(e.button!==0)return;const p=point(e),b=e.target.closest('[data-butterfly]');if(b){butterfly=!butterfly;el('gardenHint').textContent='一只小蝴蝶来赴约啦。';return}const hit=e.target.closest('[data-flower]');if(hit){waterMessage='';selected=Number(hit.dataset.flower);const f=flowers.find(f=>f.id===selected);drag={id:f.id,old:snapshot(),dx:f.x-p.x,dy:f.y-p.y,x:p.x,y:p.y,move:false};board.setPointerCapture(e.pointerId);render()}else if(p.y>=147&&p.y<=325){drag={plant:true,x:p.x,y:p.y};board.setPointerCapture(e.pointerId)}})
+ board.addEventListener('pointermove',e=>{if(!drag||drag.plant)return;const p=point(e);if(Math.hypot(p.x-drag.x,p.y-drag.y)>3)drag.move=true;if(drag.move){Object.assign(flowers.find(f=>f.id===drag.id),bounded({x:p.x+drag.dx,y:p.y+drag.dy}));board.innerHTML=scene(true)}})
+ board.addEventListener('pointerup',e=>{if(!drag)return;const d=drag;drag=null;if(board.hasPointerCapture(e.pointerId))board.releasePointerCapture(e.pointerId);if(d.plant){const p=point(e);if(Math.hypot(p.x-d.x,p.y-d.y)<15)plant(p)}else if(d.move){history.push(d.old);changed()}else render()})
+ board.addEventListener('pointercancel',()=>{if(drag&&!drag.plant&&drag.move)flowers=drag.old;drag=null;render()})
+ board.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();const f=e.target.closest('[data-flower]');if(f){selected=+f.dataset.flower;render()}else plant({x:80+(flowers.length*91)%440,y:190+(flowers.length*37)%105})}})
+ el('gardenUndo').addEventListener('click',()=>{if(history.length){waterMessage='';growing.clear();flowers=history.pop();selected=null;changed()}})
+ el('gardenRemove').addEventListener('click',()=>{if(selected!=null){before();waterMessage='';flowers=flowers.filter(f=>f.id!==selected);selected=null;changed()}})
+ el('gardenClear').addEventListener('click',()=>{if(flowers.length){before();waterMessage='';flowers=[];selected=null;changed()}})
+ el('gardenWater').addEventListener('click',()=>{
+   if(watering)return;
+   const seeds=flowers.filter(f=>f.stage===0).length, young=flowers.filter(f=>f.stage===1).length;
+   watering=true;growing.clear();waterMessage=flowers.length?'滴答滴答，花儿在喝水……':'土壤湿润了，试试种颗种子。';render();
+   clearTimeout(waterTimer);waterTimer=setTimeout(()=>{
+      if(seeds||young){before();flowers.forEach(f=>{if(f.stage<2){f.stage++;growing.add(f.id)}})}
+      watering=false;
+      waterMessage=seeds?seeds+' 株花苞绽开啦！再浇一次水，会开得更盛。':young?young+' 株花开得更饱满，还有新的小花苞与蝴蝶。':flowers.length?'都喝饱了。已经盛开的花会继续陪着你。':'点一处空土种花吧。';
+      changed();waterTimer=setTimeout(()=>{growing.clear();waterMessage='';render()},2500);
+   },650);
+ })
+ render()
+}
+function reset(){flowers=[];history=[];seed=0;selected=null;nextId=1;drag=null;clearTimeout(waterTimer);watering=false;waterMessage='';growing.clear();changed()}
+function getWishHeading(){const w=[...new Set(flowers.map(f=>types[f.type].wish))];return w.length?'充满'+(w.length===1?w[0]:w.slice(0,-1).join('、')+'与'+w[w.length-1])+'的小花园':'你的小花园'}
+window.GardenShop={init,render,getSVG,getLabel,getWishHeading,isDone,reset}
+})();
+
+(function(){
+  'use strict';
+  var $=function(id){return document.getElementById(id);};
+  var flavors=[{name:'草莓夹心',sponge:'#f0d8ae',filling:'#e5a0aa',edge:'#c88794'},{name:'香草奶油',sponge:'#f2deb6',filling:'#fff5ce',edge:'#d1b77f'},{name:'可可奶油',sponge:'#cda589',filling:'#9b6952',edge:'#87604b'}];
+  var icings=[{name:'奶油白',color:'#fff6e6',side:'#f9ebd6',line:'#cdbba0'},{name:'蜜桃粉',color:'#f9dedd',side:'#f2c9c6',line:'#d6a8a2'},{name:'抹茶绿',color:'#c9dca8',side:'#b4ca8f',line:'#94aa73'},{name:'海盐牛奶蓝',color:'#e5f5fc',side:'#d8edf6',line:'#afcdd9'}];
+  var sideStyles=[{name:'平滑奶油',id:'plain'},{name:'珍珠边',id:'pearl'},{name:'贝壳裱花',id:'ribbon'},{name:'玫瑰花瓣',id:'rose'},{name:'蕾丝花边',id:'lace'},{name:'露出夹心',id:'filling'}];
+  var toppings=[{id:'berry',name:'草莓'},{id:'leaf',name:'薄荷'},{id:'star',name:'糖星星'},{id:'cream',name:'奶油坨'},{id:'cherry',name:'樱桃'},{id:'candle',name:'小蜡烛'},{id:'blueberry',name:'蓝莓'},{id:'raspberry',name:'覆盆子'},{id:'peach',name:'桃子'},{id:'lemon',name:'柠檬片'},{id:'heart',name:'糖果心'},{id:'flower',name:'小雏菊'},{id:'macaron',name:'马卡龙'},{id:'pearl',name:'糖珍珠'},{id:'apple',name:'红苹果'},{id:'camera37',name:'三月七相机'},{id:'march37',name:'三月七糖偶'},{id:'lingCookie',name:'灵超饼干'}];
+  var defaults=function(){return {flavor:0,icing:0,side:'pearl',selected:'berry',items:[],lit:false,done:false};};
+  var state=defaults(),history=[],onChange=function(){},drag=null,smoke=false,initialized=false;
+  function valid(s){return s&&Number.isInteger(s.flavor)&&flavors[s.flavor]&&Number.isInteger(s.icing)&&icings[s.icing]&&toppings.some(function(t){return t.id===s.selected;})&&Array.isArray(s.items)&&s.items.length<=48&&s.items.every(function(i){return i&&Number.isFinite(i.x)&&Number.isFinite(i.y)&&toppings.some(function(t){return t.id===i.type;});});}
+  function restore(){try{var s=JSON.parse(localStorage.getItem('tuotuoCakeV14Trial'));if(valid(s)){state=Object.assign(defaults(),s);if(!sideStyles.some(function(v){return v.id===state.side;}))state.side='pearl';}}catch(e){}}
+  function save(){try{localStorage.setItem('tuotuoCakeV14Trial',JSON.stringify(state));}catch(e){}onChange();}
+  function checkpoint(){history.push(JSON.stringify(state));if(history.length>40)history.shift();}
+  function mutate(fn){checkpoint();fn();render();save();}
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+  function piece(type,lit,blown){
+    if(type==='berry')return '<ellipse cx="1" cy="3" rx="10" ry="4" fill="#805c56" fill-opacity="0.188"/><path d="M-12 -15 Q-8 -24 0 -20 Q10 -25 13 -15 Q14 -5 1 4 Q-11 -4 -12 -15Z" fill="#d87576" stroke="#9a544d" stroke-width=".85"/><path d="M6 -18Q13 -14 11 -8Q8 -1 1 3Q8 -6 6 -18Z" fill="#a94652" opacity=".3"/><path d="M-9 -15Q-8 -19 -4 -19" fill="none" stroke="#f7b2ae" stroke-width="1.6" stroke-linecap="round"/><path d="M-8 -16 L-10 -22 L-3 -21 L0 -27 L4 -21 L11 -23 L7 -16 Q0 -20 -8 -16" fill="#6d946c" stroke="#527654" stroke-width="1"/><g stroke="#fff1c9" stroke-width="1.1" stroke-linecap="round"><path d="M-6 -12l1 2M3 -13l1 2M8 -9l-1 2M-3 -5l1 2M2 -1l1 1"/></g>';
+    if(type==='leaf')return '<ellipse cy="3" rx="13" ry="3.5" fill="#805c56" fill-opacity="0.188"/><g stroke="#64815b" stroke-width="1" stroke-linejoin="round"><path d="M-1 2 Q-20 -1 -17 -20 Q-1 -21 0 -1" fill="#a5bb87"/><path d="M-2 1 Q-3 -15 14 -20 Q18 -5 -2 1" fill="#77a17d"/><path d="M-1 1 L-12 -15M0 1 L11 -15" fill="none"/></g>';
+    if(type==='star')return '<ellipse cy="3" rx="12" ry="3" fill="#805c56" fill-opacity="0.188"/><path d="M0 -26 L5 -15 L16 -14 L8 -6 L10 5 L0 0 L-11 5 L-8 -6 L-16 -14 L-5 -15Z" fill="#e9cc79" stroke="#a68749" stroke-width="1.2"/><path d="M-4 -15L0 -22L4 -15" fill="none" stroke="#fff3bb" stroke-width="2" stroke-linecap="round"/>';
+    if(type==='cream')return '<ellipse cy="3" rx="13" ry="4" fill="#a07862" fill-opacity="0.169"/><path d="M-12 1Q-16 -6 -10 -10Q-15 -14 -8 -18Q-8 -23 0 -26Q1 -21 7 -20Q13 -17 9 -12Q17 -6 11 1Q0 7 -12 1Z" fill="#fff8e8" stroke="#c7aa8c" stroke-width=".8"/><path d="M3 -24Q9 -20 8 -15Q13 -9 10 -3Q12 2 7 4Q11 -5 5 -12Q9 -17 3 -24Z" fill="#d9bfa4" opacity=".42"/><path d="M-8 -11Q-9 -15 -5 -17" fill="none" stroke="#fffdf5" stroke-width="1.8" stroke-linecap="round"/><path d="M-10 -10Q1 -15 9 -12M-8 -18Q0 -21 7 -20" fill="none" stroke="#dfcab0" stroke-width="1.3"/>';
+    if(type==='blueberry')return '<ellipse cy="3" rx="12" ry="3" fill="#805c56" fill-opacity="0.114"/><circle cx="-6" cy="-5" r="8" fill="#a2b4d6" stroke="#748cbb"/><circle cx="6" cy="-4" r="8" fill="#8096c2" stroke="#637eab" stroke-width=".8"/><path d="M9 -10Q16 -6 12 0Q9 4 3 2Q9 0 9 -10Z" fill="#5f72a0" opacity=".32"/><path d="M-9 -10l3 -2 3 2 -3 1zM3 -9l3 -2 3 2 -3 1z" fill="#d9e4f3"/><circle cx="-8" cy="-7" r="1.5" fill="#eef5ff"/>';
+    if(type==='raspberry')return '<ellipse cy="3" rx="11" ry="3" fill="#805c56" fill-opacity="0.114"/><g fill="#e69ba8" stroke="#bb7481" stroke-width=".8"><circle cx="-6" cy="-13" r="5"/><circle cx="0" cy="-16" r="5"/><circle cx="6" cy="-13" r="5"/><circle cx="-7" cy="-7" r="5"/><circle cx="0" cy="-9" r="5"/><circle cx="7" cy="-7" r="5"/><circle cx="0" cy="-2" r="5"/></g><path d="M-7 -15q-2 -7 5 -5m1 1q4 -6 9 -4" fill="none" stroke="#89aa78" stroke-width="2"/>';
+    if(type==='peach')return '<ellipse cy="3" rx="12" ry="3" fill="#805c56" fill-opacity="0.114"/><path d="M-12 -12Q-13 -24 -2 -19Q10 -25 13 -12Q14 -4 1 4Q-12 0 -12 -12Z" fill="#f3c0a9" stroke="#c58e79"/><path d="M1 -18q-4 11 0 19" fill="none" stroke="#da9e91"/><path d="M-1 -20q5 -8 14 -5q-4 6 -14 5" fill="#a1b58b" stroke="#779777"/><path d="M-8 -13q-1 -5 4 -5" fill="none" stroke="#fff2d9" stroke-width="2" stroke-linecap="round"/>';
+    if(type==='lemon')return '<ellipse cy="3" rx="13" ry="3" fill="#805c56" fill-opacity="0.114"/><path d="M-12 -3Q-19 -15 -5 -24Q10 -29 16 -17Q19 -4 4 1Z" fill="#f6d886" stroke="#c5a057"/><path d="M-8 -5Q-15 -14 -3 -21Q9 -25 13 -16Q17 -7 4 -2Z" fill="#fff0b3" stroke="#fff8dc" stroke-width="1.5"/><path d="M0 -12L-8 -5M0 -12L-3 -21M0 -12L13 -16M0 -12L4 -2M0 -12L-10 -16" stroke="#dbb969" stroke-width=".9"/>';
+    if(type==='heart')return '<ellipse cy="3" rx="12" ry="3" fill="#805c56" fill-opacity="0.114"/><path d="M0 -14Q-9 -27 -15 -15Q-17 -7 0 5Q17 -7 15 -15Q9 -27 0 -14Z" fill="#efb8c5" stroke="#bf8296" stroke-width="1.1"/><path d="M-11 -13q1 -6 6 -5" stroke="#fff0f0" stroke-width="2" stroke-linecap="round" fill="none"/>';
+    if(type==='flower')return '<ellipse cy="3" rx="12" ry="2.5" fill="#805c56" fill-opacity="0.114"/><g transform="translate(0 -12) rotate(-10)" fill="#fffcf0" stroke="#d1baa7" stroke-width=".7"><ellipse cy="-7.5" rx="4.1" ry="8"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(72)"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(144)"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(216)"/><ellipse cy="-7.5" rx="4.1" ry="8" transform="rotate(288)"/><circle r="4.3" fill="#ecc777" stroke="#c7a25b"/></g>';
+    if(type==='macaron')return '<ellipse cy="3" rx="14" ry="3" fill="#805c56" fill-opacity="0.114"/><g transform="rotate(-12)"><path d="M-14 -6Q-13 -12 14 -6Q15 0 9 2H-9Q-15 0 -14 -6" fill="#cbb8df" stroke="#9e91b9"/><path d="M-13 -9H13V-5Q0 0 -13 -5Z" fill="#fff3e1" stroke="#bba3b9"/><path d="M-14 -10Q-14 -22 0 -23Q14 -22 14 -10Q9 -5 -14 -10" fill="#e2d5ef" stroke="#b3a0ca"/><path d="M-10 -15q4 -5 10 -5" fill="none" stroke="#fff7fe" stroke-width="2" stroke-linecap="round"/><path d="M-10 -8l2 1m3 -1l2 1m3 -1l2 1m3 -1l2 1" stroke="#b6a1cc" stroke-width="1" stroke-linecap="round"/></g>';
+    if(type==='pearl')return '<ellipse cy="3" rx="10" ry="2.5" fill="#805c56" fill-opacity="0.114"/><g fill="#fffaf3" stroke="#cfbead" stroke-width=".7"><circle cx="-5" cy="-3" r="5"/><circle cx="4" cy="-1" r="4"/><circle cx="2" cy="-8" r="4"/></g><g fill="#fff"><circle cx="-6.5" cy="-4.5" r="1.4"/><circle cx="2.5" cy="-9.5" r="1.1"/></g>';
+    if(type==='apple')return '<ellipse cx="0" cy="3" rx="12" ry="3" fill="#805c56" fill-opacity="0.145"/><path d="M-13 -13Q-13 -21 -5 -21Q-1 -20 0 -18Q4 -23 10 -20Q16 -17 13 -8Q11 2 6 4Q2 5 0 2Q-4 5 -8 1Q-13 -6 -13 -13Z" fill="#c94d55" stroke="#8d3b46" stroke-width=".9"/><path d="M6 -20Q15 -19 12 -8Q10 0 5 3Q10 -7 6 -20Z" fill="#8d3442" opacity=".4"/><path d="M-10 -12Q-10 -17 -6 -18" fill="none" stroke="#f8b0a4" stroke-width="2" stroke-linecap="round"/><path d="M0 -18Q-1 -22 2 -27" stroke="#846148" stroke-width="1.5" stroke-linecap="round" fill="none"/><path d="M1 -23Q7 -30 14 -26Q9 -22 1 -23Z" fill="#8da96f" stroke="#5e8553" stroke-width=".8"/><path d="M3 -24l8 -2" stroke="#c7d59a" stroke-width=".65"/>';
+    if(type==='camera37')return '<ellipse cy="3" rx="14" ry="3" fill="#805c56" fill-opacity="0.145"/><g transform="rotate(-8)"><rect x="-16" y="-19" width="32" height="23" rx="3" fill="#498fa8" stroke="#46778d" stroke-width="1"/><rect x="-16" y="-21" width="32" height="23" rx="3" fill="#9bdce8" stroke="#6aa5b9" stroke-width=".9"/><path d="M-15 -16V-18Q-15 -20 -12 -20H12Q15 -20 15 -17" fill="none" stroke="#e4fbff" stroke-width="1"/><rect x="-11" y="-24" width="10" height="4" rx="1" fill="#b8e8ed" stroke="#6aa5b9" stroke-width=".8"/><rect x="8" y="-24" width="5" height="3" rx="1" fill="#e4faff" stroke="#5e98ab" stroke-width=".65"/><circle cx="1" cy="-10" r="9" fill="#e7f1f1" stroke="#567d91" stroke-width="1.2"/><circle cx="1" cy="-10" r="6.6" fill="#334e61" stroke="#658da1" stroke-width="1"/><circle cx="1" cy="-10" r="4" fill="#5a8cac"/><ellipse cx="-1" cy="-12" rx="1.9" ry="1.2" fill="#e7fbff" opacity=".9"/><rect x="-14" y="-16" width="4" height="2.8" rx=".6" fill="#f9e8f0"/><text x="8.5" y="0.1" font-size="4.5" font-family="Georgia,serif" font-weight="bold" fill="#23596c" text-anchor="middle">3.7</text><g transform="translate(-12 -3) scale(.64)" fill="#efb9d2" stroke="#d37fae" stroke-width=".6"><ellipse cy="-3.3" rx="2.2" ry="4" /><ellipse cy="-3.3" rx="2.2" ry="4" transform="rotate(72)"/><ellipse cy="-3.3" rx="2.2" ry="4" transform="rotate(144)"/><ellipse cy="-3.3" rx="2.2" ry="4" transform="rotate(216)"/><ellipse cy="-3.3" rx="2.2" ry="4" transform="rotate(288)"/><circle r="2" fill="#e5faff" stroke="#7db5cc"/></g></g>';
+    if(type==='march37')return '<g transform="scale(.85)"><ellipse cy="3" rx="13" ry="2.5" fill="#805c56" opacity=".16"/><path d="M-3 2V-4H3V2" fill="#c5ad8c" stroke="#a88c72" stroke-width=".7"/><g stroke-linecap="round" stroke-linejoin="round" stroke-width=".65"><path d="M-9 -14Q-14 -13 -13 -6L-10 0Q-5 3 0 0Q5 3 10 0L13 -6Q13 -12 8 -14Z" fill="#e9f8fc" stroke="#84abc4"/><path d="M-8 -13L-5 -5L-9 1L-3 2L0 -2L3 2L9 1L5 -5L8 -13Z" fill="#609ccd" stroke="#437da9"/><path d="M-6 -12L0 -8L6 -12L5 -5L0 -4L-5 -5Z" fill="#fffdf5" stroke="#a3bdce"/><path d="M-8 -9L-12 -4L-8 -1M8 -9L12 -4L8 -1" fill="none" stroke="#c0e1f1" stroke-width="1.6"/><path d="M0 -8L-3 -5L0 -4L3 -5Z" fill="#efb8d1" stroke="#c482ac"/><path d="M-14 -23Q-15 -35 -4 -35Q4 -38 11 -31Q16 -26 13 -16Q8 -9 3 -11L-10 -11Q-15 -15 -14 -23Z" fill="#e8aacb" stroke="#b374a3"/><path d="M10 -30Q14 -24 12 -17L9 -12L6 -13Q10 -21 10 -30" fill="#cd8ebb" stroke="none"/><path d="M-11 -25Q-11 -30 -1 -31Q11 -31 11 -23L11 -19Q10 -12 1 -11Q-8 -12 -11 -19Z" fill="#fff1e7" stroke="#c899a1"/><path d="M-13 -23Q-15 -32 -8 -34Q-2 -37 6 -33Q12 -33 13 -24L10 -21Q7 -27 4 -29Q2 -25 -4 -23L-3 -28Q-7 -25 -10 -21L-11 -25L-13 -21Z" fill="#f1bbd8" stroke="#bd86b0"/><path d="M-9 -31Q-3 -35 1 -33" fill="none" stroke="#ffeaf2" stroke-width="1.35"/><path d="M-7 -22Q-5 -24 -3 -22M3 -22Q5 -24 7 -22" fill="none" stroke="#b98aa9"/><g fill="#6b9dbf" stroke="none"><ellipse cx="-5" cy="-19.7" rx="1.65" ry="2.05"/><ellipse cx="5" cy="-19.7" rx="1.65" ry="2.05"/></g><g fill="#fff" stroke="none"><circle cx="-5.5" cy="-20.5" r=".55"/><circle cx="4.5" cy="-20.5" r=".55"/></g><path d="M-2 -15.9Q0 -14 2 -15.9" fill="none" stroke="#b27582"/><g fill="#f1b2c4" opacity=".5" stroke="none"><ellipse cx="-8" cy="-17" rx="1.7" ry=".8"/><ellipse cx="8" cy="-17" rx="1.7" ry=".8"/></g><g transform="translate(10 -29)" fill="#8bd5e9" stroke="#6a9dbd" stroke-width=".5"><ellipse cy="-2.3" rx="1.6" ry="2.8"/><ellipse cy="-2.3" rx="1.6" ry="2.8" transform="rotate(72)"/><ellipse cy="-2.3" rx="1.6" ry="2.8" transform="rotate(144)"/><ellipse cy="-2.3" rx="1.6" ry="2.8" transform="rotate(216)"/><ellipse cy="-2.3" rx="1.6" ry="2.8" transform="rotate(288)"/><circle r="1.4" fill="#f8b4d4" stroke="#be83b2"/></g><rect x="-5" y="-4.5" width="10" height="6.5" rx="1.1" fill="#89d0e0" stroke="#5d91ad"/><circle cy="-1.2" r="2.3" fill="#3d6284" stroke="#d9f3f5" stroke-width=".8"/><circle cx="-.5" cy="-1.7" r=".55" fill="#e8faff" stroke="none"/></g></g>';
+    if(type==='lingCookie')return '<g transform="scale(.80)"><ellipse cy="4" rx="15" ry="2.8" fill="#80644d" opacity=".20"/><path d="M-18 -21Q-20 -29 -12 -32Q-7 -36 -1 -33Q5 -36 12 -32Q19 -27 18 -19Q20 -14 15 -9Q13 1 5 3Q0 5 -5 3Q-13 1 -15 -9Q-20 -13 -18 -21Z" fill="#b77a49" stroke="#98613f" stroke-width=".85"/><path d="M-17 -22Q-19 -29 -11 -31Q-6 -34 -1 -32Q5 -34 11 -31Q18 -27 17 -19Q19 -14 14 -10Q12 0 4 2Q0 4 -4 2Q-12 0 -14 -10Q-19 -13 -17 -22Z" fill="#e4ba89" stroke="#cc9667" stroke-width=".55"/><path d="M-15 -21Q-16 -27 -12 -29M-12 -8Q-10 -1 -4 1" fill="none" stroke="#f7d7aa" stroke-width="1.05" stroke-linecap="round"/><path d="M-10 -21Q-9 -25 0 -25Q10 -25 12 -18L12 -9Q11 -1 4 1Q0 3 -4 1Q-11 -1 -12 -9L-12 -17Z" fill="#fff1d8" stroke="#c6a07e" stroke-width=".7"/><path d="M8 -15Q12 -10 8 -4Q5 1 0 1Q7 -4 8 -15Z" fill="#e6c7a6" opacity=".28"/><path d="M0 -32Q-7 -34 -12 -29Q-17 -26 -16 -19Q-18 -15 -15 -12Q-13 -14 -11 -11Q-8 -16 -8 -19Q-4 -18 -3 -23Q-3 -20 -1 -18Q1 -25 0 -32Z" fill="#303239" stroke="#24252b" stroke-width=".75" stroke-linejoin="round"/><path d="M-12 -28Q-8 -32 -4 -31Q-9 -28 -11 -22Q-12 -19 -15 -17" fill="none" stroke="#696a76" stroke-opacity=".8" stroke-width="1.1" stroke-linecap="round"/><path d="M-3 -31Q-6 -29 -7 -25Q-8 -22 -9 -21" fill="none" stroke="#7f8088" stroke-opacity=".37" stroke-width=".85" stroke-linecap="round"/><path d="M-12 -14Q-9 -18 -9 -21" fill="none" stroke="#16191e" stroke-width=".75" stroke-opacity=".7" stroke-linecap="round"/><path d="M0 -32Q6 -34 11 -30Q17 -26 16 -20Q18 -14 15 -11Q13 -13 11 -10Q11 -15 9 -18Q6 -15 3 -20Q4 -17 2 -16Q0 -22 0 -32Z" fill="#faf9f1" stroke="#aaa5a3" stroke-width=".72" stroke-linejoin="round"/><path d="M3 -31Q8 -31 11 -27Q14 -24 14 -19" fill="none" stroke="#fff" stroke-width="1.45" stroke-linecap="round"/><path d="M6 -29Q9 -26 10 -22Q11 -19 14 -16M2 -26Q2 -21 5 -19" fill="none" stroke="#c9c5c2" stroke-width=".9" stroke-linecap="round"/><path d="M-1 -32Q1 -29 0 -25Q0 -22 2 -20" fill="none" stroke="#1e2025" stroke-opacity=".43" stroke-width=".55"/></g>';
+    if(type==='cherry')return '<ellipse cy="3" rx="11" ry="3" fill="#805c56" fill-opacity="0.188"/><path d="M-4 -8Q-5 -23 5 -30Q11 -28 9 -23" fill="none" stroke="#678261" stroke-width="1.5"/><path d="M5 -29Q19 -38 19 -24Q11 -23 5 -29" fill="#86a27b" stroke="#617d5c" stroke-width="1"/><circle cx="-4" cy="-5" r="9" fill="#b85564" stroke="#8d4550" stroke-width=".85"/><path d="M-1 -13Q7 -10 5 -4Q3 4 -5 4Q1 0 -1 -13Z" fill="#813f4e" opacity=".32"/><path d="M-9 -8Q-8 -11 -4 -11" fill="none" stroke="#f3b0a7" stroke-width="2" stroke-linecap="round"/>';
+    return '<ellipse cy="3" rx="7" ry="2.8" fill="#805c56" fill-opacity="0.188"/><rect x="-4.8" y="-44" width="9.6" height="45" rx="2.5" fill="#e2b3a7" stroke="#ac7d73" stroke-width=".7"/><path d="M2 -43V0" stroke="#936f65" opacity=".32" stroke-width="1.8"/><path d="M-3 -42V-2" stroke="#fff9e7" opacity=".48" stroke-width=".7"/><path d="M-4.5 -36l9.5 8M-4.5 -22l9.5 8M-4.5 -8l9.5 8" stroke="#fff1da" stroke-width="3"/><path d="M0 -44v-5" stroke="#756253" stroke-width="1.6" stroke-linecap="round"/>'+(lit?'<g class="cake-flame"><ellipse cx="0" cy="-57" rx="10" ry="13" fill="#ffd187" opacity=".13"/><ellipse cx="0" cy="-56" rx="7" ry="10" fill="#ffd28a" opacity=".23"/><path d="M0 -50Q-11 -53 1 -68Q1 -61 6 -56Q8 -49 0 -50Z" fill="#f4b966" stroke="#d8944e" stroke-width="1"/><path d="M0 -51Q-4 -56 1 -60Q4 -53 0 -51" fill="#fff4c2"/></g>':'')+(blown?'<path class="cake-smoke" d="M1 -52q-10 -7 0 -12t2 -14" fill="none" stroke="#9c988e" stroke-width="2" stroke-linecap="round"/>':'');
+  }
+  function itemScale(type){return type==='candle'?Math.max(.85,1-Math.max(0,state.items.length-12)*.005):Math.max(.64,1-Math.max(0,state.items.length-12)*.01);}
+  function art(interactive){
+    var c=icings[state.icing],p=(interactive?'cs-ui':'cs-keepsake')+'-'+state.icing;
+    var out='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="'+esc(getLabel())+'" style="display:block;width:100%;height:auto">';
+    // SVG-native, low-cost reflected light and matte micrograin; all resources are
+    // embedded for the collection's standalone SVG and PNG export.
+    out+='<defs><linearGradient id="'+p+'-porcelain" x1="0%" y1="0%" x2="33%" y2="100%"><stop stop-color="#f0f3e9"/><stop offset=".33" stop-color="#e3e9df"/><stop offset=".79" stop-color="#b4c3b5"/><stop offset="1" stop-color="#9eafa0"/></linearGradient><linearGradient id="'+p+'-rim" x1="0%" y1="0%" x2="100%" y2="83%"><stop stop-color="#a8b8a8"/><stop offset=".28" stop-color="#e4ebdc"/><stop offset=".5" stop-color="#dce5d7"/><stop offset=".84" stop-color="#b3c1b0"/><stop offset="1" stop-color="#8da08f"/></linearGradient><linearGradient id="'+p+'-occlusion" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="'+c.line+'" stop-opacity=".24"/><stop offset=".15" stop-color="'+c.line+'" stop-opacity=".03"/><stop offset=".52" stop-color="'+c.line+'" stop-opacity="0"/><stop offset=".89" stop-color="'+c.line+'" stop-opacity=".09"/><stop offset="1" stop-color="'+c.line+'" stop-opacity=".30"/></linearGradient><pattern id="'+p+'-grain" x="0" y="0" width="17" height="13" patternUnits="userSpaceOnUse"><g fill="'+c.line+'" opacity=".24"><circle cx="2" cy="4" r=".36"/><circle cx="8" cy="10" r=".29"/><circle cx="14" cy="5" r=".32"/><circle cx="5" cy="1" r=".19"/></g><g fill="#fffdf3" opacity=".46"><circle cx="11" cy="2" r=".45"/><circle cx="3" cy="10" r=".38"/><circle cx="15" cy="10" r=".4"/></g></pattern><radialGradient id="'+p+'-candleGlow"><stop stop-color="#ffdc91" stop-opacity=".36"/><stop offset=".36" stop-color="#ffd18b" stop-opacity=".18"/><stop offset="1" stop-color="#ffc47c" stop-opacity="0"/></radialGradient></defs>';
+    out+='<g opacity=".6" fill="none" stroke="#c8baa3" stroke-width=".75"><path d="M61 76h27M74 63v27M392 65h27M405 52v27"/><circle cx="74" cy="76" r="4"/><circle cx="405" cy="65" r="4"/><path d="M47 127l9 -2m370 1l9 3" /></g>';
+    // The plate remains the original 174x24 ellipse. Little layers of ambient
+    // occlusion are painted underneath instead of adding a heavy blur filter.
+    out+='<ellipse cx="241" cy="282" rx="177" ry="13" fill="#8c7167" opacity=".045"/><ellipse cx="240" cy="282" rx="163" ry="11" fill="#79685c" opacity=".08"/><ellipse cx="241" cy="281" rx="135" ry="8" fill="#776d61" opacity=".095"/><ellipse cx="240" cy="269" rx="173" ry="20" fill="url(#'+p+'-rim)" stroke="#829584" stroke-width=".85"/><ellipse cx="240" cy="260" rx="174" ry="24" fill="url(#'+p+'-porcelain)" stroke="#91a68f" stroke-width="1"/><ellipse cx="240" cy="260" rx="163" ry="21" fill="none" stroke="#f7faf0" stroke-width="1.4" opacity=".75"/><ellipse cx="240" cy="260" rx="156" ry="18" fill="none" stroke="#9bac98" stroke-width=".7"/><path d="M70 265Q145 287 245 282" fill="none" stroke="#f9fbef" stroke-width="1.05" stroke-opacity=".76"/><path d="M247 282Q354 281 403 266" fill="none" stroke="#738a7d" stroke-opacity=".28" stroke-width=".9"/><ellipse cx="242" cy="252" rx="142" ry="25" fill="#718269" opacity=".12"/><ellipse cx="240" cy="251" rx="137" ry="22" fill="#6e7e67" opacity=".11"/>';
+    // Keep the user-selected frosting as a truly solid base. Shading is a
+    // very faint same-hue occlusion at the cylindrical edges, not a white wash.
+    out+='<path d="M103 132V229a137 43 0 0 0 274 0V132Z" fill="'+c.side+'" stroke="'+c.line+'" stroke-width="1.1"/><path d="M103 132V229a137 43 0 0 0 274 0V132Z" fill="url(#'+p+'-occlusion)"/><path d="M103 132V229a137 43 0 0 0 274 0V132Z" fill="url(#'+p+'-grain)" opacity=".57"/><path d="M105 229Q240 312 375 229" fill="none" stroke="'+c.line+'" stroke-width="1.45" stroke-opacity=".26"/><path d="M117 159v63" stroke="#fffdf3" stroke-opacity=".36" stroke-width="1.15" stroke-linecap="round"/><path d="M364 163v62" stroke="'+c.line+'" stroke-opacity=".2" stroke-width="1.4" stroke-linecap="round"/>';
+    // Keep the legacy ribbon ID so old saved cakes become a shell-piped border.
+    var creamFill='#fff5e5',creamShade='#e5cdb1',creamLine='#c2a485',creamLight='#fffdf6';
+    function shell(x,y,scale,angle){return '<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+') rotate('+angle.toFixed(1)+') scale('+scale+')"><path d="M-9 1C-9 -5 -5 -8 1 -7C5 -7 9 -4 9 -1L12 2Q7 1 2 4Q-4 6 -8 3Z" fill="'+creamShade+'" stroke="'+creamLine+'" stroke-width=".65"/><path d="M-8 0C-8 -4 -5 -6 1 -6Q6 -6 10 1Q4 0 -1 3Q-6 4 -8 0Z" fill="'+creamFill+'"/><path d="M-6 -1Q-2 -6 6 -1M-6 1Q-1 -3 8 0M-4 3Q0 0 9 1" fill="none" stroke="'+creamLine+'" stroke-opacity=".75" stroke-width=".75" stroke-linecap="round"/><path d="M-5 -3Q-1 -6 3 -4" fill="none" stroke="'+creamLight+'" stroke-width="1.2" stroke-linecap="round"/></g>';}
+    function rosette(x,y,scale){return '<g transform="translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+scale+')"><path d="M-9 1Q-14 -7 -6 -10Q-3 -15 5 -10Q12 -11 13 -3Q16 4 9 8Q6 14 -2 11Q-10 13 -12 7Z" fill="'+creamShade+'" stroke="'+creamLine+'" stroke-width=".65"/><path d="M-9 3Q-12 -4 -5 -8Q0 -10 7 -7Q13 -2 9 5Q5 11 -3 8Q-8 8 -9 3Z" fill="'+creamFill+'" stroke="'+creamLine+'" stroke-width=".65"/><path d="M-7 3Q-5 -6 3 -5Q10 -3 6 3Q2 8 -3 4Q-6 0 -1 -2Q3 -3 4 1Q2 3 0 1" fill="none" stroke="'+creamLine+'" stroke-width="1.15" stroke-linecap="round"/><path d="M-7 -4Q-3 -8 1 -7M7 5Q6 8 2 9" fill="none" stroke="'+creamLight+'" stroke-width="1.2" stroke-linecap="round"/></g>';}
+    function frontY(x,base,depth){return base+depth*Math.sqrt(Math.max(0,1-Math.pow((x-240)/137,2)));}
+    if(state.side==='ribbon'){
+      for(var si=0;si<15;si++){var sx=112+18.3*si,sy=frontY(sx,161,51);var slope=(frontY(sx+2,161,51)-frontY(sx-2,161,51))/4;out+=shell(sx,sy,.84,Math.atan(slope)*180/Math.PI);}
+    }
+    if(state.side==='rose'){
+      for(var ri=0;ri<9;ri++){var rx=120+30*ri,ry=frontY(rx,163,49);out+=rosette(rx,ry,.78);if(ri<8){var lx=rx+15,ly=frontY(lx,163,49);out+='<path d="M'+(lx-6).toFixed(1)+' '+(ly+4).toFixed(1)+'q5 -12 12 -6q-2 6 -12 6Z" fill="'+creamFill+'" stroke="'+creamLine+'" stroke-width=".6"/>';}}
+    }
+    if(state.side==='filling'){var f=flavors[state.flavor];out+='<path d="M104 177q136 48 272 0v19q-136 48 -272 0Z" fill="'+f.sponge+'" stroke="'+f.edge+'" stroke-width=".65"/><path d="M104 183q136 48 272 0v7q-136 48 -272 0Z" fill="'+f.filling+'" stroke="'+f.edge+'" stroke-width=".55"/><path d="M105 177q135 48 270 0M105 196q135 48 270 0" stroke="#fff7e7" stroke-width="1.2" fill="none"/>';}
+    if(state.side==='lace'){
+      for(var li=0;li<10;li++){var x1=105+27*li,x2=x1+27,mid=(x1+x2)/2,y1=frontY(x1,140,47),y2=frontY(x2,140,47),ym=frontY(mid,140,47);out+='<path d="M'+x1+' '+y1.toFixed(1)+'Q'+mid+' '+(ym+28).toFixed(1)+' '+x2+' '+y2.toFixed(1)+'" fill="none" stroke="'+creamLine+'" stroke-width="3.0" stroke-linecap="round"/><path d="M'+x1+' '+y1.toFixed(1)+'Q'+mid+' '+(ym+28).toFixed(1)+' '+x2+' '+y2.toFixed(1)+'" fill="none" stroke="'+creamFill+'" stroke-width="2.0" stroke-linecap="round"/><path d="M'+(x1+4)+' '+(y1+1).toFixed(1)+'Q'+mid+' '+(ym+16).toFixed(1)+' '+(x2-4)+' '+(y2+1).toFixed(1)+'" fill="none" stroke="'+creamFill+'" stroke-width="1.1"/><path d="M'+mid+' '+(ym+7).toFixed(1)+'q-5 5 0 9q5 -4 0 -9Z" fill="'+creamFill+'" stroke="'+creamLine+'" stroke-width=".55"/><circle cx="'+mid+'" cy="'+(ym+16).toFixed(1)+'" r="1.8" fill="'+creamFill+'" stroke="'+creamLine+'" stroke-width=".6"/>';}
+    }
+    if(state.side==='pearl'){
+      for(var pi=0;pi<11;pi++){var p1=110+23.6*pi,p2=p1+23.6,pm=(p1+p2)/2,py1=frontY(p1,156,49),py2=frontY(p2,156,49),pym=frontY(pm,156,49);out+='<path d="M'+p1.toFixed(1)+' '+py1.toFixed(1)+'Q'+pm.toFixed(1)+' '+(pym+15).toFixed(1)+' '+p2.toFixed(1)+' '+py2.toFixed(1)+'" stroke="'+creamLine+'" stroke-width=".65" fill="none"/>';for(var pj=0;pj<4;pj++){var t=pj/4,px=p1+(p2-p1)*t,py=(1-t)*(1-t)*py1+2*t*(1-t)*(pym+15)+t*t*py2,r=pj%2===0?2.8:2.2;out+='<circle cx="'+px.toFixed(1)+'" cy="'+py.toFixed(1)+'" r="'+r+'" fill="'+creamFill+'" stroke="'+creamLine+'" stroke-width=".6"/><circle cx="'+(px-.65).toFixed(1)+'" cy="'+(py-.65).toFixed(1)+'" r=".75" fill="'+creamLight+'"/>';}}
+    }
+    out+='<ellipse cx="240" cy="132" rx="137" ry="55" fill="'+c.color+'" stroke="'+c.line+'" stroke-width="1.15"/><ellipse cx="240" cy="132" rx="135.5" ry="53.5" fill="url(#'+p+'-grain)" opacity=".44"/><ellipse cx="240" cy="132" rx="124" ry="47" fill="none" stroke="'+c.line+'" stroke-width=".55" opacity=".33"/><path d="M108 129C112 110 151 88 197 82" stroke="#fffdf7" stroke-opacity=".68" stroke-width="1.4" stroke-linecap="round" fill="none"/><path d="M150 105Q176 93 204 92M131 125Q136 118 144 116" fill="none" stroke="#fffdf7" stroke-opacity=".45" stroke-width="1.0" stroke-linecap="round"/><path d="M119 154Q182 197 301 179" fill="none" stroke="'+c.line+'" stroke-opacity=".3" stroke-width=".85" stroke-linecap="round"/><path d="M164 168Q205 179 242 179M325 155Q341 148 347 139" fill="none" stroke="#fffdf7" stroke-opacity=".52" stroke-width=".85" stroke-linecap="round"/>';
+    // Candle reflections only when lit, local to each flame rather than the whole cake.
+    if(state.lit){state.items.forEach(function(o){if(o.type==='candle')out+='<ellipse cx="'+o.x.toFixed(1)+'" cy="'+o.y.toFixed(1)+'" rx="28" ry="11" fill="url(#'+p+'-candleGlow)" opacity=".8" pointer-events="none"/>';});}
+    for(var j=0;j<24;j++){var a=j*Math.PI*2/24,px=240+128*Math.cos(a),py=132+49*Math.sin(a);out+='<path d="M'+(px-3.2).toFixed(1)+' '+py.toFixed(1)+'q3.2 -5 6.4 0q-3.2 4 -6.4 0" fill="#fffdf8" fill-opacity=".96" stroke="'+c.line+'" stroke-width=".6"/>';}
+    if(state.side!=='plain')for(var k=0;k<27;k++){var xx=107+k*10.2,yy=frontY(xx,229,42);if(state.side==='ribbon'){if(k%2===0)out+=shell(xx,yy,.60,0);}else {var r=state.side==='pearl'?(k%2===0?3.3:2.2):2.8;out+='<ellipse cx="'+xx.toFixed(1)+'" cy="'+yy.toFixed(1)+'" rx="'+r+'" ry="'+(r*.8).toFixed(1)+'" fill="'+creamFill+'" stroke="'+creamLine+'" stroke-width=".65"/><circle cx="'+(xx-.7).toFixed(1)+'" cy="'+(yy-.7).toFixed(1)+'" r=".73" fill="'+creamLight+'"/>';}}
+    if(interactive)out+='<ellipse data-cake-surface="1" cx="240" cy="132" rx="131" ry="49" fill="transparent"/>';
+    state.items.map(function(o,i){return {o:o,i:i};}).sort(function(a,b){return a.o.y-b.o.y;}).forEach(function(v){var candle=v.o.type==='candle',sz=itemScale(v.o.type);out+='<g class="cake-decor" '+(interactive?'data-cake-item="'+v.i+'"':'')+' transform="translate('+v.o.x.toFixed(1)+' '+v.o.y.toFixed(1)+') scale('+sz.toFixed(2)+')">'+(interactive?'<rect class="cake-hit" x="'+(candle?-5:-8)+'" y="'+(candle?-45:-19)+'" width="'+(candle?10:16)+'" height="'+(candle?48:23)+'"/>':'')+piece(v.o.type,state.lit,interactive&&smoke)+'</g>';});
+    if(interactive&&smoke)out+='<g class="cake-spark" fill="none" stroke="#b49052" stroke-width="2"><path d="M80 119l9 -7m-1 15l12 0m295 -15l-9 -7m7 18l-11 0M200 48l-4 -12M278 48l4 -12"/></g>';
+    return out+'</svg>';
+  }
+  function getLabel(){return flavors[state.flavor].name+' · '+icings[state.icing].name+'蛋糕';}
+  function hasCandle(){return state.items.some(function(i){return i.type==='candle';});}
+  function setPressed(el,on){Array.prototype.forEach.call(el.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.value===String(on)));});}
+  function render(){
+    if(!$('cakeCanvas'))return;
+    $('cakeCanvas').innerHTML=art(true);
+    setPressed($('cakeFlavors'),state.flavor);setPressed($('cakeIcings'),state.icing);setPressed($('cakeSides'),state.side);setPressed($('cakeToppings'),state.selected);
+    $('cakeUndo').disabled=!history.length;$('cakeClear').disabled=!state.items.length;$('cakeCenter').disabled=state.items.length>=48;
+    $('cakeTicket').textContent=String(state.items.length).padStart(2,'0')+' / 48';$('cakeAddCandle').disabled=state.items.length>=48;
+    $('cakeLight').disabled=!hasCandle()||state.lit||state.done;$('cakeBlow').disabled=!state.lit||state.done;$('cakeDone').disabled=!state.done;
+    $('cakeHint').textContent=state.done?'愿望已经藏好啦。装饰还可以调整。':state.lit?'把眼睛闭一闭，想好一个只属于自己的愿望。':'选好的装饰：'+toppings.find(function(t){return t.id===state.selected;}).name+'。轻点添加，按住拖动；摆得密时可用自动找空位。';
+    $('cakeWishHint').textContent=state.done?'愿望保密，生日快乐！':state.lit?'准备好了，再把蜡烛吹灭。':hasCandle()?'蜡烛就位，准备点亮它。':'先在蛋糕上放至少一根小蜡烛。';
+    $('cakeStatus').textContent=state.done?'蛋糕已经带着愿望做好了。':'这只蛋糕只有今天才有。';
+  }
+  function point(evt){var svg=$('cakeCanvas').querySelector('svg'),p=svg.createSVGPoint();p.x=evt.clientX;p.y=evt.clientY;try{return p.matrixTransform(svg.getScreenCTM().inverse());}catch(e){var r=svg.getBoundingClientRect();return{x:(evt.clientX-r.left)*480/r.width,y:(evt.clientY-r.top)*300/r.height};}}
+  function constrain(pt){var dx=(pt.x-240)/118,dy=(pt.y-132)/41,d=Math.sqrt(dx*dx+dy*dy);if(d>1){dx/=d;dy/=d;}return{x:240+dx*118,y:132+dy*41};}
+  function onTop(p){return Math.pow((p.x-240)/137,2)+Math.pow((p.y-132)/55,2)<=1.05;}
+  function add(p,type){if(state.items.length>=48)return;p=constrain(p);mutate(function(){state.items.push({type:type||state.selected,x:p.x,y:p.y});if((type||state.selected)==='candle'){state.done=false;state.lit=false;}});}
+  function bestSpot(type){
+    // Farthest-point placement on a flattened hexagonal grid. Use projected
+    // distances, reserving room for tall candles; no repeats until the surface is packed.
+    if(!state.items.length)return{x:240,y:132};
+    var best=null,bestScore=-Infinity;
+    for(var row=-5;row<=5;row++)for(var col=-14;col<=14;col++){
+      var x=240+col*8+(row%2?4:0),y=132+row*7;
+      if(Math.pow((x-240)/116,2)+Math.pow((y-132)/40,2)>1)continue;
+      var min=Infinity;
+      for(var j=0;j<state.items.length;j++){var o=state.items[j],dx=x-o.x,dy=(y-o.y)*1.6;var allowance=(type==='candle'||o.type==='candle')?3:0;min=Math.min(min,Math.sqrt(dx*dx+dy*dy)-allowance);}
+      var edge=Math.sqrt(Math.pow((x-240)/116,2)+Math.pow((y-132)/40,2));
+      var score=min-edge*4;if(score>bestScore){bestScore=score;best={x:x,y:y};}
+    }
+    return best||{x:240,y:132};
+  }
+  function begin(e){
+    if(drag||(e.button!==undefined&&e.button!==0))return;
+    var el=e.target.closest('[data-cake-item]'),p=point(e);
+    if(!el&&!onTop(p))return;
+    e.preventDefault();
+    var index=el?Number(el.dataset.cakeItem):null;
+    drag={i:index,prev:JSON.stringify(state),p:p,clientX:e.clientX,clientY:e.clientY,pointerId:e.pointerId,moved:false,cancelled:false};
+    try{$('cakeCanvas').setPointerCapture(e.pointerId);}catch(err){}
+  }
+  function move(e){
+    if(!drag||drag.pointerId!==e.pointerId)return;
+    e.preventDefault();
+    if(!drag.moved&&Math.hypot(e.clientX-drag.clientX,e.clientY-drag.clientY)<6)return;
+    drag.moved=true;if(drag.i===null)return;
+    var p=point(e),item=state.items[drag.i],base=JSON.parse(drag.prev).items[drag.i],next=constrain({x:base.x+p.x-drag.p.x,y:base.y+p.y-drag.p.y});
+    item.x=next.x;item.y=next.y;
+    var el=$('cakeCanvas').querySelector('[data-cake-item="'+drag.i+'"]');if(el)el.setAttribute('transform','translate('+item.x+' '+item.y+') scale('+itemScale(item.type).toFixed(2)+')');
+  }
+  function end(e){
+    if(!drag||drag.pointerId!==e.pointerId)return;
+    var d=drag;drag=null;
+    if(e.type==='pointercancel'){if(d.moved&&d.i!==null){state=JSON.parse(d.prev);render();}return;}
+    if(d.moved){if(d.i!==null){history.push(d.prev);if(history.length>40)history.shift();render();save();}return;}
+    // A stationary click always adds on the top, even when a visible decoration
+    // intercepts the hit. Clicking a tall decoration above the top uses its base.
+    var pt=point(e);if(!onTop(pt)&&d.i!==null)pt=state.items[d.i];
+    if(onTop(pt))add(pt);
+  }
+  function flavorSlice(v){return '<svg class="filling-slice" viewBox="0 0 64 44" aria-hidden="true"><ellipse cx="32" cy="39" rx="25" ry="3" fill="#a98a7130"/><path d="M11 16L46 7l9 9-35 9Z" fill="#fff5df" stroke="#cbb28f" stroke-width=".8"/><path d="M11 16v20l9 4V25Z" fill="#d8bd91" stroke="#bca382" stroke-width=".8"/><path d="M20 25l35-9v20l-35 4Z" fill="'+v.sponge+'" stroke="'+v.edge+'" stroke-width=".8"/><path d="M20 29l35-9v5l-35 9Z" fill="'+v.filling+'" stroke="'+v.edge+'" stroke-width=".65"/><path d="M20 36l35-9v3l-35 9Z" fill="'+v.filling+'" opacity=".85"/><g fill="#fff8e6" opacity=".85"><circle cx="30" cy="25" r=".8"/><circle cx="44" cy="21" r=".75"/><circle cx="37" cy="34" r=".8"/><circle cx="49" cy="31" r=".7"/></g><path d="M20 25L55 16" stroke="#fff8e7" stroke-width="1.8"/></svg>';}
+  function mkOptions(id,values,html){$(id).innerHTML=values.map(function(v,i){return '<button type="button" data-value="'+(v.id===undefined?i:v.id)+'" aria-pressed="false">'+html(v)+'</button>';}).join('');}
+  function init(cb){
+    if(typeof cb==='function')onChange=cb;
+    if(initialized){render();return;}
+    if(!$('cakeCanvas'))return;
+    initialized=true;restore();
+    mkOptions('cakeFlavors',flavors,function(v){return flavorSlice(v)+esc(v.name);});
+    mkOptions('cakeIcings',icings,function(v){return '<i style="background:'+v.color+'"></i>'+esc(v.name);});
+    mkOptions('cakeSides',sideStyles,function(v){return esc(v.name);});
+    mkOptions('cakeToppings',toppings,function(v){return '<svg viewBox="-20 -32 40 40" aria-hidden="true">'+(v.id==='candle'?'<g transform="translate(0 0) scale(.55)">'+piece(v.id,false,false)+'</g>':piece(v.id,false,false))+'</svg>'+esc(v.name);});
+    ['cakeFlavors','cakeIcings','cakeSides','cakeToppings'].forEach(function(id){$(id).onclick=function(e){var b=e.target.closest('button');if(!b)return;if(id==='cakeToppings'){state.selected=b.dataset.value;render();save();}else if(id==='cakeSides')mutate(function(){state.side=b.dataset.value;});else mutate(function(){state[id==='cakeFlavors'?'flavor':'icing']=Number(b.dataset.value);});};});
+    $('cakeUndo').onclick=function(){if(!history.length)return;state=JSON.parse(history.pop());render();save();};
+    $('cakeClear').onclick=function(){mutate(function(){state.items=[];state.lit=false;state.done=false;});};
+    $('cakeCenter').onclick=function(){add(bestSpot(state.selected));};
+    $('cakeAddCandle').onclick=function(){add(bestSpot('candle'),'candle');};
+    $('cakeLight').onclick=function(){if(hasCandle()&&!state.lit&&!state.done)mutate(function(){state.lit=true;});};
+    function celebrateWish(litCake){
+      const prior=document.getElementById('wishCelebration');if(prior&&typeof prior.closeWish==='function')prior.closeWish();else if(prior)prior.remove();
+      const wrap=document.createElement('div');wrap.id='wishCelebration';wrap.className='wish-celebration';wrap.setAttribute('role','dialog');wrap.setAttribute('aria-modal','true');wrap.setAttribute('aria-label','生日祝福');
+      wrap.innerHTML='<div class="wish-night"></div><canvas class="wish-cosmos" aria-hidden="true"></canvas><div class="wish-candle-stage" aria-hidden="true">'+litCake+'</div><div class="wish-celebration-copy"><div class="wish-signet" aria-hidden="true">✦</div><span>✦ &nbsp; MAKE A WISH &nbsp; ✦</span><strong>23岁，生日快乐！</strong><p>愿望已许下，带着它出发吧。</p></div><button type="button" class="wish-skip" aria-label="跳过动画">跳过动画</button>';
+      // Each actual candle gets a tiny disappearing curl of smoke.
+      const stage=wrap.querySelector('.wish-candle-stage');
+      stage.querySelectorAll('.cake-flame').forEach(flame=>{
+        const smokePath=document.createElementNS('http://www.w3.org/2000/svg','path');
+        smokePath.setAttribute('class','cake-candle-smoke');smokePath.setAttribute('d','M0 -47 Q-7 -54 0 -60 T3 -73');smokePath.setAttribute('fill','none');smokePath.setAttribute('stroke','#f7e9d4');smokePath.setAttribute('stroke-width','1.3');smokePath.setAttribute('stroke-linecap','round');flame.parentNode.appendChild(smokePath);
+      });
+      document.body.appendChild(wrap);
+      const canvas=wrap.querySelector('.wish-cosmos'),ctx=canvas.getContext('2d'),reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+      const priorOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
+      let w=0,h=0,dpr=1,frame=0,closed=false,timer=0,start=performance.now();
+      const stars=Array.from({length:95},(_,i)=>({x:((i*73.137)%100)/100,y:((i*39.413)%100)/100,r:.5+(i%6)*.18,phase:i*2.399}));
+      const fireworks=[
+        {x:.23,y:.25,t:1.00,travel:.55,rad:.23,colors:['#f7d08a','#fff2c0','#dc936f'],form:0},
+        {x:.78,y:.21,t:1.32,travel:.6,rad:.22,colors:['#efb8c7','#ffd9d4','#d6b8e7'],form:1},
+        {x:.18,y:.68,t:1.83,travel:.6,rad:.19,colors:['#b4d2c1','#e6f6d7','#f7e3ad'],form:1},
+        {x:.83,y:.70,t:2.02,travel:.65,rad:.19,colors:['#f4c887','#f8e6b4','#c8c0ec'],form:0},
+        {x:.50,y:.12,t:2.55,travel:.55,rad:.17,colors:['#ffe4a7','#efb9c1','#f8f0d9'],form:1},
+        {x:.25,y:.2,t:3.15,travel:.65,rad:.24,colors:['#f0b29a','#fff1bf','#e9c5d8'],form:0},
+        {x:.76,y:.23,t:3.36,travel:.6,rad:.24,colors:['#b5d4cc','#fff0b7','#ebc5dc'],form:1},
+        {x:.50,y:.81,t:3.84,travel:.60,rad:.20,colors:['#e7c89a','#fce8ca','#f5c5c5'],form:0}
+      ];
+      function resize(){if(!ctx)return;w=canvas.clientWidth||window.innerWidth;h=canvas.clientHeight||window.innerHeight;dpr=Math.min(window.devicePixelRatio||1,2);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);if(reduce)draw(4);}
+      function spark(x,y,r,alpha,color,cross){if(alpha<=0)return;ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.strokeStyle=color;if(cross){ctx.lineWidth=.65;ctx.beginPath();ctx.moveTo(x-r*2.5,y);ctx.lineTo(x+r*2.5,y);ctx.moveTo(x,y-r*2.5);ctx.lineTo(x,y+r*2.5);ctx.stroke();}ctx.beginPath();ctx.arc(x,y,Math.max(.2,r),0,Math.PI*2);ctx.fill();}
+      function draw(t){
+        if(!ctx||closed)return;ctx.clearRect(0,0,w,h);
+        const reveal=Math.min(1,Math.max(.16,(t-.25)/1.1));
+        stars.forEach((s,i)=>{const tw=.43+.20*Math.sin(t*1.8+s.phase);spark(s.x*w,s.y*h,s.r,tw*reveal,i%4===0?'#ebd6a4':'#c0c9e3',i%13===0);});
+        if(!reduce){
+          const base=Math.min(w,h),gravity=base*.025;
+          fireworks.forEach((f,j)=>{
+            const elapsed=t-f.t,ex=f.x*w,ey=f.y*h;
+            if(elapsed<0||elapsed>f.travel+2.3)return;
+            if(elapsed<f.travel){
+              const q=elapsed/f.travel,ease=1-Math.pow(1-q,2.7),originX=ex+(j%2?18:-18)*base/390,originY=h*.91;
+              const rx=originX+(ex-originX)*ease,ry=originY+(ey-originY)*ease;
+              for(let i=0;i<9;i++){const q2=Math.max(0,q-i*.022),a2=1-Math.pow(1-q2,2.7);spark(originX+(ex-originX)*a2,originY+(ey-originY)*a2,Math.max(.35,2.1-i*.2),.64*(1-i/9),'#f9d5a0',false);}
+              spark(rx,ry,2.0,.95,'#fff3c0',true);return;
+            }
+            const age=elapsed-f.travel,duration=2.05,u=Math.min(1,age/duration),radius=f.rad*base,expand=(a)=>1-Math.exp(-a*2.75);
+            const glow=Math.max(0,1-age/.28);if(glow>0){const halo=ctx.createRadialGradient(ex,ey,0,ex,ey,12+age*50);halo.addColorStop(0,'rgba(255,228,176,'+(.4*glow)+')');halo.addColorStop(1,'rgba(255,228,176,0)');ctx.globalAlpha=1;ctx.fillStyle=halo;ctx.fillRect(ex-32,ey-32,64,64);}
+            const N=f.form?45:37;
+            for(let i=0;i<N;i++){
+              const angle=i*Math.PI*2/N+j*.618,layer=i%3===0?.63:1,petal=f.form?(1+.14*Math.cos(angle*5)):1,dist=radius*layer*petal*(.88+((i*7+j)%11)*.025),a=Math.pow(1-u,1.05)*(.82+.18*Math.sin(i*3.7+age*8)),color=f.colors[(i+j)%f.colors.length];
+              const xx=ex+Math.cos(angle)*dist*expand(age),yy=ey+Math.sin(angle)*dist*expand(age)+gravity*age*age;
+              const prev=Math.max(0,age-.10),tx=ex+Math.cos(angle)*dist*expand(prev),ty=ey+Math.sin(angle)*dist*expand(prev)+gravity*prev*prev;
+              ctx.globalAlpha=a*.7;ctx.strokeStyle=color;ctx.lineCap='round';ctx.lineWidth=i%4===0?1.1:.6;ctx.beginPath();ctx.moveTo(tx,ty);ctx.lineTo(xx,yy);ctx.stroke();
+              spark(xx,yy,i%4===0?1.5:1.0,a,color,i%11===0&&age>.35);
+              if(i%7===0){const glimmerAge=Math.max(0,age-.3),gx=ex+Math.cos(angle+.15)*dist*.73*expand(glimmerAge),gy=ey+Math.sin(angle+.15)*dist*.73*expand(glimmerAge)+gravity*age*age;spark(gx,gy,.7,a*.48,'#fff6d7',false);}
+            }
+          });
+          // Floating motes across the scene, more like glittering wishes than confetti.
+          if(t>1.8)for(let i=0;i<30;i++){
+            const dt=t-1.8,xx=((i*41.61)%100)/100*w+Math.sin(dt*1.1+i)*8,yy=((((i*27.47)%100)/100*h)-dt*(6+i%4)*1.2+h)%h;
+            const a=Math.max(0,Math.min(.65,dt*.28))*(.35+.6*Math.pow(Math.sin(i*1.7+dt*2),2));spark(xx,yy,.65+(i%4)*.23,a,'#f5d8a5',i%9===0);
+          }
+        }else{
+          [[.2,.22],[.78,.24],[.18,.72],[.82,.7]].forEach((p,j)=>{for(let i=0;i<18;i++){const a=i*Math.PI/9,r=Math.min(w,h)*.13;const x=p[0]*w+Math.cos(a)*r,y=p[1]*h+Math.sin(a)*r;spark(x,y,1.1,.8,'#f5d8a5',i%3===0);}});
+        }
+        ctx.globalAlpha=1;
+      }
+      function tick(now){const t=(now-start)/1000;draw(t);if(!closed&&t<6.65)frame=requestAnimationFrame(tick);}
+      function close(){
+        if(closed)return;closed=true;cancelAnimationFrame(frame);clearTimeout(timer);window.removeEventListener('resize',resize);document.removeEventListener('keydown',onKey);document.body.style.overflow=priorOverflow;wrap.remove();
+        if($('cakeDone')&&$('cakeDone').focus){try{$('cakeDone').focus({preventScroll:true});}catch(e){}}
+      }
+      function onKey(e){if(e.key==='Escape')close();}
+      wrap.closeWish=close;wrap.querySelector('.wish-skip').onclick=close;document.addEventListener('keydown',onKey);window.addEventListener('resize',resize);
+      resize();if(reduce){timer=setTimeout(close,4500);}else{frame=requestAnimationFrame(tick);timer=setTimeout(close,6650);}
+    }
+    $('cakeBlow').onclick=function(){if(state.lit){const snapshot=art(false);smoke=true;mutate(function(){state.lit=false;state.done=true;});celebrateWish(snapshot);setTimeout(function(){smoke=false;render();},1400);}};
+    var canvas=$('cakeCanvas');canvas.addEventListener('pointerdown',begin);canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);
+    render();
+  }
+  window.CakeShop={init:init,render:render,getSVG:function(){return art(false);},getLabel:getLabel,isDone:function(){return state.done;},reset:function(){state=defaults();history=[];smoke=false;render();save();}};
+})();
+
+"use strict";
+(()=>{
+const $=x=>document.getElementById(x);
+const goods=[
+{id:"sleep",name:"好眠",desc:"月亮夜灯 · 一整晚安稳的梦",color:"#6c86a5",shape:"moon"},
+{id:"luck",name:"好运",desc:"幸运星挂件 · 偶遇惊喜",color:"#d8b15e",shape:"star"},
+{id:"courage",name:"勇气",desc:"红心徽章 · 给每次尝试的勇气",color:"#b86d71",shape:"heart"},
+{id:"calm",name:"松弛",desc:"绿叶书签 · 可以慢一点",color:"#91a99a",shape:"leaf"},
+{id:"sweet",name:"甜蜜",desc:"小蛋糕摆件 · 日常加一点糖",color:"#d49b91",shape:"cake"},
+{id:"free",name:"自由",desc:"纸鸢 · 去想去的地方",color:"#9a92bf",shape:"kite"}];
+const paths={
+ moon:'<path d="M40 10C24 21 26 48 53 53 39 67 15 55 15 34 15 19 25 10 40 10Z" fill="C"/><path d="m54 12 2 7 7 2-7 2-2 7-2-7-7-2 7-2Z" fill="#d6b265"/>',
+ star:'<path d="m36 6 8 19 20 2-15 13 4 20-17-10-18 10 4-20L7 27l21-2z" fill="C"/><path d="M18 63l3-3m34-45 5-5" stroke="#d8a34e"/>',
+ heart:'<path d="M36 60S7 42 7 24c0-17 22-20 29-3 8-17 30-14 30 3 0 18-30 36-30 36Z" fill="C"/><path d="M18 23q-3 5 3 13" stroke="#fff3dc" stroke-width="4" fill="none"/>',
+ leaf:'<path d="M36 59c-21-8-30-32-9-48 24 7 31 33 9 48Z" fill="C"/><path d="M36 61V23m0 19-12-10m12 15 13-11" stroke="#f5ebd1" fill="none" stroke-width="2.8"/>',
+ cake:'<path d="M12 39h48v21H12z" fill="C"/><path d="M12 39q8-12 16-3t16 0 16 3v6H12z" fill="#fbecd1"/><path d="M34 17h5v18h-5z" fill="#ddac66"/><path d="M36 7q9 10 0 13-7-4 0-13" fill="#e5b657"/><path d="M11 61h50" stroke="#8f6d4b" stroke-width="2"/>',
+ kite:'<path d="m36 8 23 27-23 24-23-24z" fill="C"/><path d="M36 8v51M13 35h46" stroke="#f9e5cc" stroke-width="2"/><path d="M36 59q12 7 2 15" stroke="#a79064" fill="none"/>'
+};
+function icon(g){return '<svg viewBox="0 0 72 74" aria-hidden="true"><g stroke="#8a7156" stroke-width="1.1" stroke-linejoin="round">'+paths[g.shape].replaceAll('fill="C"','fill="'+g.color+'"')+'</g></svg>'}
+
+const cabinets=[{name:"枕边与窗台",sub:"留一盏夜灯，给忙碌日子一点休息",ids:["sleep","calm"],mark:"☾",tone:"rest"},{name:"出发的口袋",sub:"带上勇气和自由，去想去的地方",ids:["courage","free"],mark:"↗",tone:"journey"},{name:"今天的好事",sub:"收下甜蜜与好运，给平凡日子一点糖",ids:["sweet","luck"],egg:true,mark:"✧",tone:"luck"}];
+const KEY="tuotuo-street-v14-trial-parent";
+let state={things:[],open:[false,false,false],started:false,secretSun:false,secretDrawer:false,opened:false,screen:"intro"};
+try{let s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.things)&&s.things.every(i=>goods.some(g=>g.id===i))&&s.things.length<=3&&Array.isArray(s.open)&&s.open.length===3){state={...state,...s,started:false,opened:false,screen:"intro"}}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{}}
+function shopDone(){return state.things.length>0}
+function done(){return [shopDone(),!!window.GardenShop?.isDone(),!!window.CakeShop?.isDone()]}
+function sync(){let a=done();["shopStamp","gardenStamp","cakeStamp"].forEach((id,i)=>{$(id).textContent=a[i]?"已收集 ✓":"未收集";$(id).classList.toggle("done",a[i]);$("d"+(i+1)).className="dot"+(a[i]?" on":"")});$("mapGift").disabled=!a.every(Boolean);$("streetStatus").textContent="礼盒里已有 "+a.filter(Boolean).length+" / 3 份小礼物"+(state.secretSun||state.secretDrawer?" · 已发现 "+(Number(state.secretSun)+Number(state.secretDrawer))+" 个小秘密":"");if(state.secretSun){$("mapSecretNote").hidden=false;$("mapSecretNote").textContent="太阳旁藏着一张小纸条：有些日子只属于你，今天就是其中之一。"}else $("mapSecretNote").hidden=true}
+function renderStreet(){let m=state.started;const hasProgress=done().some(Boolean)||state.secretSun||state.secretDrawer;$("restartEntry").hidden=!hasProgress;$("enter").textContent=hasProgress?"继续逛小街 →":"拿走门票，出发 →";$("entryCopy").hidden=m;$("mapCopy").hidden=!m;$("mapOverlay").hidden=!m;$("introFooter").hidden=m;sync()}
+function show(which){if(which==="cover"){state.started=false;which="intro"}if(which==="map"){state.started=true;which="intro"}let screen=which;["intro","shop","garden","craft","final"].forEach(x=>$(x).hidden=x!==screen);$("introFooter").hidden=screen!=="intro"||state.started;state.screen=screen;if(screen==="intro")renderStreet();if(screen==="shop")renderShop();if(screen==="garden")window.GardenShop.render();if(screen==="craft")window.CakeShop.render();if(screen==="final")renderFinal();sync();save();window.scrollTo({top:0,behavior:"auto"})}
+function renderShop(){if(window.matchMedia("(max-width:680px)").matches&&state.open.filter(Boolean).length>1){let first=state.open.findIndex(Boolean);state.open=state.open.map((v,i)=>i===first)}let n=state.things.length;$("coins").innerHTML=[0,1,2].map(i=>'<span class="coin '+(i<n?'spent':'')+'">'+(i<n?'·':'✦')+'</span>').join("");$("cabinet").innerHTML=cabinets.map((d,i)=>'<div class="drawer drawer-'+d.tone+' '+(state.open[i]?'open':'')+'"><button class="drawer-handle" data-drawer="'+i+'" aria-expanded="'+state.open[i]+'"><span class="drawer-label"><span class="drawer-mark" aria-hidden="true">'+d.mark+'</span><span class="dtitle">'+d.name+'<small>'+d.sub+'</small></span></span><span class="drawer-knob">'+(state.open[i]?'−':'+')+'</span></button>'+(state.open[i]?'<div class="drawer-inner">'+d.ids.map(id=>{let g=goods.find(q=>q.id===id);return '<button class="goods '+(state.things.includes(id)?'selected':'')+'" data-good="'+id+'" aria-pressed="'+state.things.includes(id)+'">'+icon(g)+'<strong>'+g.name+'</strong><small>'+g.desc+'</small></button>'}).join("")+(d.egg?'<button class="secret-item" id="drawerSecret">'+(state.secretDrawer?'✦ 小纸条已收藏':'柜子最里面有张折起来的纸条…')+'</button>':'')+'</div>':'')+'</div>').join("");$("basketItems").innerHTML=n?state.things.map(id=>{let g=goods.find(x=>x.id===id);return '<button class="basket-tag" data-good="'+id+'" aria-label="放回'+g.name+'">'+icon(g)+g.name+' ×</button>'}).join(""):'<span class="basket-empty">纸袋还是空空的。</span>';$("shopNotice").textContent=n===3?"金币花完了，想换东西就点击纸袋里的宝贝。":"还剩 "+(3-n)+" 枚金币；拉开不同的柜子试试。";$("shopNext").disabled=n===0}
+function getItemSVG(g){return icon(g)}
+const wishes={
+sleep:{letter:"每晚都能睡个好觉，醒来时不必着急",card:"每晚好眠，醒来也不必着急"},
+calm:{letter:"忙完该忙的事，还能安心给自己留一会儿什么都不做的时间",card:"忙碌之外，也有安心发呆的时间"},
+luck:{letter:"常常碰到一些不在计划里的好事，像出门刚好遇见晴天",card:"不经意间，常常遇见小幸运"},
+courage:{letter:"有勇气试试真正想做的事，哪怕偶尔失败，也别忘了替自己鼓掌",card:"有勇气去做真正想做的事"},
+sweet:{letter:"吃到很多喜欢的东西，平时也有很多能让你笑出声的小事",card:"日子有甜，笑声比烦恼多一点"},
+free:{letter:"可以去想去的地方，也能按自己喜欢的方式慢慢生活",card:"去想去的地方，过自己喜欢的生活"}
+};
+function getWishes(ids){return ids.map(id=>wishes[id]).filter(Boolean)}
+function makeWishLetter(ids){let a=getWishes(ids);return a.length?"从小街带回家的祝愿，我替你装进了这里。新的一岁，愿你"+a.map(w=>w.letter).join("；")+"。":"希望新的一岁，每一天都多一点属于自己的开心。"}
+function makeWishCard(ids){let a=getWishes(ids);return a.length?a.map(w=>w.card):["愿你每天都有一点属于自己的开心"];}
+function renderFinal(){$("personalWish").textContent=makeWishLetter(state.things);$("giftScene").hidden=state.opened;$("finalCard").hidden=!state.opened;$("finalActions").hidden=!state.opened;$("previewBox").hidden=true;$("saveMessage").textContent="";$("finalHeading").textContent=state.opened?"生日收藏已送达":"礼物已经装好啦";$("finalSub").textContent=state.opened?"这条小街里，每一份喜爱都是你亲手留下的。":"打开你亲手收集的小小生日礼盒。";$("itemWishHeading").textContent="来自杂货铺的"+["零","一","两","三"][state.things.length]+"份祝愿";$("finalItems").innerHTML=state.things.map(id=>goods.find(g=>g.id===id)).map(g=>'<div>'+getItemSVG(g)+'<span>'+g.name+'</span></div>').join("");$("finalFlowers").innerHTML=window.GardenShop.getSVG();$("finalGardenHeading").textContent=window.GardenShop.getWishHeading();$("finalCraft").innerHTML='<div class="collection-image cake-art">'+window.CakeShop.getSVG()+'</div><small class="collection-subtitle">'+esc(window.CakeShop.getLabel())+'</small><h3>属于你的蛋糕</h3>'}
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function burst(){let colors=["#c7838d","#91a98e","#ddbd72","#aa9dc8","#e1ac85"];for(let i=0;i<54;i++){let s=document.createElement("i");s.className="confetti";s.style.left=(Math.random()*100)+"vw";s.style.background=colors[i%5];s.style.setProperty("--drift",(Math.random()*150-75)+"px");s.style.animationDelay=(Math.random()*.4)+"s";document.body.appendChild(s);setTimeout(()=>s.remove(),2600)}}
+document.addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;if(b.dataset.go){show(b.dataset.go);return}if(b.dataset.back){show(b.dataset.back);return}if(b.dataset.cakeTab){document.querySelectorAll("[data-cake-tab]").forEach(t=>t.setAttribute("aria-selected",String(t===b)));document.querySelectorAll("[data-cake-panel]").forEach(t=>t.classList.toggle("mobile-active",t.dataset.cakePanel===b.dataset.cakeTab));return}if(b.dataset.drawer!==undefined){let i=Number(b.dataset.drawer),willOpen=!state.open[i];if(window.matchMedia("(max-width:680px)").matches)state.open=[false,false,false];state.open[i]=willOpen;renderShop();save();return}if(b.dataset.good){let id=b.dataset.good,ix=state.things.indexOf(id);if(ix>=0)state.things.splice(ix,1);else if(state.things.length<3)state.things.push(id);else{$("shopNotice").textContent="金币不够了，先把一件宝贝放回去吧。";return}renderShop();sync();save();return}if(b.id==="drawerSecret"){state.secretDrawer=true;renderShop();$("shopNotice").textContent="小纸条：你不用总是很厉害，开心的时候做自己就好。";sync();save()}});
+$("enter").onclick=()=>show("map");$("sunSecret").onclick=()=>{state.secretSun=true;sync();save()};$("shopNext").onclick=()=>{if(shopDone())show("map")};$("mapGift").onclick=()=>{if(done().every(Boolean)){state.opened=false;show("final")}};$("gardenDone").onclick=()=>{if(window.GardenShop.isDone())show("map")};$("cakeDone").onclick=()=>{if(window.CakeShop.isDone())show("map")};
+$("openGift").onclick=()=>{state.opened=true;renderFinal();burst();save();window.scrollTo({top:0,behavior:"smooth"})};$("returnStreet").onclick=()=>show("map");$("coverHome").onclick=()=>show("cover");function restart(){state={things:[],open:[false,false,false],started:false,secretSun:false,secretDrawer:false,opened:false,screen:"intro"};window.GardenShop.reset();window.CakeShop.reset();save();show("intro")}$("again").onclick=restart;$("restartEntry").onclick=()=>{if(window.confirm("清空这一次的小街收藏，重新开始吗？"))restart()};
+async function drawArt(ctx,markup,x,y,w,h){let svg=String(markup);if(!svg.includes('xmlns="http://www.w3.org/2000/svg"'))svg=svg.replace("<svg","<svg xmlns=\"http://www.w3.org/2000/svg\"");let u=URL.createObjectURL(new Blob([svg],{type:"image/svg+xml"}));try{const img=new Image();await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;img.src=u});let scale=Math.min(w/img.width,h/img.height);let iw=img.width*scale,ih=img.height*scale;ctx.drawImage(img,x+(w-iw)/2,y+(h-ih)/2,iw,ih)}finally{URL.revokeObjectURL(u)}}
+$("saveCard").onclick=async()=>{let b=$("saveCard");b.disabled=true;$("saveMessage").textContent="正在装帧你的收藏…";try{let c=document.createElement("canvas");c.width=900;c.height=1180;let ctx=c.getContext("2d");ctx.fillStyle="#f8f0de";ctx.fillRect(0,0,900,1180);ctx.strokeStyle="#bba179";ctx.lineWidth=3;ctx.strokeRect(28,28,844,1124);ctx.setLineDash([6,8]);ctx.strokeStyle="#d4bd93";ctx.strokeRect(40,40,820,1100);ctx.setLineDash([]);ctx.textAlign="center";ctx.fillStyle="#a7646c";ctx.font="24px Georgia, serif";ctx.fillText("TUOTUO · BIRTHDAY COLLECTION",450,109);ctx.fillStyle="#304c43";ctx.font="bold 63px serif";ctx.fillText("坨坨，生日快乐！",450,194);ctx.font="24px Georgia, serif";ctx.fillText("12 / 28",450,241);ctx.strokeStyle="#d4bd93";ctx.beginPath();ctx.moveTo(95,270);ctx.lineTo(805,270);ctx.stroke();
+for(let i=0;i<state.things.length;i++){let g=goods.find(g=>g.id===state.things[i]);let cx=450+(i-(state.things.length-1)/2)*235;await drawArt(ctx,icon(g),cx-65,305,130,128);ctx.font="31px sans-serif";ctx.fillStyle="#304c43";ctx.fillText(g.name,cx,468)}
+await drawArt(ctx,window.GardenShop.getSVG(),86,500,355,225);await drawArt(ctx,window.CakeShop.getSVG(),475,500,330,225);ctx.font="25px sans-serif";const gardenTitle=window.GardenShop.getWishHeading();if(gardenTitle.length>13){const split=gardenTitle.lastIndexOf("、",12)+1||12;ctx.fillText(gardenTitle.slice(0,split),264,744,350);ctx.fillText(gardenTitle.slice(split),264,775,350)}else{ctx.fillText(gardenTitle,264,755,350)}ctx.fillText("属于你的蛋糕",640,755);ctx.fillStyle="#a7646c";ctx.font="bold 33px serif";ctx.fillText("愿你拥有喜欢的每一天",450,833);ctx.fillStyle="#304c43";ctx.font="28px sans-serif";makeWishCard(state.things).forEach((s,i,a)=>ctx.fillText(s,450,943+(i-(a.length-1)/2)*48));ctx.font="22px Georgia, serif";ctx.fillStyle="#a17b57";ctx.fillText("MADE JUST FOR YOU",450,1097);let png=c.toDataURL("image/png");$("previewImage").src=png;$("downloadImage").href=png;$("previewBox").hidden=false;$("saveMessage").textContent="你的专属收藏图已准备好，手机长按图片保存，电脑可点击下载。";$("previewBox").scrollIntoView({behavior:"smooth",block:"center"})}catch(e){console.error(e);$("saveMessage").textContent="此浏览器不能生成图片，可以截图留念。"}finally{b.disabled=false}};
+window.GardenShop.init(sync);window.CakeShop.init(sync);
+show("intro");
+})();
+
+</script>
+</body></html>
