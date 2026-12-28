@@ -156,37 +156,37 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
 /* Final collection: identical art frames and caption baselines on both cards. */
 .treasure.collection-art{display:grid;grid-template-rows:auto 18px auto;align-content:start;gap:4px;padding:12px;min-height:0}.collection-image{width:100%;aspect-ratio:600/340;display:grid;place-items:center;min-width:0;overflow:hidden}.collection-image svg{width:100%!important;height:100%!important;max-height:none;display:block;margin:0;object-fit:contain}.collection-image.cake-art svg{transform:translateY(-3%)}.collection-subtitle{display:flex;justify-content:center;align-items:flex-end;text-align:center;font-size:10px;color:#67785f;line-height:1.25;min-width:0;overflow-wrap:anywhere}.treasure.collection-art h3{margin:0;font-size:14px;line-height:1.45;font-weight:600;text-align:center;overflow-wrap:anywhere}.treasure.gift-items h3{font-weight:600;line-height:1.45}@media(max-width:680px){.treasure.collection-art{grid-template-rows:auto 26px auto;padding:9px;gap:3px}.treasure.collection-art h3{font-size:14px;line-height:1.45}}
 
-/* One silent cinematic wish: candlelight, a brief night, then a little galaxy. */
-.wish-celebration{position:fixed;inset:0;z-index:1000;overflow:hidden;isolation:isolate;pointer-events:auto;animation:wishSceneExit 6.65s linear both;background:#101b31;color:#fff5dd}
-.wish-night{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 72%,#49384e 0%,#24304a 34%,#121b32 70%,#0b1527 100%);animation:wishNightIn .54s ease-out both;z-index:0}
-.wish-night:after{content:"";position:absolute;inset:12px;border:1px solid #e8cca126;border-radius:4px;pointer-events:none}
-.wish-cosmos{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
-.wish-candle-stage{position:absolute;left:50%;top:48%;width:min(82vw,490px);transform:translate(-50%,-50%);z-index:2;animation:wishCakeExit 2.15s ease-in-out both;pointer-events:none;filter:drop-shadow(0 16px 22px #0007)}
-.wish-candle-stage:before{content:"";position:absolute;inset:-26% -12% 0;z-index:-1;background:radial-gradient(ellipse,#f4c98945,#efb76c12 36%,transparent 70%);animation:wishHalo 1.5s ease-in-out both}
-.wish-candle-stage svg{width:100%;height:auto;display:block;filter:brightness(.84) saturate(.79)}
-.wish-candle-stage .cake-flame{transform-box:fill-box;transform-origin:50% 100%;animation:wishCandleFade 1.07s ease-in both;filter:drop-shadow(0 0 4px #ffd27c) drop-shadow(0 0 12px #efbf66)}
-.wish-candle-stage .cake-candle-smoke{animation:wishSmokeRise 1.25s .85s ease-out both;opacity:0}
-.wish-celebration-copy{position:absolute;top:49%;left:50%;width:min(92%,700px);transform:translate(-50%,-50%);z-index:3;text-align:center;padding:20px 8px;pointer-events:none;animation:wishMessage 6.65s ease both}
-.wish-celebration-copy:before{content:"";position:absolute;inset:-30% -8%;z-index:-1;background:radial-gradient(ellipse,#151f36ba 0%,#15213a6b 32%,transparent 66%)}
-.wish-celebration-copy span{font:600 12px Georgia,serif;letter-spacing:.24em;color:#f5d99b}
-.wish-celebration-copy strong{display:block;color:#fff5da;font-family:"Songti SC","SimSun",Georgia,serif;font-weight:600;font-size:clamp(33px,8vw,70px);line-height:1.35;margin:15px 0 10px;text-shadow:0 2px 25px #f7d6a443,0 0 4px #e8cda344;white-space:nowrap;letter-spacing:.015em}
-.wish-celebration-copy p{margin:0;color:#f2e3c8;font-size:clamp(12px,3.4vw,16px);letter-spacing:.075em;line-height:1.6}
-.wish-signet{display:flex;align-items:center;justify-content:center;gap:9px;color:#d8b878;margin-bottom:17px;font:22px Georgia,serif}
-.wish-signet:before,.wish-signet:after{content:"";height:1px;width:36px;background:linear-gradient(90deg,transparent,#d6ac6f)}
-.wish-signet:after{transform:rotate(180deg)}
-.wish-skip{position:absolute;right:21px;bottom:max(22px,env(safe-area-inset-bottom));background:#16243b96;border:1px solid #e8cda45c;color:#f7e8cc;border-radius:20px;padding:6px 12px;min-height:34px;z-index:4;font-size:11px;letter-spacing:.06em;box-shadow:none}
-@keyframes wishNightIn{from{opacity:0}to{opacity:1}}
-@keyframes wishSceneExit{0%{opacity:0}7%,91%{opacity:1}100%{opacity:0}}
-@keyframes wishCakeExit{0%{opacity:0;transform:translate(-50%,-48%) scale(.92)}20%,48%{opacity:1;transform:translate(-50%,-50%) scale(1)}72%{opacity:.35;transform:translate(-50%,-50%) scale(.985)}100%{opacity:0;transform:translate(-50%,-54%) scale(.96)}}
-@keyframes wishHalo{0%,50%{opacity:1}75%{opacity:.25}100%{opacity:0}}
-@keyframes wishCandleFade{0%,30%{opacity:1;transform:rotate(-4deg) scale(.94,1.06)}48%{opacity:1;transform:rotate(7deg) scale(1.08,.98)}70%{opacity:1;transform:rotate(-9deg) scale(.9,1.04)}90%{opacity:0;transform:rotate(24deg) scale(.65,.8)}100%{opacity:0}}
-@keyframes wishSmokeRise{0%{opacity:0;transform:translateY(3px)}18%{opacity:.64}75%{opacity:.18}100%{opacity:0;transform:translateY(-22px)}}
-@keyframes wishMessage{0%,24%{opacity:0;transform:translate(-50%,-43%) scale(.95)}38%,84%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-51%) scale(1)}}
-@media(max-width:460px){.wish-night:after{inset:8px}.wish-celebration-copy{width:96%}.wish-celebration-copy span{font-size:10px;letter-spacing:.19em}.wish-signet{margin-bottom:12px}.wish-skip{right:15px}}
-@media(prefers-reduced-motion:reduce){.wish-celebration{animation:none}.wish-candle-stage{display:none}.wish-night,.wish-celebration-copy{animation:none}.wish-celebration-copy{opacity:1;transform:translate(-50%,-50%)}}
-#garden .garden-field{border-color:#b5b597;box-shadow:0 4px 12px #6f705515,inset 0 0 0 3px #fff8e4}
-#garden .garden-seed{background:linear-gradient(145deg,#fff8eb,#f0e8d9)}
-#garden .garden-seed[aria-pressed=true]{background:linear-gradient(145deg,#eef0da,#dbe6cb)}
+/* WISH-ANIMATION v15 START — a miniature illuminated theatre, not a starry wallpaper. */
+.wish-celebration{position:fixed;inset:0;z-index:1000;overflow:hidden;isolation:isolate;pointer-events:auto;background:#171d2b;color:#fff5e2;animation:wishTheatreExit 5.9s linear both}
+.wish-night{position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse at 50% 65%,#6b4744 0%,#3b2d3b 29%,#222639 59%,#111b2b 100%)}
+.wish-night:after{position:absolute;inset:0;content:"";background:radial-gradient(ellipse at 50% 66%,#f2a87938 0%,#dc8b6d17 32%,transparent 60%);opacity:0;animation:wishWarmReturn 5.9s ease both}
+.wish-stage-light{position:absolute;z-index:1;left:50%;top:70%;width:min(112vw,760px);height:min(43vh,360px);transform:translate(-50%,-50%);background:radial-gradient(ellipse,#f9cb8a48 0%,#eab17c21 33%,transparent 71%);animation:wishStageLight 5.9s ease both;pointer-events:none}
+.wish-cosmos{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.wish-candle-stage{position:absolute;left:50%;top:65%;width:min(91vw,610px);transform:translate(-50%,-50%);z-index:2;pointer-events:none;animation:wishCakeMood 5.9s ease both}
+.wish-candle-stage:after{content:"";position:absolute;z-index:-1;left:7%;right:7%;bottom:-1%;height:12%;background:radial-gradient(ellipse,#0c101d99 0%,transparent 75%);filter:blur(5px)}
+.wish-candle-stage svg{width:100%;height:auto;display:block;overflow:visible;filter:drop-shadow(0 12px 14px #090d1780)}
+.wish-candle-stage .cake-flame{transform-box:fill-box;transform-origin:50% 100%;animation:wishFlameBlown .90s .25s ease-in forwards;filter:drop-shadow(0 0 4px #ffd481) drop-shadow(0 0 12px #f6b65c)}
+.wish-candle-stage .cake-candle-smoke{animation:wishSmokeCurl 1.15s 1.05s ease-out both;opacity:0}
+.wish-candle-stage .cake-candle-reflection{animation:wishReflectionOut .6s .64s ease forwards}
+.wish-celebration-copy{position:absolute;top:29%;left:50%;width:min(95%,690px);transform:translate(-50%,-50%);z-index:4;text-align:center;padding:15px 4px;pointer-events:none;animation:wishGreeting 5.9s ease both}
+.wish-celebration-copy:before{content:"";position:absolute;inset:-45% -8%;z-index:-1;background:radial-gradient(ellipse,#2d24399a 0%,#2d243938 42%,transparent 69%)}
+.wish-celebration-copy span{font:600 12px Georgia,serif;color:#f7d792;letter-spacing:.28em}
+.wish-celebration-copy strong{display:block;font-family:"Songti SC","SimSun",Georgia,serif;font-weight:600;color:#fff1d4;font-size:clamp(31px,8.7vw,72px);line-height:1.35;letter-spacing:.035em;margin:12px 0 8px;white-space:nowrap;text-shadow:0 1px 1px #884e43,0 0 26px #ffbfa867}
+.wish-celebration-copy p{font-size:clamp(12px,3.4vw,16px);margin:0;color:#f2dec1;letter-spacing:.08em;line-height:1.6}
+.wish-signature-rule{width:78px;height:1px;background:linear-gradient(90deg,transparent,#f3c77e,transparent);margin:17px auto 0}
+.wish-skip{position:absolute;right:19px;bottom:max(22px,env(safe-area-inset-bottom));background:#24304477;border:1px solid #e8cda44d;color:#f6e9cc;border-radius:20px;padding:7px 13px;min-height:35px;z-index:5;font-size:11px;letter-spacing:.06em;box-shadow:none}
+@keyframes wishTheatreExit{0%,91%{opacity:1}100%{opacity:0}}
+@keyframes wishWarmReturn{0%,26%{opacity:0}45%,83%{opacity:1}100%{opacity:.42}}
+@keyframes wishStageLight{0%{opacity:.92}16%{opacity:.74}22%,25%{opacity:.05}45%,82%{opacity:1}100%{opacity:.6}}
+@keyframes wishCakeMood{0%,12%{filter:brightness(.70) saturate(.84);transform:translate(-50%,-50%) scale(1)}20%,25%{filter:brightness(.35) saturate(.65);transform:translate(-50%,-50%) scale(1)}42%{filter:brightness(1.10) saturate(.97);transform:translate(-50%,-50%) scale(1.018)}55%,90%{filter:brightness(.96) saturate(.95);transform:translate(-50%,-50%) scale(1)}100%{filter:brightness(.92);transform:translate(-50%,-50%) scale(1)}}
+@keyframes wishFlameBlown{0%{opacity:1;transform:rotate(-7deg) scale(.94,1.08)}33%{opacity:1;transform:rotate(9deg) scale(1.05,.95)}70%{opacity:1;transform:rotate(32deg) scale(.75,1.15)}83%{opacity:.65;transform:rotate(68deg) scale(.40,1.35)}100%{opacity:0;transform:rotate(75deg) scale(.15,.65)}}
+@keyframes wishSmokeCurl{0%{opacity:0;transform:translate(0,0)}18%{opacity:.75}100%{opacity:0;transform:translate(15px,-25px)}}
+@keyframes wishReflectionOut{0%{opacity:1}100%{opacity:0}}
+@keyframes wishGreeting{0%,34%{opacity:0;transform:translate(-50%,-42%) scale(.94)}48%,88%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-52%) scale(1)}}
+@media(max-width:460px){.wish-candle-stage{width:96vw;top:65%}.wish-celebration-copy{top:29%;width:97%}.wish-celebration-copy span{font-size:10px;letter-spacing:.2em}.wish-signature-rule{margin-top:12px}.wish-skip{right:15px}}
+@media(max-height:460px) and (orientation:landscape){.wish-candle-stage{width:min(64vw,420px);top:71%}.wish-celebration-copy{top:23%}.wish-celebration-copy strong{font-size:34px}.wish-signature-rule{margin-top:6px}}
+@media(prefers-reduced-motion:reduce){.wish-celebration,.wish-night:after,.wish-stage-light,.wish-candle-stage,.wish-celebration-copy,.wish-candle-stage .cake-flame,.wish-candle-stage .cake-candle-smoke,.wish-candle-stage .cake-candle-reflection{animation:none}.wish-candle-stage .cake-flame,.wish-candle-stage .cake-candle-smoke,.wish-candle-stage .cake-candle-reflection{opacity:0}.wish-celebration-copy{opacity:1}.wish-stage-light{opacity:1}.wish-night:after{opacity:1}}
+/* WISH-ANIMATION v15 CSS END */
 </style></head>
 <body>
 <div class="shell" id="app"><header class="topbar"><button type="button" class="brand home-brand" id="coverHome" aria-label="回到生日扉页"><i>✦</i><span>TUOTUO'S LITTLE STREET</span></button><div class="progress" aria-label="旅程进度"><span class="dot" id="d1"></span><span class="dot" id="d2"></span><span class="dot" id="d3"></span></div><time>12 / 28</time></header>
@@ -546,80 +546,93 @@ window.GardenShop={init,render,getSVG,getLabel,getWishHeading,isDone,reset}
     $('cakeCenter').onclick=function(){add(bestSpot(state.selected));};
     $('cakeAddCandle').onclick=function(){add(bestSpot('candle'),'candle');};
     $('cakeLight').onclick=function(){if(hasCandle()&&!state.lit&&!state.done)mutate(function(){state.lit=true;});};
+    /* WISH-ANIMATION v15 JS START */
     function celebrateWish(litCake){
       const prior=document.getElementById('wishCelebration');if(prior&&typeof prior.closeWish==='function')prior.closeWish();else if(prior)prior.remove();
       const wrap=document.createElement('div');wrap.id='wishCelebration';wrap.className='wish-celebration';wrap.setAttribute('role','dialog');wrap.setAttribute('aria-modal','true');wrap.setAttribute('aria-label','生日祝福');
-      wrap.innerHTML='<div class="wish-night"></div><canvas class="wish-cosmos" aria-hidden="true"></canvas><div class="wish-candle-stage" aria-hidden="true">'+litCake+'</div><div class="wish-celebration-copy"><div class="wish-signet" aria-hidden="true">✦</div><span>✦ &nbsp; MAKE A WISH &nbsp; ✦</span><strong>23岁，生日快乐！</strong><p>愿望已许下，带着它出发吧。</p></div><button type="button" class="wish-skip" aria-label="跳过动画">跳过动画</button>';
-      // Each actual candle gets a tiny disappearing curl of smoke.
-      const stage=wrap.querySelector('.wish-candle-stage');
-      stage.querySelectorAll('.cake-flame').forEach(flame=>{
-        const smokePath=document.createElementNS('http://www.w3.org/2000/svg','path');
-        smokePath.setAttribute('class','cake-candle-smoke');smokePath.setAttribute('d','M0 -47 Q-7 -54 0 -60 T3 -73');smokePath.setAttribute('fill','none');smokePath.setAttribute('stroke','#f7e9d4');smokePath.setAttribute('stroke-width','1.3');smokePath.setAttribute('stroke-linecap','round');flame.parentNode.appendChild(smokePath);
+      wrap.innerHTML='<div class="wish-night"></div><div class="wish-stage-light"></div><div class="wish-candle-stage" aria-hidden="true">'+litCake+'</div><canvas class="wish-cosmos" aria-hidden="true"></canvas><div class="wish-celebration-copy"><span>✦ &nbsp; MAKE A WISH &nbsp; ✦</span><strong>23岁，生日快乐！</strong><p>愿望已许下，带着它出发吧。</p><div class="wish-signature-rule" aria-hidden="true"></div></div><button type="button" class="wish-skip" aria-label="跳过动画">跳过动画</button>';
+      const stage=wrap.querySelector('.wish-candle-stage'),flames=Array.from(stage.querySelectorAll('.cake-flame'));
+      flames.forEach(flame=>{
+        const smokePath=document.createElementNS('http://www.w3.org/2000/svg','path');smokePath.setAttribute('class','cake-candle-smoke');smokePath.setAttribute('d','M0 -47Q-7 -54 1 -60T3 -73');smokePath.setAttribute('fill','none');smokePath.setAttribute('stroke','#f5e4cb');smokePath.setAttribute('stroke-width','1.2');smokePath.setAttribute('stroke-linecap','round');flame.parentNode.appendChild(smokePath);
       });
+      stage.querySelectorAll('ellipse[fill*="-candleGlow"]').forEach(node=>node.classList.add('cake-candle-reflection'));
       document.body.appendChild(wrap);
       const canvas=wrap.querySelector('.wish-cosmos'),ctx=canvas.getContext('2d'),reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-      const priorOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
-      let w=0,h=0,dpr=1,frame=0,closed=false,timer=0,start=performance.now();
-      const stars=Array.from({length:95},(_,i)=>({x:((i*73.137)%100)/100,y:((i*39.413)%100)/100,r:.5+(i%6)*.18,phase:i*2.399}));
-      const fireworks=[
-        {x:.23,y:.25,t:1.00,travel:.55,rad:.23,colors:['#f7d08a','#fff2c0','#dc936f'],form:0},
-        {x:.78,y:.21,t:1.32,travel:.6,rad:.22,colors:['#efb8c7','#ffd9d4','#d6b8e7'],form:1},
-        {x:.18,y:.68,t:1.83,travel:.6,rad:.19,colors:['#b4d2c1','#e6f6d7','#f7e3ad'],form:1},
-        {x:.83,y:.70,t:2.02,travel:.65,rad:.19,colors:['#f4c887','#f8e6b4','#c8c0ec'],form:0},
-        {x:.50,y:.12,t:2.55,travel:.55,rad:.17,colors:['#ffe4a7','#efb9c1','#f8f0d9'],form:1},
-        {x:.25,y:.2,t:3.15,travel:.65,rad:.24,colors:['#f0b29a','#fff1bf','#e9c5d8'],form:0},
-        {x:.76,y:.23,t:3.36,travel:.6,rad:.24,colors:['#b5d4cc','#fff0b7','#ebc5dc'],form:1},
-        {x:.50,y:.81,t:3.84,travel:.60,rad:.20,colors:['#e7c89a','#fce8ca','#f5c5c5'],form:0}
+      const original=$('cakeCanvas'),priorOverflow=document.body.style.overflow,priorVisibility=original?original.style.visibility:'';document.body.style.overflow='hidden';if(original)original.style.visibility='hidden';
+      let w=0,h=0,dpr=1,frame=0,closed=false,timer=0,start=performance.now(),origin={x:0,y:0},candlePoints=[];
+      const duration=5.9,TAU=Math.PI*2;
+      const palette=['#ffe0a4','#fff5d0','#efaeae','#f6c888','#a9e1d6','#bfc9f7','#e8b9d8'];
+      const ease=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3);
+      const fade=x=>Math.max(0,Math.min(1,x));
+      function rand(i,seed){const n=Math.sin(i*127.1+seed*311.7)*43758.5453;return n-Math.floor(n);}
+      function resize(){if(!ctx)return;w=canvas.clientWidth||window.innerWidth;h=canvas.clientHeight||window.innerHeight;dpr=Math.min(window.devicePixelRatio||1,2);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);const box=stage.getBoundingClientRect(),r=wrap.getBoundingClientRect();origin={x:box.left-r.left+box.width*.5,y:box.top-r.top+box.height*.37};candlePoints=flames.map(f=>{const b=f.getBoundingClientRect();return{x:b.left-r.left+b.width*.5,y:b.top-r.top+b.height*.55};});if(candlePoints.length===0)candlePoints=[origin];if(reduce)draw(3.5);}
+      // Every comet springs from the actual cake, with differing flower patterns and
+      // lengths. The larger primary blossom is followed by asymmetric companion blooms.
+      const flowers=[
+        {x:.5,y:.19,t:1.36,flight:.48,r:.46,n:132,petals:7,col:[0,1,2,3],seed:7},
+        {x:.17,y:.34,t:1.57,flight:.55,r:.25,n:70,petals:5,col:[2,3,6],seed:10},
+        {x:.83,y:.32,t:1.66,flight:.57,r:.25,n:70,petals:6,col:[4,1,5],seed:15},
+        {x:.23,y:.13,t:2.35,flight:.45,r:.21,n:48,petals:8,col:[1,3],seed:23},
+        {x:.78,y:.15,t:2.48,flight:.48,r:.23,n:54,petals:5,col:[2,6,5],seed:26}
       ];
-      function resize(){if(!ctx)return;w=canvas.clientWidth||window.innerWidth;h=canvas.clientHeight||window.innerHeight;dpr=Math.min(window.devicePixelRatio||1,2);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);if(reduce)draw(4);}
-      function spark(x,y,r,alpha,color,cross){if(alpha<=0)return;ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.strokeStyle=color;if(cross){ctx.lineWidth=.65;ctx.beginPath();ctx.moveTo(x-r*2.5,y);ctx.lineTo(x+r*2.5,y);ctx.moveTo(x,y-r*2.5);ctx.lineTo(x,y+r*2.5);ctx.stroke();}ctx.beginPath();ctx.arc(x,y,Math.max(.2,r),0,Math.PI*2);ctx.fill();}
+      function dot(x,y,r,color,alpha){if(alpha<=0)return;ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,Math.max(.2,r),0,TAU);ctx.fill();}
+      function line(x1,y1,x2,y2,color,alpha,width){if(alpha<=0)return;ctx.globalAlpha=alpha;ctx.strokeStyle=color;ctx.lineWidth=width;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();}
+      function flare(x,y,r,color,alpha){if(alpha<=0)return;ctx.globalAlpha=alpha;const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(.13,color);g.addColorStop(1,'rgba(255,203,145,0)');ctx.fillStyle=g;ctx.fillRect(x-r,y-r,r*2,r*2);}
+      function star(x,y,r,color,alpha){
+        if(alpha<=0)return;ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(x,y-r);ctx.quadraticCurveTo(x+r*.16,y-r*.15,x+r*.72,y);ctx.quadraticCurveTo(x+r*.16,y+r*.15,x,y+r);ctx.quadraticCurveTo(x-r*.16,y+r*.15,x-r*.72,y);ctx.quadraticCurveTo(x-r*.16,y-r*.15,x,y-r);ctx.fill();
+      }
       function draw(t){
-        if(!ctx||closed)return;ctx.clearRect(0,0,w,h);
-        const reveal=Math.min(1,Math.max(.16,(t-.25)/1.1));
-        stars.forEach((s,i)=>{const tw=.43+.20*Math.sin(t*1.8+s.phase);spark(s.x*w,s.y*h,s.r,tw*reveal,i%4===0?'#ebd6a4':'#c0c9e3',i%13===0);});
-        if(!reduce){
-          const base=Math.min(w,h),gravity=base*.025;
-          fireworks.forEach((f,j)=>{
-            const elapsed=t-f.t,ex=f.x*w,ey=f.y*h;
-            if(elapsed<0||elapsed>f.travel+2.3)return;
-            if(elapsed<f.travel){
-              const q=elapsed/f.travel,ease=1-Math.pow(1-q,2.7),originX=ex+(j%2?18:-18)*base/390,originY=h*.91;
-              const rx=originX+(ex-originX)*ease,ry=originY+(ey-originY)*ease;
-              for(let i=0;i<9;i++){const q2=Math.max(0,q-i*.022),a2=1-Math.pow(1-q2,2.7);spark(originX+(ex-originX)*a2,originY+(ey-originY)*a2,Math.max(.35,2.1-i*.2),.64*(1-i/9),'#f9d5a0',false);}
-              spark(rx,ry,2.0,.95,'#fff3c0',true);return;
-            }
-            const age=elapsed-f.travel,duration=2.05,u=Math.min(1,age/duration),radius=f.rad*base,expand=(a)=>1-Math.exp(-a*2.75);
-            const glow=Math.max(0,1-age/.28);if(glow>0){const halo=ctx.createRadialGradient(ex,ey,0,ex,ey,12+age*50);halo.addColorStop(0,'rgba(255,228,176,'+(.4*glow)+')');halo.addColorStop(1,'rgba(255,228,176,0)');ctx.globalAlpha=1;ctx.fillStyle=halo;ctx.fillRect(ex-32,ey-32,64,64);}
-            const N=f.form?45:37;
-            for(let i=0;i<N;i++){
-              const angle=i*Math.PI*2/N+j*.618,layer=i%3===0?.63:1,petal=f.form?(1+.14*Math.cos(angle*5)):1,dist=radius*layer*petal*(.88+((i*7+j)%11)*.025),a=Math.pow(1-u,1.05)*(.82+.18*Math.sin(i*3.7+age*8)),color=f.colors[(i+j)%f.colors.length];
-              const xx=ex+Math.cos(angle)*dist*expand(age),yy=ey+Math.sin(angle)*dist*expand(age)+gravity*age*age;
-              const prev=Math.max(0,age-.10),tx=ex+Math.cos(angle)*dist*expand(prev),ty=ey+Math.sin(angle)*dist*expand(prev)+gravity*prev*prev;
-              ctx.globalAlpha=a*.7;ctx.strokeStyle=color;ctx.lineCap='round';ctx.lineWidth=i%4===0?1.1:.6;ctx.beginPath();ctx.moveTo(tx,ty);ctx.lineTo(xx,yy);ctx.stroke();
-              spark(xx,yy,i%4===0?1.5:1.0,a,color,i%11===0&&age>.35);
-              if(i%7===0){const glimmerAge=Math.max(0,age-.3),gx=ex+Math.cos(angle+.15)*dist*.73*expand(glimmerAge),gy=ey+Math.sin(angle+.15)*dist*.73*expand(glimmerAge)+gravity*age*age;spark(gx,gy,.7,a*.48,'#fff6d7',false);}
-            }
+        if(!ctx||closed)return;ctx.clearRect(0,0,w,h);let base=Math.min(w,h),gravity=base*.052;
+        // Candlelight is intimate before the breath: simply a warm glow per real flame.
+        if(t<1.15&&!reduce){let a=fade((1.14-t)/.35);candlePoints.forEach((p,i)=>{flare(p.x,p.y,Math.min(50,base*.075),'rgba(255,195,101,.28)',a*(.86+.12*Math.sin(t*13+i)));});}
+        if(t>=.68&&t<1.12&&!reduce){let a= Math.sin((t-.68)/.44*Math.PI);for(let i=0;i<4;i++){let q=(t-.68)*1.8+i*.1;const source=candlePoints[i%candlePoints.length];line(source.x+6+q*20,source.y-2-i*4,source.x+12+q*48,source.y-5-i*4,'#f8dfbb',a*.23,1);}}
+        if(t>1.32&&t<3.15&&!reduce){
+          // Five independent ascending trails, all emanating from the cake's surface.
+          flowers.forEach((f,j)=>{
+            const age=t-f.t;if(age<0||age>f.flight)return;const ex=w*f.x,ey=h*f.y,q=age/f.flight;
+            for(let k=12;k>=0;k--){let u=Math.max(0,q-k*.024),a=ease(u),px=origin.x+(ex-origin.x)*a+Math.sin(u*Math.PI)*(j%2?-13:13),py=origin.y+(ey-origin.y)*a;dot(px,py,Math.max(.6,2.4-k*.13),palette[(j+k)%palette.length],.8*(1-k/13));}
+            const a=ease(q);star(origin.x+(ex-origin.x)*a,origin.y+(ey-origin.y)*a,5.6,'#fff2bf',.95);
           });
-          // Floating motes across the scene, more like glittering wishes than confetti.
-          if(t>1.8)for(let i=0;i<30;i++){
-            const dt=t-1.8,xx=((i*41.61)%100)/100*w+Math.sin(dt*1.1+i)*8,yy=((((i*27.47)%100)/100*h)-dt*(6+i%4)*1.2+h)%h;
-            const a=Math.max(0,Math.min(.65,dt*.28))*(.35+.6*Math.pow(Math.sin(i*1.7+dt*2),2));spark(xx,yy,.65+(i%4)*.23,a,'#f5d8a5',i%9===0);
-          }
-        }else{
-          [[.2,.22],[.78,.24],[.18,.72],[.82,.7]].forEach((p,j)=>{for(let i=0;i<18;i++){const a=i*Math.PI/9,r=Math.min(w,h)*.13;const x=p[0]*w+Math.cos(a)*r,y=p[1]*h+Math.sin(a)*r;spark(x,y,1.1,.8,'#f5d8a5',i%3===0);}});
         }
+        flowers.forEach(f=>{
+          const age=reduce?1.15:t-f.t-f.flight;if(age<0||age>2.55)return;
+          const ex=w*f.x,ey=h*f.y,R=base*f.r,expand=a=>1-Math.exp(-2.9*a),decay=Math.pow(fade(1-age/2.65),.92);
+          if(age<.38&&!reduce)flare(ex,ey,R*.40,'rgba(255,232,170,.9)',fade(1-age/.38));
+          for(let i=0;i<f.n;i++){
+            const angle=i*TAU/f.n+f.seed*.31,outer=(i%4===0?1.04:i%4===1?.64:i%4===2?.83:.96);
+            const shape= .79+.22*Math.cos(f.petals*angle+f.seed*.2),speed=R*outer*shape*(.87+rand(i,f.seed)*.26),color=palette[f.col[i%f.col.length]];
+            const r=speed*expand(age),x=ex+Math.cos(angle)*r,y=ey+Math.sin(angle)*r+gravity*age*age*.55;
+            const prev=Math.max(0,age-.31-.18*rand(i+4,f.seed)),trail=speed*expand(prev),tx=ex+Math.cos(angle)*trail,ty=ey+Math.sin(angle)*trail+gravity*prev*prev*.55;
+            const twinkle=.78+.22*Math.sin(i*2.399+age*11),a=decay*twinkle*(reduce?.72:1);
+            line(tx,ty,x,y,color,a*.89,i%6===0?2.2:1.32);
+            dot(x,y,i%6===0?2.1:1.26,color,a);if(i%12===0)star(x,y,3.6+rand(i,7)*2.3,'#fff2bf',a*.80);
+            if(i%5===0&&age>.30){const dr=r*.69;dot(ex+Math.cos(angle+.045)*dr,ey+Math.sin(angle+.045)*dr+gravity*age*age*.32,.72,'#fff1c7',a*.42);}
+          }
+        });
+        // The finale is a broad but brief upward fountain, a handful of satin confetti
+        // and star-shaped gold flakes. No repeating background field of tiny dots.
+        const ft=reduce?1.1:t-1.68;if(ft>0&&ft<3.8){
+          const alpha=fade(ft/.28)*fade((3.8-ft)/1.30);
+          for(let i=0;i<62;i++){
+            const delay=rand(i,11)*.74,age=ft-delay;if(age<0)continue;const q=age/3.2,angle=-Math.PI*.92+rand(i,8)*Math.PI*.84,speed=base*(.36+rand(i,9)*.54);
+            const x=origin.x+Math.cos(angle)*speed*age*.54,y=origin.y+Math.sin(angle)*speed*age*.46+base*.105*age*age;
+            if(x<-20||x>w+20||y<-20||y>h+20)continue;
+            const color=palette[i%palette.length],a=alpha*fade(1-q*.54)*(.65+.35*Math.sin(i+age*2)**2);
+            if(i%5===0){star(x,y,3.1+rand(i,6)*4.0,color,a*.85);}else if(i%4===0){ctx.save();ctx.translate(x,y);ctx.rotate((i*.76+age*(i%2?1.7:-2.1)));ctx.globalAlpha=a*.75;ctx.fillStyle=color;ctx.fillRect(-1.9,-4.1,3.8,8.2);ctx.restore();}else {line(x-2.2,y-4.9,x,y,color,a*.46,.7);dot(x,y,.8+rand(i,14),color,a);}
+          }
+        }
+        // Delicate curves wrap the cake at the moment of celebration.
+        if(t>1.82&&t<3.5&&!reduce){const q=(t-1.82)/1.68,a=Math.sin(Math.PI*q)*.82,R=base*(.14+.41*q);for(let j=0;j<2;j++){for(let i=0;i<20;i++){const p=i/20,theta=-Math.PI*.82+p*Math.PI*.64+j*Math.PI;const x=origin.x+Math.cos(theta+q*.5)*R,y=origin.y+Math.sin(theta+q*.5)*R*.46;star(x,y,(i%5===0?3.7:1.7),palette[(i+j)%palette.length],a*(.48+.52*Math.sin(p*Math.PI)));}}}
         ctx.globalAlpha=1;
       }
-      function tick(now){const t=(now-start)/1000;draw(t);if(!closed&&t<6.65)frame=requestAnimationFrame(tick);}
-      function close(){
-        if(closed)return;closed=true;cancelAnimationFrame(frame);clearTimeout(timer);window.removeEventListener('resize',resize);document.removeEventListener('keydown',onKey);document.body.style.overflow=priorOverflow;wrap.remove();
-        if($('cakeDone')&&$('cakeDone').focus){try{$('cakeDone').focus({preventScroll:true});}catch(e){}}
-      }
+      function tick(now){const t=(now-start)/1000;draw(t);if(!closed&&t<duration)frame=requestAnimationFrame(tick);}
+      function close(){if(closed)return;closed=true;cancelAnimationFrame(frame);clearTimeout(timer);window.removeEventListener('resize',resize);document.removeEventListener('keydown',onKey);document.body.style.overflow=priorOverflow;if(original)original.style.visibility=priorVisibility;wrap.remove();if($('cakeDone')&&$('cakeDone').focus){try{$('cakeDone').focus({preventScroll:true});}catch(e){}}}
       function onKey(e){if(e.key==='Escape')close();}
       wrap.closeWish=close;wrap.querySelector('.wish-skip').onclick=close;document.addEventListener('keydown',onKey);window.addEventListener('resize',resize);
-      resize();if(reduce){timer=setTimeout(close,4500);}else{frame=requestAnimationFrame(tick);timer=setTimeout(close,6650);}
+      resize();if(reduce){timer=setTimeout(close,3900);}else{frame=requestAnimationFrame(tick);timer=setTimeout(close,duration*1000);}
     }
     $('cakeBlow').onclick=function(){if(state.lit){const snapshot=art(false);smoke=true;mutate(function(){state.lit=false;state.done=true;});celebrateWish(snapshot);setTimeout(function(){smoke=false;render();},1400);}};
+    /* WISH-ANIMATION v15 JS END */
     var canvas=$('cakeCanvas');canvas.addEventListener('pointerdown',begin);canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);
     render();
   }
