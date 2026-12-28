@@ -131,6 +131,8 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
  #craft .cake-hint{font-size:11px;margin:6px 4px}
  #craft .cake-tools button{min-height:39px}
 }
+
+#craft #cakeFlavors button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}#craft .filling-slice{display:block;width:57px;height:39px;max-width:100%;overflow:visible}
 /* Portrait reading edition. Desktop remains unchanged. */
 .mobile-cake-tabs{display:none}
 @media(max-width:680px){
@@ -147,6 +149,15 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
 }
 @media(max-width:420px) and (max-height:700px){
  .shell{padding:0 11px 4px}.topbar{padding:3px 0;min-height:31px}footer{margin-top:5px;padding-top:4px;font-size:8px}.hero{padding:10px 0 2px;gap:6px}.hero .lead{margin:6px auto 8px;font-size:12px}.hero h1{font-size:39px}.hero-art svg{max-height:min(27dvh,185px)}.hero:has(#mapCopy:not([hidden])) .hero-art svg{max-height:22dvh}.scene-head{margin:7px 0 6px}.scene-head h2{font-size:25px}.scene-head p:not(.eyebrow){font-size:10px}.primary,.secondary{min-height:38px}.actions{padding:5px 0 0}#craft .cake-canvas svg{max-height:min(25dvh,172px)}#craft .cake-heading .muted{display:none}#craft .cake-board{padding:4px 6px}#craft .cake-footer .primary{min-height:38px}#craft .cake-hint{margin:3px 0}#craft .cake-toppings button{min-height:39px}#craft .cake-toppings svg{width:23px;height:23px}#garden .garden-sign{padding:2px}#garden .garden-seed{min-height:50px}#garden .garden-seed svg{width:27px;height:27px}#garden #gardenBoard{max-height:29dvh}
+}
+
+/* Preserve the original artwork's aspect ratio on narrow screens; never flatten it into a wide card. */
+@media(max-width:680px){
+ .hero .hero-art{width:min(100%,312px,42dvh);margin:0 auto;max-width:none}.hero .hero-art svg{width:100%;height:auto;max-height:none}
+ .hero:has(#mapCopy:not([hidden])) .hero-art{width:min(100%,275px,38dvh);max-width:none}.hero:has(#mapCopy:not([hidden])) .hero-art svg{width:100%;height:auto;max-height:none}
+ #garden #gardenBoard{max-height:none;width:100%;height:auto}
+ #craft .cake-canvas svg{width:min(100%,328px,47dvh);height:auto;max-height:none;margin:auto}
+ #craft #cakeFlavors button{min-height:54px;padding:4px 3px;gap:1px}#craft .filling-slice{width:47px;height:33px}
 }
 </style></head>
 <body>
@@ -224,7 +235,7 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
       <div class="cake-tools"><button id="cakeUndo" type="button">↶ 撤回</button><button id="cakeClear" type="button">重摆</button><button id="cakeCenter" type="button">摆一个</button></div>
     </div>
     <div class="cake-controls"><div class="mobile-cake-tabs" role="tablist" aria-label="蛋糕装饰选项"><button type="button" role="tab" data-cake-tab="flavor" aria-selected="false">口味</button><button type="button" role="tab" data-cake-tab="icing" aria-selected="false">奶油色</button><button type="button" role="tab" data-cake-tab="toppings" aria-selected="true">装饰</button></div>
-      <fieldset data-cake-panel="flavor"><legend><span>01</span> 今天的味道</legend><div id="cakeFlavors" class="cake-options"></div></fieldset>
+      <fieldset data-cake-panel="flavor"><legend><span>01</span> 今天的夹心</legend><div id="cakeFlavors" class="cake-options"></div></fieldset>
       <fieldset data-cake-panel="icing"><legend><span>02</span> 奶油的颜色</legend><div id="cakeIcings" class="cake-options cake-icing"></div></fieldset>
       <fieldset class="mobile-active" data-cake-panel="toppings"><legend><span>03</span> 自由装点 · 14 种</legend><div id="cakeToppings" class="cake-options cake-toppings"></div><small>选好以后点在蛋糕上，位置由你决定。最多可放 48 件。</small></fieldset>
       
@@ -328,8 +339,8 @@ window.GardenShop={init,render,getSVG,getLabel,isDone,reset}
 (function(){
   'use strict';
   var $=function(id){return document.getElementById(id);};
-  var flavors=[{name:'草莓夹心',color:'#d89399'},{name:'香草戚风',color:'#ddbd90'},{name:'可可奶油',color:'#c3947b'}];
-  var icings=[{name:'奶油白',color:'#fffcf0',side:'#f7e9d6',line:'#cfbba5',shadow:'#ecddc7'},{name:'蜜桃粉',color:'#fff0ed',side:'#f3d2cc',line:'#d7a9a3',shadow:'#edc4be'},{name:'柔和开心果',color:'#f3f8e7',side:'#dae8c8',line:'#b6c7a7',shadow:'#ccdcbb'},{name:'天空浅蓝',color:'#eff9ff',side:'#d6e9f7',line:'#b0c9d9',shadow:'#cadfee'}];
+  var flavors=[{name:'草莓夹心',sponge:'#f0d8ae',filling:'#e5a0aa',edge:'#c88794'},{name:'香草奶油',sponge:'#f2deb6',filling:'#fff5ce',edge:'#d1b77f'},{name:'可可奶油',sponge:'#cda589',filling:'#9b6952',edge:'#87604b'}];
+  var icings=[{name:'奶油白',color:'#fffcf0',side:'#f7e9d6',line:'#cfbba5',shadow:'#ecddc7'},{name:'蜜桃粉',color:'#fff0ed',side:'#f3d2cc',line:'#d7a9a3',shadow:'#edc4be'},{name:'抹茶绿',color:'#d6e7b5',side:'#b4ca8f',line:'#94aa73',shadow:'#a6bf82'},{name:'海盐牛奶蓝',color:'#f2fcff',side:'#e2f4f9',line:'#b2d1dd',shadow:'#d8eef4'}];
   var toppings=[{id:'berry',name:'草莓'},{id:'leaf',name:'薄荷'},{id:'star',name:'糖星星'},{id:'cream',name:'奶油花'},{id:'cherry',name:'樱桃'},{id:'candle',name:'小蜡烛'},{id:'blueberry',name:'蓝莓'},{id:'raspberry',name:'覆盆子'},{id:'peach',name:'桃子'},{id:'lemon',name:'柠檬片'},{id:'heart',name:'糖果心'},{id:'flower',name:'小雏菊'},{id:'macaron',name:'马卡龙'},{id:'pearl',name:'糖珍珠'}];
   var defaults=function(){return {flavor:0,icing:0,selected:'berry',items:[],lit:false,done:false};};
   var state=defaults(),history=[],onChange=function(){},drag=null,smoke=false,initialized=false;
@@ -356,10 +367,10 @@ window.GardenShop={init,render,getSVG,getLabel,isDone,reset}
     return '<ellipse cy="3" rx="7" ry="2.8" fill="#805c5630"/><rect x="-4.8" y="-44" width="9.6" height="45" rx="2.5" fill="#e2b3a7" stroke="#ac7d73" stroke-width="1"/><path d="M-4.5 -36l9.5 8M-4.5 -22l9.5 8M-4.5 -8l9.5 8" stroke="#fff1da" stroke-width="3"/><path d="M0 -44v-5" stroke="#756253" stroke-width="1.6" stroke-linecap="round"/>'+(lit?'<g class="cake-flame"><path d="M0 -50Q-11 -53 1 -68Q1 -61 6 -56Q8 -49 0 -50Z" fill="#f4b966" stroke="#d8944e" stroke-width="1"/><path d="M0 -51Q-4 -56 1 -60Q4 -53 0 -51" fill="#fff4c2"/></g>':'')+(blown?'<path class="cake-smoke" d="M1 -52q-10 -7 0 -12t2 -14" fill="none" stroke="#9c988e" stroke-width="2" stroke-linecap="round"/>':'');
   }
   function art(interactive){
-    var f=flavors[state.flavor],c=icings[state.icing],p=interactive?'cs-ui':'cs-keepsake';
+    var c=icings[state.icing],p=interactive?'cs-ui':'cs-keepsake';
     var out='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="'+esc(getLabel())+'" style="display:block;width:100%;height:auto"><defs><linearGradient id="'+p+'side" x1="0%" x2="5%" y1="0%" y2="100%"><stop stop-color="'+c.color+'"/><stop offset=".68" stop-color="'+c.side+'"/><stop offset="1" stop-color="'+c.shadow+'"/></linearGradient><radialGradient id="'+p+'top" cx="42%" cy="26%" r="78%"><stop stop-color="#fffefd"/><stop offset=".62" stop-color="'+c.color+'"/><stop offset="1" stop-color="'+c.side+'"/></radialGradient><linearGradient id="'+p+'plate" x1="0%" x2="100%"><stop stop-color="#e0e6d6"/><stop offset=".47" stop-color="#fffdf4"/><stop offset="1" stop-color="#d6ded0"/></linearGradient></defs>';
     out+='<g opacity=".65" fill="none" stroke="#c8baa3" stroke-width=".8"><path d="M61 76h27M74 63v27M392 65h27M405 52v27"/><circle cx="74" cy="76" r="4"/><circle cx="405" cy="65" r="4"/><path d="M47 127l9 -2m370 1l9 3" /></g><ellipse cx="240" cy="283" rx="178" ry="12" fill="#aa917f17"/><ellipse cx="240" cy="269" rx="173" ry="20" fill="#c6d1c2" stroke="#9eae9c" stroke-width="1.1"/><ellipse cx="240" cy="260" rx="174" ry="24" fill="url(#'+p+'plate)" stroke="#9eae9c" stroke-width="1.1"/><ellipse cx="240" cy="260" rx="156" ry="18" fill="none" stroke="#becdbb" stroke-width=".9"/>';
-    out+='<path d="M103 132V229a137 43 0 0 0 274 0V132Z" fill="url(#'+p+'side)" stroke="'+c.line+'" stroke-width="1.1"/><path d="M103 211q137 56 274 0v8q-137 56 -274 0z" fill="'+f.color+'" opacity=".52"/><path d="M104 211q137 56 272 0M104 220q137 56 272 0" stroke="#fff8ec" opacity=".8" stroke-width="1.2" fill="none"/>';
+    out+='<path d="M103 132V229a137 43 0 0 0 274 0V132Z" fill="url(#'+p+'side)" stroke="'+c.line+'" stroke-width="1.1"/>';
     for(var i=0;i<12;i++){var x=112+i*22.5,dx=(x-240)/137,y=132+52*Math.sqrt(Math.max(0,1-dx*dx));out+='<path d="M'+(x-6).toFixed(1)+' '+y.toFixed(1)+'q6 14 12 1" fill="none" stroke="'+c.line+'" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round"/>';}
     out+='<ellipse cx="240" cy="132" rx="137" ry="55" fill="url(#'+p+'top)" stroke="'+c.line+'" stroke-width="1.2"/><ellipse cx="240" cy="132" rx="124" ry="47" fill="none" stroke="'+c.line+'" stroke-width=".65" opacity=".48"/><path d="M129 114Q240 60 351 114" fill="none" stroke="#ffffff" stroke-opacity=".92" stroke-width="2" stroke-linecap="round"/>';
     for(var j=0;j<24;j++){var a=j*Math.PI*2/24,px=240+128*Math.cos(a),py=132+49*Math.sin(a);out+='<path d="M'+(px-3.2).toFixed(1)+' '+py.toFixed(1)+'q3.2 -5 6.4 0q-3.2 4 -6.4 0" fill="#fffdf8" fill-opacity=".96" stroke="'+c.line+'" stroke-width=".6"/>';}
@@ -390,13 +401,14 @@ window.GardenShop={init,render,getSVG,getLabel,isDone,reset}
   function begin(e){if(e.button!==undefined&&e.button!==0)return;var el=e.target.closest('[data-cake-item]'),p=point(e);if(el){e.preventDefault();drag={i:Number(el.dataset.cakeItem),prev:JSON.stringify(state),p:p,moved:false};try{$('cakeCanvas').setPointerCapture(e.pointerId);}catch(err){}return;}if(onTop(p)){e.preventDefault();add(p);}}
   function move(e){if(!drag)return;e.preventDefault();var p=point(e);if(Math.abs(p.x-drag.p.x)+Math.abs(p.y-drag.p.y)<2&&!drag.moved)return;var item=state.items[drag.i],base=JSON.parse(drag.prev).items[drag.i];var next=constrain({x:base.x+p.x-drag.p.x,y:base.y+p.y-drag.p.y});item.x=next.x;item.y=next.y;drag.moved=true;var el=$('cakeCanvas').querySelector('[data-cake-item="'+drag.i+'"]');if(el)el.setAttribute('transform','translate('+item.x+' '+item.y+')');}
   function end(){if(!drag)return;if(drag.moved){history.push(drag.prev);if(history.length>40)history.shift();render();save();}drag=null;}
+  function flavorSlice(v){return '<svg class="filling-slice" viewBox="0 0 64 44" aria-hidden="true"><ellipse cx="32" cy="39" rx="25" ry="3" fill="#a98a7130"/><path d="M11 16L46 7l9 9-35 9Z" fill="#fff5df" stroke="#cbb28f" stroke-width=".8"/><path d="M11 16v20l9 4V25Z" fill="#d8bd91" stroke="#bca382" stroke-width=".8"/><path d="M20 25l35-9v20l-35 4Z" fill="'+v.sponge+'" stroke="'+v.edge+'" stroke-width=".8"/><path d="M20 29l35-9v5l-35 9Z" fill="'+v.filling+'" stroke="'+v.edge+'" stroke-width=".65"/><path d="M20 36l35-9v3l-35 9Z" fill="'+v.filling+'" opacity=".85"/><g fill="#fff8e6" opacity=".85"><circle cx="30" cy="25" r=".8"/><circle cx="44" cy="21" r=".75"/><circle cx="37" cy="34" r=".8"/><circle cx="49" cy="31" r=".7"/></g><path d="M20 25L55 16" stroke="#fff8e7" stroke-width="1.8"/></svg>';}
   function mkOptions(id,values,html){$(id).innerHTML=values.map(function(v,i){return '<button type="button" data-value="'+(v.id===undefined?i:v.id)+'" aria-pressed="false">'+html(v)+'</button>';}).join('');}
   function init(cb){
     if(typeof cb==='function')onChange=cb;
     if(initialized){render();return;}
     if(!$('cakeCanvas'))return;
     initialized=true;restore();
-    mkOptions('cakeFlavors',flavors,function(v){return esc(v.name);});
+    mkOptions('cakeFlavors',flavors,function(v){return flavorSlice(v)+esc(v.name);});
     mkOptions('cakeIcings',icings,function(v){return '<i style="background:'+v.color+'"></i>'+esc(v.name);});
     mkOptions('cakeToppings',toppings,function(v){return '<svg viewBox="-20 -32 40 40" aria-hidden="true">'+(v.id==='candle'?'<g transform="translate(0 0) scale(.55)">'+piece(v.id,false,false)+'</g>':piece(v.id,false,false))+'</svg>'+esc(v.name);});
     ['cakeFlavors','cakeIcings','cakeToppings'].forEach(function(id){$(id).onclick=function(e){var b=e.target.closest('button');if(!b)return;if(id==='cakeToppings'){state.selected=b.dataset.value;render();save();}else mutate(function(){state[id==='cakeFlavors'?'flavor':'icing']=Number(b.dataset.value);});};});
