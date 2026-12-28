@@ -221,10 +221,10 @@ footer{margin-top:36px;display:flex;justify-content:space-between;align-items:ce
       <p id="cakeHint" class="cake-hint" aria-live="polite">先选装饰，再点蛋糕顶面；已摆好的装饰可以拖动。</p>
       <div class="cake-tools"><button id="cakeUndo" type="button">↶ 撤回</button><button id="cakeClear" type="button">重摆</button><button id="cakeCenter" type="button">摆一个</button></div>
     </div>
-    <div class="cake-controls"><div class="mobile-cake-tabs" role="tablist" aria-label="蛋糕装饰选项"><button type="button" role="tab" data-cake-tab="flavor" aria-selected="false">口味</button><button type="button" role="tab" data-cake-tab="icing" aria-selected="false">奶油色</button><button type="button" role="tab" data-cake-tab="toppings" aria-selected="true">装饰</button></div>
+    <div class="cake-controls"><div class="mobile-cake-tabs" role="tablist" aria-label="蛋糕装饰选项"><button type="button" role="tab" data-cake-tab="flavor" aria-selected="false">口味</button><button type="button" role="tab" data-cake-tab="icing" aria-selected="false">奶油色</button><button type="button" role="tab" data-cake-tab="side" aria-selected="false">侧面</button><button type="button" role="tab" data-cake-tab="toppings" aria-selected="true">装饰</button></div>
       <fieldset data-cake-panel="flavor"><legend><span>01</span> 今天的夹心</legend><div id="cakeFlavors" class="cake-options"></div></fieldset>
       <fieldset data-cake-panel="icing"><legend><span>02</span> 奶油的颜色</legend><div id="cakeIcings" class="cake-options cake-icing"></div></fieldset>
-      <fieldset class="mobile-active" data-cake-panel="toppings"><legend><span>03</span> 自由装点 · 14 种</legend><div id="cakeToppings" class="cake-options cake-toppings"></div><small>选好以后点在蛋糕上，位置由你决定。最多可放 48 件。</small></fieldset>
+      <fieldset data-cake-panel="side"><legend><span>03</span> 侧面裱花</legend><div id="cakeSides" class="cake-options cake-sides"></div></fieldset><fieldset class="mobile-active" data-cake-panel="toppings"><legend><span>04</span> 自由装点 · 14 种</legend><div id="cakeToppings" class="cake-options cake-toppings"></div><small>选好以后点在蛋糕上，位置由你决定。最多可放 48 件。</small></fieldset>
       
     </div>
   </div>
@@ -327,12 +327,13 @@ window.GardenShop={init,render,getSVG,getLabel,isDone,reset}
   'use strict';
   var $=function(id){return document.getElementById(id);};
   var flavors=[{name:'草莓夹心',sponge:'#f0d8ae',filling:'#e5a0aa',edge:'#c88794'},{name:'香草奶油',sponge:'#f2deb6',filling:'#fff5ce',edge:'#d1b77f'},{name:'可可奶油',sponge:'#cda589',filling:'#9b6952',edge:'#87604b'}];
-  var icings=[{name:'奶油白',color:'#fffcf0',side:'#f7e9d6',line:'#cfbba5',shadow:'#ecddc7'},{name:'蜜桃粉',color:'#fff0ed',side:'#f3d2cc',line:'#d7a9a3',shadow:'#edc4be'},{name:'抹茶绿',color:'#d6e7b5',side:'#b4ca8f',line:'#94aa73',shadow:'#a6bf82'},{name:'海盐牛奶蓝',color:'#f2fcff',side:'#e2f4f9',line:'#b2d1dd',shadow:'#d8eef4'}];
+  var icings=[{name:'奶油白',color:'#fff6e6',side:'#f9ebd6',line:'#cdbba0'},{name:'蜜桃粉',color:'#f9dedd',side:'#f2c9c6',line:'#d6a8a2'},{name:'抹茶绿',color:'#c9dca8',side:'#b4ca8f',line:'#94aa73'},{name:'海盐牛奶蓝',color:'#e5f5fc',side:'#d8edf6',line:'#afcdd9'}];
+  var sideStyles=[{name:'平滑奶油',id:'plain'},{name:'珍珠边',id:'pearl'},{name:'奶油丝带',id:'ribbon'},{name:'蕾丝花边',id:'lace'},{name:'露出夹心',id:'filling'}];
   var toppings=[{id:'berry',name:'草莓'},{id:'leaf',name:'薄荷'},{id:'star',name:'糖星星'},{id:'cream',name:'奶油花'},{id:'cherry',name:'樱桃'},{id:'candle',name:'小蜡烛'},{id:'blueberry',name:'蓝莓'},{id:'raspberry',name:'覆盆子'},{id:'peach',name:'桃子'},{id:'lemon',name:'柠檬片'},{id:'heart',name:'糖果心'},{id:'flower',name:'小雏菊'},{id:'macaron',name:'马卡龙'},{id:'pearl',name:'糖珍珠'}];
-  var defaults=function(){return {flavor:0,icing:0,selected:'berry',items:[],lit:false,done:false};};
+  var defaults=function(){return {flavor:0,icing:0,side:'pearl',selected:'berry',items:[],lit:false,done:false};};
   var state=defaults(),history=[],onChange=function(){},drag=null,smoke=false,initialized=false;
   function valid(s){return s&&Number.isInteger(s.flavor)&&flavors[s.flavor]&&Number.isInteger(s.icing)&&icings[s.icing]&&toppings.some(function(t){return t.id===s.selected;})&&Array.isArray(s.items)&&s.items.length<=48&&s.items.every(function(i){return i&&Number.isFinite(i.x)&&Number.isFinite(i.y)&&toppings.some(function(t){return t.id===i.type;});});}
-  function restore(){try{var s=JSON.parse(localStorage.getItem('tuotuoCakeV3'));if(valid(s))state=s;}catch(e){}}
+  function restore(){try{var s=JSON.parse(localStorage.getItem('tuotuoCakeV3'));if(valid(s)){state=Object.assign(defaults(),s);if(!sideStyles.some(function(v){return v.id===state.side;}))state.side='pearl';}}catch(e){}}
   function save(){try{localStorage.setItem('tuotuoCakeV3',JSON.stringify(state));}catch(e){}onChange();}
   function checkpoint(){history.push(JSON.stringify(state));if(history.length>40)history.shift();}
   function mutate(fn){checkpoint();fn();render();save();}
@@ -355,13 +356,15 @@ window.GardenShop={init,render,getSVG,getLabel,isDone,reset}
   }
   function art(interactive){
     var c=icings[state.icing],p=interactive?'cs-ui':'cs-keepsake';
-    var out='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="'+esc(getLabel())+'" style="display:block;width:100%;height:auto"><defs><linearGradient id="'+p+'side" x1="0%" x2="5%" y1="0%" y2="100%"><stop stop-color="'+c.color+'"/><stop offset=".68" stop-color="'+c.side+'"/><stop offset="1" stop-color="'+c.shadow+'"/></linearGradient><radialGradient id="'+p+'top" cx="42%" cy="26%" r="78%"><stop stop-color="#fffefd"/><stop offset=".62" stop-color="'+c.color+'"/><stop offset="1" stop-color="'+c.side+'"/></radialGradient><linearGradient id="'+p+'plate" x1="0%" x2="100%"><stop stop-color="#e0e6d6"/><stop offset=".47" stop-color="#fffdf4"/><stop offset="1" stop-color="#d6ded0"/></linearGradient></defs>';
-    out+='<g opacity=".65" fill="none" stroke="#c8baa3" stroke-width=".8"><path d="M61 76h27M74 63v27M392 65h27M405 52v27"/><circle cx="74" cy="76" r="4"/><circle cx="405" cy="65" r="4"/><path d="M47 127l9 -2m370 1l9 3" /></g><ellipse cx="240" cy="283" rx="178" ry="12" fill="#aa917f17"/><ellipse cx="240" cy="269" rx="173" ry="20" fill="#c6d1c2" stroke="#9eae9c" stroke-width="1.1"/><ellipse cx="240" cy="260" rx="174" ry="24" fill="url(#'+p+'plate)" stroke="#9eae9c" stroke-width="1.1"/><ellipse cx="240" cy="260" rx="156" ry="18" fill="none" stroke="#becdbb" stroke-width=".9"/>';
-    out+='<path d="M103 132V229a137 43 0 0 0 274 0V132Z" fill="url(#'+p+'side)" stroke="'+c.line+'" stroke-width="1.1"/>';
-    for(var i=0;i<12;i++){var x=112+i*22.5,dx=(x-240)/137,y=132+52*Math.sqrt(Math.max(0,1-dx*dx));out+='<path d="M'+(x-6).toFixed(1)+' '+y.toFixed(1)+'q6 14 12 1" fill="none" stroke="'+c.line+'" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round"/>';}
-    out+='<ellipse cx="240" cy="132" rx="137" ry="55" fill="url(#'+p+'top)" stroke="'+c.line+'" stroke-width="1.2"/><ellipse cx="240" cy="132" rx="124" ry="47" fill="none" stroke="'+c.line+'" stroke-width=".65" opacity=".48"/><path d="M129 114Q240 60 351 114" fill="none" stroke="#ffffff" stroke-opacity=".92" stroke-width="2" stroke-linecap="round"/>';
+    var out='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="'+esc(getLabel())+'" style="display:block;width:100%;height:auto">';
+    out+='<g opacity=".65" fill="none" stroke="#c8baa3" stroke-width=".8"><path d="M61 76h27M74 63v27M392 65h27M405 52v27"/><circle cx="74" cy="76" r="4"/><circle cx="405" cy="65" r="4"/><path d="M47 127l9 -2m370 1l9 3" /></g><ellipse cx="240" cy="283" rx="178" ry="12" fill="#aa917f17"/><ellipse cx="240" cy="269" rx="173" ry="20" fill="#c6d1c2" stroke="#9eae9c" stroke-width="1.1"/><ellipse cx="240" cy="260" rx="174" ry="24" fill="#e4eadc" stroke="#9eae9c" stroke-width="1.1"/><ellipse cx="240" cy="260" rx="156" ry="18" fill="none" stroke="#becdbb" stroke-width=".9"/>';
+    out+='<path d="M103 132V229a137 43 0 0 0 274 0V132Z" fill="'+c.side+'" stroke="'+c.line+'" stroke-width="1.1"/>';
+    if(state.side==='ribbon')out+='<path d="M104 184q136 48 272 0v11q-136 48 -272 0Z" fill="'+c.line+'" opacity=".65"/><path d="M105 185q135 48 270 0M105 194q135 48 270 0" fill="none" stroke="'+c.color+'" stroke-width="1.2"/>';
+    if(state.side==='filling'){var f=flavors[state.flavor];out+='<path d="M104 177q136 48 272 0v19q-136 48 -272 0Z" fill="'+f.sponge+'" stroke="'+f.edge+'" stroke-width=".65"/><path d="M104 183q136 48 272 0v7q-136 48 -272 0Z" fill="'+f.filling+'" stroke="'+f.edge+'" stroke-width=".55"/><path d="M105 177q135 48 270 0M105 196q135 48 270 0" stroke="#fff7e7" stroke-width="1.2" fill="none"/>';}
+    if(state.side==='lace'){for(var i=0;i<13;i++){var x=109+i*21.5,dx=(x-240)/137,y=140+47*Math.sqrt(Math.max(0,1-dx*dx));out+='<path d="M'+(x-10).toFixed(1)+' '+y.toFixed(1)+'q10 24 20 0" fill="none" stroke="#fff6e5" stroke-width="2.3" stroke-linecap="round"/><path d="M'+(x-5).toFixed(1)+' '+(y+1).toFixed(1)+'q5 12 10 0" fill="none" stroke="'+c.line+'" stroke-width=".8"/><circle cx="'+x.toFixed(1)+'" cy="'+(y+13).toFixed(1)+'" r="1.6" fill="#fff6e5"/>';}}
+    out+='<ellipse cx="240" cy="132" rx="137" ry="55" fill="'+c.color+'" stroke="'+c.line+'" stroke-width="1.2"/><ellipse cx="240" cy="132" rx="124" ry="47" fill="none" stroke="'+c.line+'" stroke-width=".65" opacity=".48"/><path d="M150 105Q176 93 204 92" fill="none" stroke="#fffdf7" stroke-opacity=".38" stroke-width="1.4" stroke-linecap="round"/>';
     for(var j=0;j<24;j++){var a=j*Math.PI*2/24,px=240+128*Math.cos(a),py=132+49*Math.sin(a);out+='<path d="M'+(px-3.2).toFixed(1)+' '+py.toFixed(1)+'q3.2 -5 6.4 0q-3.2 4 -6.4 0" fill="#fffdf8" fill-opacity=".96" stroke="'+c.line+'" stroke-width=".6"/>';}
-    for(var k=0;k<27;k++){var xx=107+k*10.2,dd=(xx-240)/137,yy=229+42*Math.sqrt(Math.max(0,1-dd*dd));out+='<ellipse cx="'+xx.toFixed(1)+'" cy="'+yy.toFixed(1)+'" rx="3.7" ry="2.4" fill="#fffaf1" stroke="'+c.line+'" stroke-width=".7"/>';}
+    if(state.side!=='plain')for(var k=0;k<27;k++){var xx=107+k*10.2,dd=(xx-240)/137,yy=229+42*Math.sqrt(Math.max(0,1-dd*dd));out+='<ellipse cx="'+xx.toFixed(1)+'" cy="'+yy.toFixed(1)+'" rx="3.7" ry="2.4" fill="#fffaf1" stroke="'+c.line+'" stroke-width=".7"/>';}
     if(interactive)out+='<ellipse data-cake-surface="1" cx="240" cy="132" rx="131" ry="49" fill="transparent"/>';
     state.items.map(function(o,i){return {o:o,i:i};}).sort(function(a,b){return a.o.y-b.o.y;}).forEach(function(v){out+='<g class="cake-decor" '+(interactive?'data-cake-item="'+v.i+'"':'')+' transform="translate('+v.o.x.toFixed(1)+' '+v.o.y.toFixed(1)+')">'+(interactive?'<rect class="cake-hit" x="-17" y="'+(v.o.type==='candle'?-65:-30)+'" width="34" height="'+(v.o.type==='candle'?70:40)+'"/>':'')+piece(v.o.type,state.lit,interactive&&smoke)+'</g>';});
     if(interactive&&smoke)out+='<g class="cake-spark" fill="none" stroke="#b49052" stroke-width="2"><path d="M80 119l9 -7m-1 15l12 0m295 -15l-9 -7m7 18l-11 0M200 48l-4 -12M278 48l4 -12"/></g>';
@@ -373,7 +376,7 @@ window.GardenShop={init,render,getSVG,getLabel,isDone,reset}
   function render(){
     if(!$('cakeCanvas'))return;
     $('cakeCanvas').innerHTML=art(true);
-    setPressed($('cakeFlavors'),state.flavor);setPressed($('cakeIcings'),state.icing);setPressed($('cakeToppings'),state.selected);
+    setPressed($('cakeFlavors'),state.flavor);setPressed($('cakeIcings'),state.icing);setPressed($('cakeSides'),state.side);setPressed($('cakeToppings'),state.selected);
     $('cakeUndo').disabled=!history.length;$('cakeClear').disabled=!state.items.length;$('cakeCenter').disabled=state.items.length>=48;
     $('cakeTicket').textContent=String(state.items.length).padStart(2,'0');$('cakeAddCandle').disabled=state.items.length>=48;
     $('cakeLight').disabled=!hasCandle()||state.lit||state.done;$('cakeBlow').disabled=!state.lit||state.done;$('cakeDone').disabled=!state.done;
@@ -397,8 +400,9 @@ window.GardenShop={init,render,getSVG,getLabel,isDone,reset}
     initialized=true;restore();
     mkOptions('cakeFlavors',flavors,function(v){return flavorSlice(v)+esc(v.name);});
     mkOptions('cakeIcings',icings,function(v){return '<i style="background:'+v.color+'"></i>'+esc(v.name);});
+    mkOptions('cakeSides',sideStyles,function(v){return esc(v.name);});
     mkOptions('cakeToppings',toppings,function(v){return '<svg viewBox="-20 -32 40 40" aria-hidden="true">'+(v.id==='candle'?'<g transform="translate(0 0) scale(.55)">'+piece(v.id,false,false)+'</g>':piece(v.id,false,false))+'</svg>'+esc(v.name);});
-    ['cakeFlavors','cakeIcings','cakeToppings'].forEach(function(id){$(id).onclick=function(e){var b=e.target.closest('button');if(!b)return;if(id==='cakeToppings'){state.selected=b.dataset.value;render();save();}else mutate(function(){state[id==='cakeFlavors'?'flavor':'icing']=Number(b.dataset.value);});};});
+    ['cakeFlavors','cakeIcings','cakeSides','cakeToppings'].forEach(function(id){$(id).onclick=function(e){var b=e.target.closest('button');if(!b)return;if(id==='cakeToppings'){state.selected=b.dataset.value;render();save();}else if(id==='cakeSides')mutate(function(){state.side=b.dataset.value;});else mutate(function(){state[id==='cakeFlavors'?'flavor':'icing']=Number(b.dataset.value);});};});
     $('cakeUndo').onclick=function(){if(!history.length)return;state=JSON.parse(history.pop());render();save();};
     $('cakeClear').onclick=function(){mutate(function(){state.items=[];state.lit=false;state.done=false;});};
     $('cakeCenter').onclick=function(){var n=state.items.length,a=n*2.4,r=Math.min(87,14*Math.sqrt(n));add({x:240+r*Math.cos(a),y:132+r*.38*Math.sin(a)});};
